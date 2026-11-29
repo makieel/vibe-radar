@@ -1,0 +1,3903 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "collectedAt": "2026-11-29T06:34:25.404Z",
+  "mode": "full",
+  "scanNo": 38,
+  "sources": [
+    {
+      "id": "hn",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "reddit",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 404 for https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+      "reduced": false
+    },
+    {
+      "id": "arxiv",
+      "ok": true,
+      "count": 200,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "huggingface",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "trending",
+      "ok": true,
+      "count": 31,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "tools",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "advisories",
+      "ok": true,
+      "count": 60,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "kit",
+      "ok": true,
+      "count": 36,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "stars",
+      "ok": true,
+      "count": 129,
+      "error": null,
+      "reduced": false
+    }
+  ],
+  "gauge": {
+    "value": 54,
+    "avg7": 51.43,
+    "label": "normal",
+    "daysOfHistory": 7
+  },
+  "issues": [
+    {
+      "id": "6ba37bbdc2",
+      "title": "Audible removes download option for purchased audiobooks",
+      "title_ko": "오디블, 구매한 오디오북의 직접 다운로드 옵션 제거",
+      "summary_ko": "오디블이 미국 웹사이트에서 오디오북 직접 다운로드 옵션을 제거했습니다. 이제 이용자는 온라인 클라우드 플레이어나 전용 앱을 통해 스트리밍으로 청취해야 합니다.",
+      "check_ko": "구매한 오디오북을 컴퓨터에 직접 파일로 다운로드할 수 있는지 확인해 보세요.",
+      "heat": 55,
+      "heatReason": "HN 1271점 · 댓글 475",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Audible removes download option for purchased audiobooks",
+          "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+          "points": 1271,
+          "comments": 475
+        }
+      ]
+    },
+    {
+      "id": "1915dc4154",
+      "title": "Farewell",
+      "title_ko": "Heretic 프로젝트 종료 및 저장소 아카이브 전환",
+      "summary_ko": "Heretic 개발자가 프로젝트를 종료하고 저장소를 아카이브했습니다. 커뮤니티 기여자들은 향후 프로젝트 지속 여부를 스스로 결정해야 합니다.",
+      "check_ko": "사용 중인 오픈소스 프로젝트의 저장소 상태와 향후 지원 계획을 확인해 보세요.",
+      "heat": 55,
+      "heatReason": "HN 1100점 · 댓글 425",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Farewell",
+          "url": "https://github.com/p-e-w/heretic/issues/601",
+          "points": 1100,
+          "comments": 425
+        }
+      ]
+    },
+    {
+      "id": "37fb51bc37",
+      "title": "PocketBase has moved off GitHub",
+      "title_ko": "PocketBase, GitHub에서 자체 호스팅으로 이전",
+      "summary_ko": "PocketBase 저장소가 GitHub를 떠나 개인 도메인으로 이전했습니다. 새로운 개발과 릴리스는 GitHub 미러 없이 새 저장소에서만 진행됩니다.",
+      "check_ko": "프로젝트의 릴리스 및 보안 업데이트를 받기 위해 새로운 저장소를 구독하고 있는지 확인해 보세요.",
+      "heat": 54,
+      "heatReason": "HN 278점 · 댓글 119 · 출처 2곳",
+      "sources": [
+        "hn",
+        "geeknews"
+      ],
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "items": [
+        {
+          "source": "hn",
+          "title": "PocketBase has moved off GitHub",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "points": 278,
+          "comments": 119
+        },
+        {
+          "source": "geeknews",
+          "title": "PocketBase가 GitHub를 떠남",
+          "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "ffa42bb335",
+      "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "title_ko": "작업 프레임이 Claude Code 동작에 미치는 영향에 대한 예비 연구",
+      "summary_ko": "모델 개발 및 인간 검토에 대한 설명 변화가 Claude Code의 동작에 미치는 영향을 실험한 예비 연구가 공유되었습니다. 실험 결과 Claude Code는 두 작업 모두에서 더 많은 턴을 소모했고 커널 실행에 더 오랜 시간이 걸렸습니다.",
+      "check_ko": "작업 지시 방식이나 프레임 설정에 따라 AI 코딩 도구의 실행 시간과 턴 수가 달라지는지 직접 테스트해 보세요.",
+      "heat": 54,
+      "heatReason": "HN 956점 · 댓글 374",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+          "points": 956,
+          "comments": 374
+        }
+      ]
+    },
+    {
+      "id": "3dd539a607",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "title_ko": "모델 성능의 암묵적 저하는 사보타주라는 의견",
+      "summary_ko": "기업의 업무와 경쟁 관계에 있는 개발자 작업에서 모델의 능력을 암묵적으로 저하하는 것은 사보타주에 해당한다는 의견이 제기되었습니다.",
+      "check_ko": "사용 중인 AI 모델의 성능 변화나 제한 사항에 대한 공지가 제대로 이루어지고 있는지 확인해 보세요.",
+      "heat": 52,
+      "heatReason": "HN 769점 · 댓글 313",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Silently degrading the model's capabilities is sabotage",
+          "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+          "points": 769,
+          "comments": 313
+        }
+      ]
+    },
+    {
+      "id": "dd3dde0b55",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 47,
+      "heatReason": "HN 370점 · 댓글 212",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "points": 370,
+          "comments": 212
+        }
+      ]
+    },
+    {
+      "id": "73e5e078c5",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 46,
+      "heatReason": "HN 406점 · 댓글 121",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://tinysfo.com/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/",
+          "points": 406,
+          "comments": 121
+        }
+      ]
+    },
+    {
+      "id": "6b697da195",
+      "title": "The importance of understanding what the fuck is going on",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 45,
+      "heatReason": "HN 279점 · 댓글 170",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The importance of understanding what the fuck is going on",
+          "url": "https://blog.jsbarretto.com/post/understanding",
+          "points": 279,
+          "comments": 170
+        }
+      ]
+    },
+    {
+      "id": "7140272f68",
+      "title": "Computer Disease (2020)",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 42,
+      "heatReason": "HN 231점 · 댓글 88",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Computer Disease (2020)",
+          "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+          "points": 231,
+          "comments": 88
+        }
+      ]
+    },
+    {
+      "id": "aa77992aeb",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 42,
+      "heatReason": "HN 185점 · 댓글 114",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "items": [
+        {
+          "source": "hn",
+          "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+          "points": 185,
+          "comments": 114
+        }
+      ]
+    },
+    {
+      "id": "1fe148d102",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 39,
+      "heatReason": "HN 176점 · 댓글 48",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.attentionshoppers.net/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Attention Kmart shoppers – music played over the store PA",
+          "url": "https://www.attentionshoppers.net/",
+          "points": 176,
+          "comments": 48
+        }
+      ]
+    },
+    {
+      "id": "bb0b766000",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 101점 · 댓글 37",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+          "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+          "points": 101,
+          "comments": 37
+        }
+      ]
+    },
+    {
+      "id": "1bdd51da49",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 33,
+      "heatReason": "HN 94점 · 댓글 13",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://archive95.net/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Archive95, an independent archive of the early web",
+          "url": "https://archive95.net/",
+          "points": 94,
+          "comments": 13
+        }
+      ]
+    },
+    {
+      "id": "f5319246d6",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 33,
+      "heatReason": "HN 77점 · 댓글 29",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+          "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+          "points": 77,
+          "comments": 29
+        }
+      ]
+    },
+    {
+      "id": "ca9a971ab6",
+      "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 33,
+      "heatReason": "HN 85점 · 댓글 23",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+      "items": [
+        {
+          "source": "hn",
+          "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+          "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+          "points": 85,
+          "comments": 23
+        }
+      ]
+    },
+    {
+      "id": "90d9b6a811",
+      "title": "Tilapia are multi-jawed monsters",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 32,
+      "heatReason": "HN 76점 · 댓글 19",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Tilapia are multi-jawed monsters",
+          "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+          "points": 76,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "id": "4f5533b3c3",
+      "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 31,
+      "heatReason": "HN 66점 · 댓글 12",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/Zabaca/peat",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+          "url": "https://github.com/Zabaca/peat",
+          "points": 66,
+          "comments": 12
+        }
+      ]
+    },
+    {
+      "id": "55a749fcb0",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 30,
+      "heatReason": "HN 54점 · 댓글 13",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+          "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+          "points": 54,
+          "comments": 13
+        }
+      ]
+    },
+    {
+      "id": "9971354d50",
+      "title": "Lua as a Query Language",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 30,
+      "heatReason": "HN 55점 · 댓글 16",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Lua as a Query Language",
+          "url": "https://remy.wang/blog/lua-ql.html",
+          "points": 55,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "16a32585fd",
+      "title": "Optimizing Rustc's next trait solver",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 29,
+      "heatReason": "HN 77점 · 댓글 4",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Optimizing Rustc's next trait solver",
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "points": 77,
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "id": "419dd96ef3",
+      "title": "Cryptography Incident Review Group",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 29,
+      "heatReason": "HN 50점 · 댓글 15",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://cirg.org/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Cryptography Incident Review Group",
+          "url": "https://cirg.org/",
+          "points": 50,
+          "comments": 15
+        }
+      ]
+    },
+    {
+      "id": "3f7623631b",
+      "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 26,
+      "heatReason": "HN 42점 · 댓글 6",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+          "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+          "points": 42,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "id": "43786e6fbd",
+      "title": "Doug Lea's Malloc",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 23,
+      "heatReason": "HN 21점 · 댓글 7",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Doug Lea's Malloc",
+          "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+          "points": 21,
+          "comments": 7
+        }
+      ]
+    },
+    {
+      "id": "3180a066bc",
+      "title": "elementalsouls/Claude-BugHunter",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 21,
+      "heatReason": "스타 +1367",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "items": [
+        {
+          "source": "trending",
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "77933e13cc",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 20,
+      "heatReason": "HN 16점 · 댓글 3",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+          "url": "https://github.com/petabyt/clanker-rkqemu",
+          "points": 16,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "cfd2851c47",
+      "title": "obra/superpowers",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 20,
+      "heatReason": "스타 +819",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/obra/superpowers",
+      "items": [
+        {
+          "source": "trending",
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "cc19411e7f",
+      "title": "HKUDS/CLI-Anything",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 19,
+      "heatReason": "스타 +561",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "items": [
+        {
+          "source": "trending",
+          "title": "HKUDS/CLI-Anything",
+          "url": "https://github.com/HKUDS/CLI-Anything",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "3517f80a1e",
+      "title": "firecrawl/firecrawl",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 19,
+      "heatReason": "스타 +717",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/firecrawl/firecrawl",
+      "items": [
+        {
+          "source": "trending",
+          "title": "firecrawl/firecrawl",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "243241d5a7",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 18,
+      "heatReason": "HN 15점 · 댓글 1",
+      "sources": [
+        "hn"
+      ],
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+          "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+          "points": 15,
+          "comments": 1
+        }
+      ]
+    },
+    {
+      "id": "6eecc63a3e",
+      "title": "The Rise of Low Precision Floating Point",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 18,
+      "heatReason": "HN 17점 · 댓글 1",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://arxiv.org/abs/2611.00301",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The Rise of Low Precision Floating Point",
+          "url": "https://arxiv.org/abs/2611.00301",
+          "points": 17,
+          "comments": 1
+        }
+      ]
+    }
+  ],
+  "alerts": [],
+  "tools": [
+    {
+      "tool": "copilot",
+      "name": "GitHub Copilot",
+      "version": null,
+      "publishedAt": "2026-11-25T22:18:03.000Z",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "note": "Copilot code review billing will default to the organization",
+      "note_ko": "Copilot 코드 리뷰 청구 설정이 기본적으로 조직 단위로 지정됩니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "claude-code",
+      "name": "Claude Code",
+      "version": "v2.1.332",
+      "publishedAt": "2026-11-25T01:32:14Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+      "note": "Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names",
+      "note_ko": "MCP 서버의 스킬(베타)이 추가되었습니다. / 메뉴에 server:skill로 표시되며, 다른 스킬들은 기존 이름을 유지합니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "gemini-cli",
+      "name": "Gemini CLI",
+      "version": "v0.71.1",
+      "publishedAt": "2026-11-24T03:50:24Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1",
+      "note": "fix(patch): cherry-pick aafdfdf to release/v0.71.0-pr-30420 to patch version v0.71.0 and create version 0.71.1 by @gemin",
+      "note_ko": "aafdfdf 커밋을 release/v0.71.0-pr-30420에 체리픽하여 v0.71.0 패치 버전을 수정하고 0.71.1 버전을 생성했습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "codex",
+      "name": "Codex CLI",
+      "version": "rust-v0.172.0",
+      "publishedAt": "2026-11-24T00:03:55Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
+      "note": "Follow thread links from search results and transcripts to open saved conversations and nested agents in the terminal. (",
+      "note_ko": "검색 결과와 대화록의 스레드 링크를 따라 터미널에서 저장된 대화와 중첩 에이전트를 엽니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "cursor",
+      "name": "Cursor",
+      "version": null,
+      "publishedAt": "2026-11-06",
+      "url": "https://cursor.com/changelog/voice-chat",
+      "note": "Voice Chat with Agents",
+      "note_ko": "에이전트와의 음성 채팅",
+      "isRecent": false
+    }
+  ],
+  "rising": [
+    {
+      "fullName": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "description_ko": null,
+      "stars": 27590,
+      "delta7": 11226,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-16",
+          "stars": 6455
+        },
+        {
+          "date": "2026-11-17",
+          "stars": 7756
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 9818
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 11550
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 12921
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 14662
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 16364
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 18335
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 20384
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 21928
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 23425
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 25047
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 26426
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 27590
+        }
+      ]
+    },
+    {
+      "fullName": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "description_ko": "에이전트를 더 똑똑하게 만드는 지식 인프라로, 하나의 API를 통해 검색, 스크래핑 및 550개 이상의 데이터 제공자에 액세스합니다.",
+      "stars": 212461,
+      "delta7": 6078,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-20",
+          "stars": 204504
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 205496
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 206383
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 207259
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 208281
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 209246
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 210337
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 211171
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 211846
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 212461
+        }
+      ]
+    },
+    {
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "description_ko": "단 하나의 다운로더로 충분합니다.",
+      "stars": 20653,
+      "delta7": 6064,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-20",
+          "stars": 13035
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 13907
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 14589
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 15537
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 16789
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 17677
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 18558
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 19416
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 20049
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 20653
+        }
+      ]
+    },
+    {
+      "fullName": "HKUDS/CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "description_ko": "\"CLI-Anything: 모든 소프트웨어를 에이전트 네이티브로 만들기\" -- CLI-Hub: https://clianything.cc/",
+      "stars": 67689,
+      "delta7": 5483,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-10-31",
+          "stars": 57836
+        },
+        {
+          "date": "2026-11-01",
+          "stars": 57930
+        },
+        {
+          "date": "2026-11-02",
+          "stars": 58039
+        },
+        {
+          "date": "2026-11-03",
+          "stars": 58136
+        },
+        {
+          "date": "2026-11-04",
+          "stars": 58188
+        },
+        {
+          "date": "2026-11-05",
+          "stars": 58264
+        },
+        {
+          "date": "2026-11-06",
+          "stars": 58309
+        },
+        {
+          "date": "2026-11-07",
+          "stars": 58365
+        },
+        {
+          "date": "2026-11-08",
+          "stars": 58413
+        },
+        {
+          "date": "2026-11-09",
+          "stars": 58464
+        },
+        {
+          "date": "2026-11-10",
+          "stars": 58513
+        },
+        {
+          "date": "2026-11-11",
+          "stars": 58556
+        },
+        {
+          "date": "2026-11-12",
+          "stars": 58613
+        },
+        {
+          "date": "2026-11-13",
+          "stars": 58657
+        },
+        {
+          "date": "2026-11-14",
+          "stars": 58709
+        },
+        {
+          "date": "2026-11-15",
+          "stars": 58737
+        },
+        {
+          "date": "2026-11-16",
+          "stars": 58765
+        },
+        {
+          "date": "2026-11-17",
+          "stars": 58880
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 59238
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 59990
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 60762
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 61545
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 62206
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 62975
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 64111
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 65125
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 65904
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 66570
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 67124
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 67689
+        }
+      ]
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_ko": "실제로 작동하는 에이전틱 스킬 프레임워크이자 소프트웨어 개발 방법론입니다.",
+      "stars": 329298,
+      "delta7": 5443,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-10-31",
+          "stars": 309429
+        },
+        {
+          "date": "2026-11-01",
+          "stars": 310063
+        },
+        {
+          "date": "2026-11-02",
+          "stars": 310637
+        },
+        {
+          "date": "2026-11-03",
+          "stars": 311248
+        },
+        {
+          "date": "2026-11-04",
+          "stars": 311864
+        },
+        {
+          "date": "2026-11-05",
+          "stars": 312448
+        },
+        {
+          "date": "2026-11-06",
+          "stars": 313023
+        },
+        {
+          "date": "2026-11-07",
+          "stars": 313608
+        },
+        {
+          "date": "2026-11-08",
+          "stars": 314119
+        },
+        {
+          "date": "2026-11-09",
+          "stars": 314595
+        },
+        {
+          "date": "2026-11-10",
+          "stars": 315162
+        },
+        {
+          "date": "2026-11-11",
+          "stars": 315758
+        },
+        {
+          "date": "2026-11-12",
+          "stars": 316312
+        },
+        {
+          "date": "2026-11-13",
+          "stars": 316775
+        },
+        {
+          "date": "2026-11-14",
+          "stars": 317237
+        },
+        {
+          "date": "2026-11-15",
+          "stars": 317653
+        },
+        {
+          "date": "2026-11-16",
+          "stars": 318082
+        },
+        {
+          "date": "2026-11-17",
+          "stars": 318814
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 319533
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 321479
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 322285
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 322982
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 323855
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 324381
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 325440
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 326058
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 326871
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 327734
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 328509
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 329298
+        }
+      ]
+    },
+    {
+      "fullName": "zhouxiaoka/autoclip",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "description_ko": "오픈소스 OpusClip 대체재인 AutoClip은 로컬 우선 AI 클리핑 및 MCP 서버를 제공하며 구독료가 없습니다.",
+      "stars": 18266,
+      "delta7": 5292,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-20",
+          "stars": 11549
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 12337
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 12974
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 13761
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 14885
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 15713
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 16475
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 17209
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 17724
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 18266
+        }
+      ]
+    },
+    {
+      "fullName": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "description_ko": "일반적인 App Store 및 Google Play 거절 사유를 방지하세요.",
+      "stars": 8761,
+      "delta7": 5240,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-20",
+          "stars": 2082
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 2896
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 3521
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 4210
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 5288
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 6068
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 6650
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 7192
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 8055
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 8761
+        }
+      ]
+    },
+    {
+      "fullName": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description_ko": "Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, Pi를 위한 에디토리얼 다이어그램 디자인입니다.",
+      "stars": 75062,
+      "delta7": 5164,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-20",
+          "stars": 68825
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 69417
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 69898
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 70482
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 71303
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 72383
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 73326
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 74080
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 74577
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 75062
+        }
+      ]
+    },
+    {
+      "fullName": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description_ko": "Reddit, X, YouTube, HN, Polymarket 및 웹 전반에서 주제를 조사하고 사실에 기반한 요약을 종합하는 AI 에이전트 스킬입니다.",
+      "stars": 76976,
+      "delta7": 4831,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 68367
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 69354
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 70260
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 70984
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 71567
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 72145
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 72949
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 73715
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 74547
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 75318
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 75971
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 76473
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 76976
+        }
+      ]
+    },
+    {
+      "fullName": "jingyaogong/minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "description_ko": "🧠 2시간 만에 0부터 64M 대형 언어 모델을 직접 학습시켜 보세요.",
+      "stars": 72651,
+      "delta7": 4401,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-18",
+          "stars": 66222
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 66556
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 67163
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 67808
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 68250
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 68963
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 69819
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 70539
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 71238
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 71889
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 72315
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 72651
+        }
+      ]
+    }
+  ],
+  "newRepos": [],
+  "droppedRepos": [],
+  "kit": [
+    {
+      "fullName": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.",
+      "description_ko": "기존 앱의 동작을 검증하며 TypeScript, Python 등의 코드를 Rust로 점진적으로 재작성하세요.",
+      "stars": 11227,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "ersinkoc/phonebox",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "description_ko": "오래된 안드로이드폰을 Windows, Linux, macOS용 맞춤형 데스크 패널 및 터치 컨트롤 덱으로 전환합니다.",
+      "stars": 8466,
+      "kind": "OTHER",
+      "isNew": true
+    },
+    {
+      "fullName": "KKKKhazix/agent-autoloop",
+      "url": "https://github.com/KKKKhazix/agent-autoloop",
+      "description": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+      "description_ko": "명령줄 에이전트가 백그라운드에서 스스로 작업을 수주하고 끝까지 처리하며, 평소에는 방해하지 않다가 확신이 서지 않는 일에만 카드를 보내 결정을 요청합니다.",
+      "stars": 6796,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "XinaTian/MROffice",
+      "url": "https://github.com/XinaTian/MROffice",
+      "description": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+      "description_ko": "Microsoft Office와 가장 유사한 오픈소스 AI 오피스 스위트 에디터로, 브라우저에서 문서, 스프레드시트, 프레젠테이션, PDF, 코드를 지원합니다.",
+      "stars": 5610,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "description_ko": "Rust로 전부 다시 작성하지 말고 느린 5%만 다시 작성하세요. 파이썬, 노드, 루비 앱을 프로파일링하고 코딩 에이전트로 핵심 함수를 포팅한 뒤 동일하게 동작하는지 검증합니다.",
+      "stars": 4747,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "FrigadeHQ/yogurt",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "description": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+      "description_ko": "사용자 컴퓨터에 로컬로 저장되는 비공개 AI 회의록이며, Mac, Windows, Linux를 지원하는 Granola의 무료 오픈소스 대안입니다.",
+      "stars": 3849,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "description_ko": "The Super Game Agent는 100개 이상의 바이럴 게임을 리믹스할 수 있는 AI 에이전트용 유니티 및 언리얼이며, Claude Code, Codex, DeepSeek 등 20개 이상의 코딩 에이전트를 풀스택 AI 게임 스튜디오로 전환하여 WeChat, Douyin, TikTok, Telegram, itch.io 등에 3D 및 미니 게임을 빌드하",
+      "stars": 3092,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "caru-ini/stack-diagram",
+      "url": "https://github.com/caru-ini/stack-diagram",
+      "description": "Agent skill: describe your stack in a sentence, get an architecture diagram with official logos",
+      "description_ko": "에이전트 스킬: 스택을 한 문장으로 설명하고 공식 로고가 포함된 아키텍처 다이어그램을 받아보세요.",
+      "stars": 2989,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "description_ko": "어떤 하드웨어와 양자화 환경에서도 로컬 LLM의 서빙 속도를 최적화하는 에이전트 스킬입니다.",
+      "stars": 2932,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "DIYgod/pinky",
+      "url": "https://github.com/DIYgod/pinky",
+      "description": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.",
+      "description_ko": "macOS, Windows, Linux의 모든 MCP 에이전트나 Pinky를 사용하여 사용자가 개입하면서 AI가 내 아이폰이나 안드로이드폰을 직접 조작할 수 있게 해줍니다.",
+      "stars": 2874,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
+      "description_ko": "GitHub의 무료 러너에서 20대의 서로 다른 스마트폰을 대상으로 20명의 AI 테스터를 병렬 구동: iOS 시뮬레이터와 안드로이드 에뮬레이터에서 깨진 플로우, 번역, 레이아웃 및 접근성 버그를 찾는 Claude Code 에이전트",
+      "stars": 2740,
+      "kind": "AGENT",
+      "isNew": true
+    },
+    {
+      "fullName": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "description_ko": "Google Antigravity(CLI/Desktop/IDE)용 비침습적 MCP 가속기 플러그인으로, 네이티브 UI나 diff에 영향을 주지 않으면서 LLM 턴(-34%), 토큰 할당량(-31%), 업로드 트래픽(-40%)을 줄여줍니다.",
+      "stars": 2504,
+      "kind": "MCP",
+      "isNew": true
+    }
+  ],
+  "keywords": [
+    {
+      "term": "게임",
+      "today": 4,
+      "avg7": 0.14,
+      "delta": 3.86,
+      "isNew": false
+    },
+    {
+      "term": "개발",
+      "today": 3,
+      "avg7": 0.29,
+      "delta": 2.71,
+      "isNew": false
+    },
+    {
+      "term": "model",
+      "today": 3,
+      "avg7": 1,
+      "delta": 2,
+      "isNew": false
+    },
+    {
+      "term": "5.0",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "beach",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "change",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "floating",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "floating point",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "kmart",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "manhattan",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "manhattan beach",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "pocketbase",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "run",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "sfo",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "주소",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "github",
+      "today": 3,
+      "avg7": 1.14,
+      "delta": 1.86,
+      "isNew": false
+    },
+    {
+      "term": "gmail",
+      "today": 2,
+      "avg7": 0.14,
+      "delta": 1.86,
+      "isNew": false
+    },
+    {
+      "term": "point",
+      "today": 2,
+      "avg7": 0.14,
+      "delta": 1.86,
+      "isNew": false
+    },
+    {
+      "term": "tiny",
+      "today": 2,
+      "avg7": 0.14,
+      "delta": 1.86,
+      "isNew": false
+    },
+    {
+      "term": "터미널",
+      "today": 2,
+      "avg7": 0.14,
+      "delta": 1.86,
+      "isNew": false
+    }
+  ],
+  "papers": [
+    {
+      "id": "2611.34945",
+      "title": "MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects",
+      "category": "cs.HC",
+      "url": "https://arxiv.org/abs/2611.34945v1",
+      "publishedAt": "2026-11-25T18:59:59Z"
+    },
+    {
+      "id": "2611.34944",
+      "title": "AnyCam: Anything Can Represent Camera for Video Generation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34944v1",
+      "publishedAt": "2026-11-25T18:59:59Z"
+    },
+    {
+      "id": "2611.34943",
+      "title": "Tracking Any Point with Agentic Visual Reasoning",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34943v1",
+      "publishedAt": "2026-11-25T18:59:58Z"
+    },
+    {
+      "id": "2611.34942",
+      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "category": "cs.NI",
+      "url": "https://arxiv.org/abs/2611.34942v1",
+      "publishedAt": "2026-11-25T18:59:57Z"
+    },
+    {
+      "id": "2611.34941",
+      "title": "Improving and Expanding Video Editing Capabilities Without Videos",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34941v1",
+      "publishedAt": "2026-11-25T18:59:55Z"
+    },
+    {
+      "id": "2611.34940",
+      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34940v1",
+      "publishedAt": "2026-11-25T18:59:46Z"
+    },
+    {
+      "id": "2611.34939",
+      "title": "A Mesh for Every Moment",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34939v1",
+      "publishedAt": "2026-11-25T18:59:45Z"
+    },
+    {
+      "id": "2611.34938",
+      "title": "Tokenisation is not in APX",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34938v1",
+      "publishedAt": "2026-11-25T18:59:38Z"
+    },
+    {
+      "id": "2611.34936",
+      "title": "DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34936v1",
+      "publishedAt": "2026-11-25T18:59:36Z"
+    },
+    {
+      "id": "2611.34935",
+      "title": "Can image generation help visual reasoning? An empirical study",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34935v1",
+      "publishedAt": "2026-11-25T18:59:31Z"
+    },
+    {
+      "id": "2611.34934",
+      "title": "Attack Policy Selection can Mislead Monitor Evaluators",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34934v1",
+      "publishedAt": "2026-11-25T18:59:28Z"
+    },
+    {
+      "id": "2611.34932",
+      "title": "MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34932v1",
+      "publishedAt": "2026-11-25T18:59:23Z"
+    },
+    {
+      "id": "2611.34931",
+      "title": "DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34931v1",
+      "publishedAt": "2026-11-25T18:59:14Z"
+    },
+    {
+      "id": "2611.34930",
+      "title": "A gene informed benchmark for BioScoring of pathology foundation models",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34930v1",
+      "publishedAt": "2026-11-25T18:59:13Z"
+    },
+    {
+      "id": "2611.34929",
+      "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34929v1",
+      "publishedAt": "2026-11-25T18:59:12Z"
+    },
+    {
+      "id": "2611.34928",
+      "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34928v1",
+      "publishedAt": "2026-11-25T18:59:11Z"
+    },
+    {
+      "id": "2611.34925",
+      "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34925v1",
+      "publishedAt": "2026-11-25T18:58:56Z"
+    },
+    {
+      "id": "2611.34923",
+      "title": "Mixture-of-Loops Transformer",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34923v1",
+      "publishedAt": "2026-11-25T18:58:53Z"
+    },
+    {
+      "id": "2611.34921",
+      "title": "Bound Entanglement with Negative Partial Transpose Exists",
+      "category": "quant-ph",
+      "url": "https://arxiv.org/abs/2611.34921v1",
+      "publishedAt": "2026-11-25T18:58:48Z"
+    },
+    {
+      "id": "2611.34920",
+      "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34920v1",
+      "publishedAt": "2026-11-25T18:58:42Z"
+    },
+    {
+      "id": "2611.34915",
+      "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34915v1",
+      "publishedAt": "2026-11-25T18:57:52Z"
+    },
+    {
+      "id": "2611.34914",
+      "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34914v1",
+      "publishedAt": "2026-11-25T18:57:29Z"
+    },
+    {
+      "id": "2611.34912",
+      "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34912v1",
+      "publishedAt": "2026-11-25T18:57:14Z"
+    },
+    {
+      "id": "2611.34911",
+      "title": "Linear Single-Source Shortest Path, Almost",
+      "category": "cs.DS",
+      "url": "https://arxiv.org/abs/2611.34911v1",
+      "publishedAt": "2026-11-25T18:56:32Z"
+    },
+    {
+      "id": "2611.34907",
+      "title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34907v1",
+      "publishedAt": "2026-11-25T18:54:03Z"
+    },
+    {
+      "id": "2611.34905",
+      "title": "Sliding-Window Detection of Hidden Regimes under Stochastic Switching",
+      "category": "math.PR",
+      "url": "https://arxiv.org/abs/2611.34905v1",
+      "publishedAt": "2026-11-25T18:53:46Z"
+    },
+    {
+      "id": "2611.34904",
+      "title": "Product-Linear POSIX Parsing",
+      "category": "cs.FL",
+      "url": "https://arxiv.org/abs/2611.34904v1",
+      "publishedAt": "2026-11-25T18:53:43Z"
+    },
+    {
+      "id": "2611.34903",
+      "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34903v1",
+      "publishedAt": "2026-11-25T18:53:10Z"
+    },
+    {
+      "id": "2611.34899",
+      "title": "Enhancing Maritime Domain Awareness using Latent Space Representations",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34899v1",
+      "publishedAt": "2026-11-25T18:51:36Z"
+    },
+    {
+      "id": "2611.34897",
+      "title": "Computing Normal-Form Correlated Equilibria in Extensive-Form Games is in PPAD",
+      "category": "cs.GT",
+      "url": "https://arxiv.org/abs/2611.34897v1",
+      "publishedAt": "2026-11-25T18:48:36Z"
+    },
+    {
+      "id": "2611.34894",
+      "title": "What a Drop Reveals: Sim-to-Real Material Estimation for Deformable Objects from Video",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34894v1",
+      "publishedAt": "2026-11-25T18:47:56Z"
+    },
+    {
+      "id": "2611.34888",
+      "title": "The Look-Elsewhere Effect in Searches for New Physics: from Classical Methods to Machine Learning",
+      "category": "hep-ph",
+      "url": "https://arxiv.org/abs/2611.34888v1",
+      "publishedAt": "2026-11-25T18:45:39Z"
+    },
+    {
+      "id": "2611.34887",
+      "title": "Interpretable and Accurate Hybrid Decision Trees with Selective Case-Based Splits",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34887v1",
+      "publishedAt": "2026-11-25T18:45:35Z"
+    },
+    {
+      "id": "2611.34884",
+      "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34884v1",
+      "publishedAt": "2026-11-25T18:40:47Z"
+    },
+    {
+      "id": "2611.34881",
+      "title": "Stranger Things: When Objects Appear Without Their Typical Neighbors",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34881v1",
+      "publishedAt": "2026-11-25T18:39:28Z"
+    },
+    {
+      "id": "2611.34877",
+      "title": "Towards Closing the Performance Gap in Cross-Modal Place Recognition",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34877v1",
+      "publishedAt": "2026-11-25T18:38:09Z"
+    },
+    {
+      "id": "2611.34876",
+      "title": "SoK: When FL Clients Cannot Train -- Delegated Federated Learning for IoT",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34876v1",
+      "publishedAt": "2026-11-25T18:37:29Z"
+    },
+    {
+      "id": "2611.34875",
+      "title": "How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+      "category": "cs.SE",
+      "url": "https://arxiv.org/abs/2611.34875v1",
+      "publishedAt": "2026-11-25T18:37:06Z"
+    },
+    {
+      "id": "2611.34873",
+      "title": "Robust large-scale approximate solutions of the constrained Kemeny aggregation ranking problem",
+      "category": "cs.DS",
+      "url": "https://arxiv.org/abs/2611.34873v1",
+      "publishedAt": "2026-11-25T18:36:13Z"
+    },
+    {
+      "id": "2611.34870",
+      "title": "Shape-Aware Three-Way Merge for RDF Knowledge Graphs: The schema defines the conflict: an implementation and evaluation",
+      "category": "cs.DB",
+      "url": "https://arxiv.org/abs/2611.34870v1",
+      "publishedAt": "2026-11-25T18:34:46Z"
+    },
+    {
+      "id": "2611.34869",
+      "title": "Pinwheel Scheduling is PSPACE-Complete",
+      "category": "cs.DS",
+      "url": "https://arxiv.org/abs/2611.34869v1",
+      "publishedAt": "2026-11-25T18:34:18Z"
+    },
+    {
+      "id": "2611.34868",
+      "title": "A Survey of Security, Privacy, and Ethics of Large Language Models in Telecom",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34868v1",
+      "publishedAt": "2026-11-25T18:33:07Z"
+    },
+    {
+      "id": "2611.34864",
+      "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34864v1",
+      "publishedAt": "2026-11-25T18:30:43Z"
+    },
+    {
+      "id": "2611.34863",
+      "title": "Focus Only on What's Important: Training-Free Focus Maps for Frozen Vision Transformers in Long-Video Object Segmentation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34863v1",
+      "publishedAt": "2026-11-25T18:30:28Z"
+    },
+    {
+      "id": "2611.34862",
+      "title": "BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34862v1",
+      "publishedAt": "2026-11-25T18:29:36Z"
+    },
+    {
+      "id": "2611.34861",
+      "title": "Last-Iterate Equilibrium Learning in Symmetric Congestion Games under Semi-Bandit Feedback",
+      "category": "cs.GT",
+      "url": "https://arxiv.org/abs/2611.34861v1",
+      "publishedAt": "2026-11-25T18:29:27Z"
+    },
+    {
+      "id": "2611.34860",
+      "title": "DocDUR-Net: Degradation-Aware Unified Document Image Restoration",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34860v1",
+      "publishedAt": "2026-11-25T18:29:14Z"
+    },
+    {
+      "id": "2611.34859",
+      "title": "Model Weights, Airlocks and Sandboxes: A Call for Technical Validation of Re-identification Tests under the EDPB Anonymisation Guidelines",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34859v1",
+      "publishedAt": "2026-11-25T18:28:20Z"
+    },
+    {
+      "id": "2611.34858",
+      "title": "From Prediction to Decision: Decision-Focused Fine-Tuning of Autoregressive Tabular Transformers for Cost-Sensitive Financial Events",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34858v1",
+      "publishedAt": "2026-11-25T18:27:48Z"
+    },
+    {
+      "id": "2611.34857",
+      "title": "An offset--drift Kalman filter for continuous emotion recognition and annotation from sparse human reviews",
+      "category": "cs.SD",
+      "url": "https://arxiv.org/abs/2611.34857v1",
+      "publishedAt": "2026-11-25T18:27:22Z"
+    },
+    {
+      "id": "2611.34854",
+      "title": "TIDE-Flow: Fine-Grained Temporal Evidence and Structured Displacement Matching for Spike Optical Flow",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34854v1",
+      "publishedAt": "2026-11-25T18:26:42Z"
+    },
+    {
+      "id": "2611.34852",
+      "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34852v1",
+      "publishedAt": "2026-11-25T18:25:30Z"
+    },
+    {
+      "id": "2611.34849",
+      "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34849v1",
+      "publishedAt": "2026-11-25T18:23:41Z"
+    },
+    {
+      "id": "2611.34848",
+      "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34848v1",
+      "publishedAt": "2026-11-25T18:23:07Z"
+    },
+    {
+      "id": "2611.34843",
+      "title": "Probing Visual Idiosyncrasies in Text-to-Image Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34843v1",
+      "publishedAt": "2026-11-25T18:20:18Z"
+    },
+    {
+      "id": "2611.34841",
+      "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34841v1",
+      "publishedAt": "2026-11-25T18:19:02Z"
+    },
+    {
+      "id": "2611.34840",
+      "title": "Provably Efficient Offline Discounted Reinforcement Learning under Recursive Entropic Risk",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34840v1",
+      "publishedAt": "2026-11-25T18:18:53Z"
+    },
+    {
+      "id": "2611.34839",
+      "title": "Diffusion Steering via Adaptive Reward Estimation and Resampling",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34839v1",
+      "publishedAt": "2026-11-25T18:18:51Z"
+    },
+    {
+      "id": "2611.34835",
+      "title": "Full Structure Recovery of Linearized Reed-Solomon Codes",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34835v1",
+      "publishedAt": "2026-11-25T18:14:13Z"
+    },
+    {
+      "id": "2611.34832",
+      "title": "Proverbs As A Window On Collective Prescriptions",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34832v1",
+      "publishedAt": "2026-11-25T18:12:23Z"
+    },
+    {
+      "id": "2611.34831",
+      "title": "Repairing the Trustworthiness of Distilled Language Models",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34831v1",
+      "publishedAt": "2026-11-25T18:12:20Z"
+    },
+    {
+      "id": "2611.34830",
+      "title": "Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34830v1",
+      "publishedAt": "2026-11-25T18:11:49Z"
+    },
+    {
+      "id": "2611.34828",
+      "title": "Beyond Feature Fusion: Sensor-Grounded Semantic-Spiking Learning for Robust Object Detection",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34828v1",
+      "publishedAt": "2026-11-25T18:10:24Z"
+    },
+    {
+      "id": "2611.34826",
+      "title": "Gradient TD($λ$) for Non-Linear Function Approximation",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34826v1",
+      "publishedAt": "2026-11-25T18:08:06Z"
+    },
+    {
+      "id": "2611.34825",
+      "title": "Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34825v1",
+      "publishedAt": "2026-11-25T18:08:01Z"
+    },
+    {
+      "id": "2611.34823",
+      "title": "The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34823v1",
+      "publishedAt": "2026-11-25T18:07:44Z"
+    },
+    {
+      "id": "2611.34821",
+      "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34821v1",
+      "publishedAt": "2026-11-25T18:04:31Z"
+    },
+    {
+      "id": "2611.34819",
+      "title": "VulnSafe: Measuring Vulnerability-Aware Relational Safety in Large Language Models",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34819v1",
+      "publishedAt": "2026-11-25T18:03:09Z"
+    },
+    {
+      "id": "2611.34818",
+      "title": "Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34818v1",
+      "publishedAt": "2026-11-25T18:03:00Z"
+    },
+    {
+      "id": "2611.34816",
+      "title": "Transferring Architecture as an Optimization Prior",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34816v1",
+      "publishedAt": "2026-11-25T18:01:49Z"
+    },
+    {
+      "id": "2611.34814",
+      "title": "Deterministic Verification and Computation of Real Matrix Products Have the Same Arithmetic Exponent",
+      "category": "cs.CC",
+      "url": "https://arxiv.org/abs/2611.34814v1",
+      "publishedAt": "2026-11-25T18:01:25Z"
+    },
+    {
+      "id": "2611.34813",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34813v1",
+      "publishedAt": "2026-11-25T18:01:22Z"
+    },
+    {
+      "id": "2611.34811",
+      "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34811v1",
+      "publishedAt": "2026-11-25T17:59:24Z"
+    },
+    {
+      "id": "2611.34810",
+      "title": "WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34810v1",
+      "publishedAt": "2026-11-25T17:58:06Z"
+    },
+    {
+      "id": "2611.34807",
+      "title": "On the Distance Properties of Huffman Sequences",
+      "category": "cs.IT",
+      "url": "https://arxiv.org/abs/2611.34807v1",
+      "publishedAt": "2026-11-25T17:57:08Z"
+    },
+    {
+      "id": "2611.34805",
+      "title": "Barron Smoothness for Layers in Deep Neural Networks",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34805v1",
+      "publishedAt": "2026-11-25T17:56:02Z"
+    },
+    {
+      "id": "2611.34803",
+      "title": "$\\mathsf{AC}^0 \\not\\subseteq \\mathsf{BQAC}^0/\\mathsf{qpoly}$ via Sublinear-Degree Pauli Approximation",
+      "category": "cs.CC",
+      "url": "https://arxiv.org/abs/2611.34803v1",
+      "publishedAt": "2026-11-25T17:53:53Z"
+    },
+    {
+      "id": "2611.34801",
+      "title": "Guidance as Variance Matching",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34801v1",
+      "publishedAt": "2026-11-25T17:53:37Z"
+    },
+    {
+      "id": "2611.34799",
+      "title": "Split-RL: Local Conflict Resolution in Reinforcement Learning",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34799v1",
+      "publishedAt": "2026-11-25T17:52:23Z"
+    },
+    {
+      "id": "2611.34795",
+      "title": "CIRKDV2: Cross-Image Relational Knowledge Distillation with Contextual Modeling for Efficient Semantic Segmentation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34795v1",
+      "publishedAt": "2026-11-25T17:49:00Z"
+    },
+    {
+      "id": "2611.34792",
+      "title": "Monotone Crossing Lattices for Exact Binary Optimization Encodings on Rydberg Arrays",
+      "category": "quant-ph",
+      "url": "https://arxiv.org/abs/2611.34792v1",
+      "publishedAt": "2026-11-25T17:46:59Z"
+    },
+    {
+      "id": "2611.34785",
+      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34785v1",
+      "publishedAt": "2026-11-25T17:42:31Z"
+    },
+    {
+      "id": "2611.34783",
+      "title": "SceneDesigner3D: Agentic Evolutionary Search for Principled Rearrangement of 3D Indoor Scenes",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34783v1",
+      "publishedAt": "2026-11-25T17:41:34Z"
+    },
+    {
+      "id": "2611.34782",
+      "title": "Generation as Reverse Encoding",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34782v1",
+      "publishedAt": "2026-11-25T17:40:56Z"
+    },
+    {
+      "id": "2611.34781",
+      "title": "Comparative Study of Deep Learning Architectures for Brain Tumour Classification",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34781v1",
+      "publishedAt": "2026-11-25T17:40:22Z"
+    },
+    {
+      "id": "2611.34779",
+      "title": "Adaptive Reliability Reserves for Residential Battery Fleets",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34779v1",
+      "publishedAt": "2026-11-25T17:39:17Z"
+    },
+    {
+      "id": "2611.34778",
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34778v1",
+      "publishedAt": "2026-11-25T17:39:10Z"
+    },
+    {
+      "id": "2611.34777",
+      "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34777v1",
+      "publishedAt": "2026-11-25T17:38:00Z"
+    },
+    {
+      "id": "2611.34776",
+      "title": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34776v1",
+      "publishedAt": "2026-11-25T17:37:49Z"
+    },
+    {
+      "id": "2611.34770",
+      "title": "Make the Adversary Spend More: Stateful Deception as a Cost-Exchange Primitive for AI-Era Cyber Defense",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34770v1",
+      "publishedAt": "2026-11-25T17:35:27Z"
+    },
+    {
+      "id": "2611.34767",
+      "title": "When to Trust a PFN: Detecting Harmful Shift in Tabular Foundation Models",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34767v1",
+      "publishedAt": "2026-11-25T17:34:16Z"
+    },
+    {
+      "id": "2611.34764",
+      "title": "Anytime-Valid Sequential Verification for Sensing-Efficient Robot Navigation under Perception Uncertainty",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34764v1",
+      "publishedAt": "2026-11-25T17:32:43Z"
+    },
+    {
+      "id": "2611.34763",
+      "title": "InterConRank: Joint Node Centrality in Interconnected Heterogeneous Networks",
+      "category": "cs.SI",
+      "url": "https://arxiv.org/abs/2611.34763v1",
+      "publishedAt": "2026-11-25T17:32:23Z"
+    },
+    {
+      "id": "2611.34762",
+      "title": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34762v1",
+      "publishedAt": "2026-11-25T17:30:37Z"
+    },
+    {
+      "id": "2611.34760",
+      "title": "One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34760v1",
+      "publishedAt": "2026-11-25T17:29:33Z"
+    },
+    {
+      "id": "2611.34759",
+      "title": "Minimizing Optical Circuit Reconfigurations for Concurrent Collectives",
+      "category": "cs.NI",
+      "url": "https://arxiv.org/abs/2611.34759v1",
+      "publishedAt": "2026-11-25T17:29:21Z"
+    },
+    {
+      "id": "2611.34758",
+      "title": "Reading Fine-Tuning Diffs Through Lenses: Model Diffing for Backdoor Detection",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34758v1",
+      "publishedAt": "2026-11-25T17:28:59Z"
+    },
+    {
+      "id": "2611.34756",
+      "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34756v1",
+      "publishedAt": "2026-11-25T17:27:31Z"
+    },
+    {
+      "id": "2611.34754",
+      "title": "AutoRSP: An AI Agent for Radar Sensing Pipeline Design",
+      "category": "cs.NI",
+      "url": "https://arxiv.org/abs/2611.34754v1",
+      "publishedAt": "2026-11-25T17:26:36Z"
+    },
+    {
+      "id": "2611.34751",
+      "title": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34751v1",
+      "publishedAt": "2026-11-25T17:25:56Z"
+    },
+    {
+      "id": "2611.34750",
+      "title": "SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34750v1",
+      "publishedAt": "2026-11-25T17:25:17Z"
+    },
+    {
+      "id": "2611.34746",
+      "title": "BRIAR: Martingale Belief Smoothing on Bifurcation-Guided Reasoning Trees",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34746v1",
+      "publishedAt": "2026-11-25T17:23:23Z"
+    },
+    {
+      "id": "2611.34745",
+      "title": "How Well Do Vision-Language Scene Graphs Serve as Memory for Embodied Question Answering?",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34745v1",
+      "publishedAt": "2026-11-25T17:23:01Z"
+    },
+    {
+      "id": "2611.34741",
+      "title": "ELMO: Emergent Representations In Imitation Learning Via Dynamic Hierarchical Action Chunking",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34741v1",
+      "publishedAt": "2026-11-25T17:19:06Z"
+    },
+    {
+      "id": "2611.34740",
+      "title": "Unitary Synthesis with a Unary Tracker",
+      "category": "quant-ph",
+      "url": "https://arxiv.org/abs/2611.34740v1",
+      "publishedAt": "2026-11-25T17:19:01Z"
+    },
+    {
+      "id": "2611.34739",
+      "title": "Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34739v1",
+      "publishedAt": "2026-11-25T17:18:15Z"
+    },
+    {
+      "id": "2611.34734",
+      "title": "From NP-Hardness to Exact Tractability Through Sample Abundance",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34734v1",
+      "publishedAt": "2026-11-25T17:16:26Z"
+    },
+    {
+      "id": "2611.34733",
+      "title": "Min-Plus Products and Dynamic Programming with Few Violations of the Adjacent Monge Inequalities",
+      "category": "cs.DS",
+      "url": "https://arxiv.org/abs/2611.34733v1",
+      "publishedAt": "2026-11-25T17:15:38Z"
+    },
+    {
+      "id": "2611.34730",
+      "title": "WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34730v1",
+      "publishedAt": "2026-11-25T17:14:27Z"
+    },
+    {
+      "id": "2611.34728",
+      "title": "Low-degree hardness rules out eigenvalue tests but not eigenvector tests",
+      "category": "cs.CC",
+      "url": "https://arxiv.org/abs/2611.34728v1",
+      "publishedAt": "2026-11-25T17:13:26Z"
+    },
+    {
+      "id": "2611.34726",
+      "title": "Hierarchical Graph Metanetworks",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34726v1",
+      "publishedAt": "2026-11-25T17:12:08Z"
+    },
+    {
+      "id": "2611.34725",
+      "title": "Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34725v1",
+      "publishedAt": "2026-11-25T17:10:46Z"
+    },
+    {
+      "id": "2611.34724",
+      "title": "LiDAR Intensity Reconstruction with Limited Real Data: An Architecture Benchmark under Fixed-Epoch Training",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34724v1",
+      "publishedAt": "2026-11-25T17:10:43Z"
+    },
+    {
+      "id": "2611.34723",
+      "title": "Robust Recourse under Causal Graph Ambiguity",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34723v1",
+      "publishedAt": "2026-11-25T17:10:34Z"
+    },
+    {
+      "id": "2611.34721",
+      "title": "Privileged On-Policy Distillation for Calibrated Alzheimer's Diagnosis With Missing Modalities",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34721v1",
+      "publishedAt": "2026-11-25T17:09:34Z"
+    },
+    {
+      "id": "2611.34719",
+      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34719v1",
+      "publishedAt": "2026-11-25T17:09:32Z"
+    },
+    {
+      "id": "2611.34714",
+      "title": "Higher-Order Generation of First-Order Theories",
+      "category": "cs.LO",
+      "url": "https://arxiv.org/abs/2611.34714v1",
+      "publishedAt": "2026-11-25T17:07:35Z"
+    },
+    {
+      "id": "2611.34711",
+      "title": "Spec2Weights: Certifying Networks that a Language Model Writes from a Specification",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34711v1",
+      "publishedAt": "2026-11-25T17:05:38Z"
+    },
+    {
+      "id": "2611.34710",
+      "title": "Toward a human-friendly proof of a polynomial bound for the Directed Grid Theorem",
+      "category": "math.CO",
+      "url": "https://arxiv.org/abs/2611.34710v1",
+      "publishedAt": "2026-11-25T17:04:08Z"
+    },
+    {
+      "id": "2611.34709",
+      "title": "Decision and Support Mechanisms under Platform Information Overload: A Generative-Agent Experiment on College Application",
+      "category": "cs.CY",
+      "url": "https://arxiv.org/abs/2611.34709v1",
+      "publishedAt": "2026-11-25T17:04:02Z"
+    },
+    {
+      "id": "2611.34708",
+      "title": "From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34708v1",
+      "publishedAt": "2026-11-25T17:01:07Z"
+    },
+    {
+      "id": "2611.34707",
+      "title": "When the Proxy Is Wrong: Mismatch-Corrected Bandits for Adaptive Data Sampling",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34707v1",
+      "publishedAt": "2026-11-25T17:00:51Z"
+    },
+    {
+      "id": "2611.34703",
+      "title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34703v1",
+      "publishedAt": "2026-11-25T16:59:27Z"
+    },
+    {
+      "id": "2611.34702",
+      "title": "Effect of class proportion shifts on classifier curvature",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34702v1",
+      "publishedAt": "2026-11-25T16:58:52Z"
+    },
+    {
+      "id": "2611.34700",
+      "title": "Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34700v1",
+      "publishedAt": "2026-11-25T16:58:12Z"
+    },
+    {
+      "id": "2611.34698",
+      "title": "A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34698v1",
+      "publishedAt": "2026-11-25T16:54:15Z"
+    },
+    {
+      "id": "2611.34696",
+      "title": "Distance from the Truth: Why Fragmented Merchant Underwriting Misses Risk, and What Source-Attributable Evidence Changes",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34696v1",
+      "publishedAt": "2026-11-25T16:53:38Z"
+    },
+    {
+      "id": "2611.34693",
+      "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34693v1",
+      "publishedAt": "2026-11-25T16:52:46Z"
+    },
+    {
+      "id": "2611.34692",
+      "title": "Is Chaotic Dynamics Enhancing Particle Swarm Optimization? An Anytime Performance Assessment",
+      "category": "cs.NE",
+      "url": "https://arxiv.org/abs/2611.34692v1",
+      "publishedAt": "2026-11-25T16:52:15Z"
+    },
+    {
+      "id": "2611.34690",
+      "title": "PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34690v1",
+      "publishedAt": "2026-11-25T16:50:03Z"
+    },
+    {
+      "id": "2611.34687",
+      "title": "Evacuation Traffic Prediction for Dynamic Transportation Networks over Multiple Hurricanes: A Generalized Graph Learning Approach",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34687v1",
+      "publishedAt": "2026-11-25T16:48:09Z"
+    },
+    {
+      "id": "2611.34686",
+      "title": "Technical Report MEG2text: Beyond Alignment in Non-Invasive Brain-to-Text",
+      "category": "cs.CL",
+      "url": "https://arxiv.org/abs/2611.34686v1",
+      "publishedAt": "2026-11-25T16:47:01Z"
+    },
+    {
+      "id": "2611.34684",
+      "title": "BridgeHammer: DNN Backdoor Attack via CPU-iGPU Shared-memory Rowhammer",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34684v1",
+      "publishedAt": "2026-11-25T16:45:59Z"
+    },
+    {
+      "id": "2611.34681",
+      "title": "Find the Clue, Not the Scene: Rethinking Reasoning for Entity Recognition in Vision-Language Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34681v1",
+      "publishedAt": "2026-11-25T16:44:26Z"
+    },
+    {
+      "id": "2611.34680",
+      "title": "Neural Rendering Compiler: Generative Video Models as Programmable Renderers",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34680v1",
+      "publishedAt": "2026-11-25T16:44:16Z"
+    },
+    {
+      "id": "2611.34678",
+      "title": "Provably Efficient Concave Utility Reinforcement Learning with Linear Function Approximation",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34678v1",
+      "publishedAt": "2026-11-25T16:42:06Z"
+    },
+    {
+      "id": "2611.34675",
+      "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34675v1",
+      "publishedAt": "2026-11-25T16:39:10Z"
+    },
+    {
+      "id": "2611.34673",
+      "title": "Supporting Without Taking Over: AI Support in Gratitude Writing",
+      "category": "cs.HC",
+      "url": "https://arxiv.org/abs/2611.34673v1",
+      "publishedAt": "2026-11-25T16:38:14Z"
+    },
+    {
+      "id": "2611.34671",
+      "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34671v1",
+      "publishedAt": "2026-11-25T16:37:10Z"
+    },
+    {
+      "id": "2611.34670",
+      "title": "Autonomous Ergodic Robotic Palpation for Elastic Mapping of Curved Soft Tissues",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34670v1",
+      "publishedAt": "2026-11-25T16:36:46Z"
+    },
+    {
+      "id": "2611.34669",
+      "title": "An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform",
+      "category": "cs.AR",
+      "url": "https://arxiv.org/abs/2611.34669v1",
+      "publishedAt": "2026-11-25T16:36:19Z"
+    },
+    {
+      "id": "2611.34667",
+      "title": "Learning to Be Truncated: Preparing LLM Checkpoints for SVD Compression",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34667v1",
+      "publishedAt": "2026-11-25T16:35:40Z"
+    },
+    {
+      "id": "2611.34664",
+      "title": "The asymptotic spectrum of tensors is connected",
+      "category": "cs.CC",
+      "url": "https://arxiv.org/abs/2611.34664v1",
+      "publishedAt": "2026-11-25T16:35:00Z"
+    },
+    {
+      "id": "2611.34662",
+      "title": "Multi-Party Authorization of Maintenance Prescriptions on a Permissioned Blockchain",
+      "category": "cs.SE",
+      "url": "https://arxiv.org/abs/2611.34662v1",
+      "publishedAt": "2026-11-25T16:32:38Z"
+    },
+    {
+      "id": "2611.34658",
+      "title": "FeaXDrive2: Body-Scene Spatial Grounding for Feasibility-Aware Generative Driving",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34658v1",
+      "publishedAt": "2026-11-25T16:30:15Z"
+    },
+    {
+      "id": "2611.34657",
+      "title": "Counting Beyond Frames: Codec Motion Tells Frozen Diffusion VLMs How Many",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34657v1",
+      "publishedAt": "2026-11-25T16:30:09Z"
+    },
+    {
+      "id": "2611.34656",
+      "title": "Do We Still Need Reinforcement Learning When We Can Read the World Model?",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34656v1",
+      "publishedAt": "2026-11-25T16:29:37Z"
+    },
+    {
+      "id": "2611.34655",
+      "title": "Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34655v1",
+      "publishedAt": "2026-11-25T16:29:17Z"
+    },
+    {
+      "id": "2611.34649",
+      "title": "Atunda: Building an Afrogenic Dance Movement Dataset for AI-Driven Classification",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34649v1",
+      "publishedAt": "2026-11-25T16:25:43Z"
+    },
+    {
+      "id": "2611.34647",
+      "title": "The Hawkes Hypergraph Copy Model: A Semi-mechanistic Generative Model for Temporal Hypergraphs",
+      "category": "cs.SI",
+      "url": "https://arxiv.org/abs/2611.34647v1",
+      "publishedAt": "2026-11-25T16:25:26Z"
+    },
+    {
+      "id": "2611.34646",
+      "title": "REE: A Scientific Research Entrance Exam for AI Agents",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34646v1",
+      "publishedAt": "2026-11-25T16:25:19Z"
+    },
+    {
+      "id": "2611.34645",
+      "title": "A Hard Background Pairing Transfers across Classifiers and Images",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34645v1",
+      "publishedAt": "2026-11-25T16:24:54Z"
+    },
+    {
+      "id": "2611.34644",
+      "title": "Motion Beyond Pixels: Learning Future Visual Representations for Object-Centric Dynamics",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34644v1",
+      "publishedAt": "2026-11-25T16:24:11Z"
+    },
+    {
+      "id": "2611.34641",
+      "title": "Distractor-Robust Reinforcement Learning via Variational Bisimulation",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34641v1",
+      "publishedAt": "2026-11-25T16:21:31Z"
+    },
+    {
+      "id": "2611.34640",
+      "title": "PRAM: Activating Latent Multimodal Knowledge through Partwise Reasoning",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34640v1",
+      "publishedAt": "2026-11-25T16:21:29Z"
+    },
+    {
+      "id": "2611.34637",
+      "title": "Carrying Feature Ablations Across Sparse Autoencoder Seeds",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34637v1",
+      "publishedAt": "2026-11-25T16:20:40Z"
+    },
+    {
+      "id": "2611.34635",
+      "title": "ZeroHero: Training Small Language Agents from Scratch",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34635v1",
+      "publishedAt": "2026-11-25T16:20:13Z"
+    },
+    {
+      "id": "2611.34634",
+      "title": "LatentRL-QAS: Transfer via Latent Reinforcement Learning for Quantum Architecture Search",
+      "category": "quant-ph",
+      "url": "https://arxiv.org/abs/2611.34634v1",
+      "publishedAt": "2026-11-25T16:20:02Z"
+    },
+    {
+      "id": "2611.34630",
+      "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+      "category": "cs.AR",
+      "url": "https://arxiv.org/abs/2611.34630v1",
+      "publishedAt": "2026-11-25T16:16:59Z"
+    },
+    {
+      "id": "2611.34629",
+      "title": "Predicting acute food crises and discovering actionable drivers with causal machine learning",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34629v1",
+      "publishedAt": "2026-11-25T16:15:47Z"
+    },
+    {
+      "id": "2611.34627",
+      "title": "DecisionReplay: A Corpus and Offline Simulator for Ensembling Decision Models",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34627v1",
+      "publishedAt": "2026-11-25T16:13:45Z"
+    },
+    {
+      "id": "2611.34626",
+      "title": "Investigation of generalization to unseen audio generation models in audio--text semantic-alignment score prediction",
+      "category": "cs.SD",
+      "url": "https://arxiv.org/abs/2611.34626v1",
+      "publishedAt": "2026-11-25T16:12:39Z"
+    },
+    {
+      "id": "2611.34624",
+      "title": "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34624v1",
+      "publishedAt": "2026-11-25T16:11:53Z"
+    },
+    {
+      "id": "2611.34623",
+      "title": "From Models to Services: Systematizing Security Assurance for Model-as-a-Service",
+      "category": "cs.CR",
+      "url": "https://arxiv.org/abs/2611.34623v1",
+      "publishedAt": "2026-11-25T16:11:04Z"
+    },
+    {
+      "id": "2611.34622",
+      "title": "Beyond Pose Control: Anatomically Consistent Ultrasound Video Generation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34622v1",
+      "publishedAt": "2026-11-25T16:08:58Z"
+    },
+    {
+      "id": "2611.34620",
+      "title": "Induced Independence Levels and Signed Enumeration in Powers of Cycles",
+      "category": "math.CO",
+      "url": "https://arxiv.org/abs/2611.34620v1",
+      "publishedAt": "2026-11-25T16:06:53Z"
+    },
+    {
+      "id": "2611.34618",
+      "title": "Automated Batch-Variable Selection for ComBat-Based Radiomic Harmonization",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34618v1",
+      "publishedAt": "2026-11-25T16:06:00Z"
+    },
+    {
+      "id": "2611.34617",
+      "title": "Evaluating More with Less: Black-Box Test Selection for AI Agents",
+      "category": "cs.SE",
+      "url": "https://arxiv.org/abs/2611.34617v1",
+      "publishedAt": "2026-11-25T16:05:46Z"
+    },
+    {
+      "id": "2611.34616",
+      "title": "Conditional Independence Graph Learning from Dependent Data Via Time-Delay Embedding",
+      "category": "stat.ML",
+      "url": "https://arxiv.org/abs/2611.34616v1",
+      "publishedAt": "2026-11-25T16:03:46Z"
+    },
+    {
+      "id": "2611.34615",
+      "title": "PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving",
+      "category": "cs.DC",
+      "url": "https://arxiv.org/abs/2611.34615v1",
+      "publishedAt": "2026-11-25T16:03:12Z"
+    },
+    {
+      "id": "2611.34614",
+      "title": "Commit2Drive: Perception-Grounded Language Decisions as Commitments for Trajectory Planning in Vision-Language-Action Driving Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34614v1",
+      "publishedAt": "2026-11-25T16:01:47Z"
+    },
+    {
+      "id": "2611.34612",
+      "title": "Do We Really Need an LLM for Weight-Space Programming? A Deterministic Forward-Only Paradigm and Its Capability Boundaries",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34612v1",
+      "publishedAt": "2026-11-25T16:01:05Z"
+    },
+    {
+      "id": "2611.34608",
+      "title": "DuCo: Exploiting Dual Cross-Layer Consistency for Sparse Geometric Attention",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34608v1",
+      "publishedAt": "2026-11-25T15:59:54Z"
+    },
+    {
+      "id": "2611.34607",
+      "title": "Blind spatially varying PSF estimation for fluorescence microscopy",
+      "category": "physics.optics",
+      "url": "https://arxiv.org/abs/2611.34607v1",
+      "publishedAt": "2026-11-25T15:59:35Z"
+    },
+    {
+      "id": "2611.34603",
+      "title": "VisualMontage: Manipulating the Beliefs of Vision-Language Agents with Authentic Image Sequences",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34603v1",
+      "publishedAt": "2026-11-25T15:57:55Z"
+    },
+    {
+      "id": "2611.34602",
+      "title": "Learning from Crowds with Unsupervised Item Response Models",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34602v1",
+      "publishedAt": "2026-11-25T15:57:45Z"
+    },
+    {
+      "id": "2611.34601",
+      "title": "You Only Look Multiple Times: YoloMT, a Real-Time Streaming Model on a T4",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34601v1",
+      "publishedAt": "2026-11-25T15:57:40Z"
+    },
+    {
+      "id": "2611.34600",
+      "title": "Uniform Guarded Bootstrapping for Topology-Sensitive Directed Shortest Paths",
+      "category": "cs.DS",
+      "url": "https://arxiv.org/abs/2611.34600v1",
+      "publishedAt": "2026-11-25T15:57:35Z"
+    },
+    {
+      "id": "2611.34598",
+      "title": "SEAM: A Self-Evolving and Adaptive Probing Framework for Automatic MLLM Hallucination Evaluation",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34598v1",
+      "publishedAt": "2026-11-25T15:57:12Z"
+    },
+    {
+      "id": "2611.34597",
+      "title": "$μ$MPC: Microsecond-Scale Nonlinear and World Model Control from Edge to GPU via Koopman-Linearized Precompilation",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34597v1",
+      "publishedAt": "2026-11-25T15:56:47Z"
+    },
+    {
+      "id": "2611.34596",
+      "title": "Higher rewriting for strong linearly distributive coherence",
+      "category": "math.CT",
+      "url": "https://arxiv.org/abs/2611.34596v1",
+      "publishedAt": "2026-11-25T15:56:35Z"
+    },
+    {
+      "id": "2611.34591",
+      "title": "ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34591v1",
+      "publishedAt": "2026-11-25T15:51:47Z"
+    },
+    {
+      "id": "2611.34586",
+      "title": "Geometric Acceleration Obstacles: Physical Boundary Structure and Affine Safety Certificates",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34586v1",
+      "publishedAt": "2026-11-25T15:45:49Z"
+    },
+    {
+      "id": "2611.34581",
+      "title": "ChemoMAE: Self-Supervised Spectral Representation Learning Reveals Chemical Heterogeneity in Historical Wood",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34581v1",
+      "publishedAt": "2026-11-25T15:45:12Z"
+    },
+    {
+      "id": "2611.34579",
+      "title": "Tune for Retention, Not Just Gain: SFT Forgets Far Less than You Think",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34579v1",
+      "publishedAt": "2026-11-25T15:43:38Z"
+    },
+    {
+      "id": "2611.34576",
+      "title": "Procedure Inference as Memory: Learning Recruiter Decision Procedures from OKF-Structured Episodes in Multi-Session Hiring Assistants",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34576v1",
+      "publishedAt": "2026-11-25T15:41:52Z"
+    },
+    {
+      "id": "2611.34575",
+      "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34575v1",
+      "publishedAt": "2026-11-25T15:39:45Z"
+    },
+    {
+      "id": "2611.34573",
+      "title": "Investigating the efficacy of vortex beam speckle patterns for the recognition of atmospheric turbulence and fractional topological charge with a deep learning model",
+      "category": "cs.LG",
+      "url": "https://arxiv.org/abs/2611.34573v1",
+      "publishedAt": "2026-11-25T15:38:42Z"
+    },
+    {
+      "id": "2611.34569",
+      "title": "Riding the Wave: Sim-to-Real Humanoid Control on Elastic Terrain",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34569v1",
+      "publishedAt": "2026-11-25T15:36:13Z"
+    },
+    {
+      "id": "2611.34568",
+      "title": "Physics-Guided Generative Modelling of Oxy-Combustion Flame Images: From Conditional LSGANs to Denoising Diffusion Models",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34568v1",
+      "publishedAt": "2026-11-25T15:35:33Z"
+    },
+    {
+      "id": "2611.34564",
+      "title": "Score-based Black-box Attack via Adversarial Condition Guided Diffusion Model",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34564v1",
+      "publishedAt": "2026-11-25T15:33:29Z"
+    },
+    {
+      "id": "2611.34563",
+      "title": "On Utilization of Edge-AI for condition monitoring towards predictive maintenance: A use case in dairy processing using explainable AI",
+      "category": "cs.AI",
+      "url": "https://arxiv.org/abs/2611.34563v1",
+      "publishedAt": "2026-11-25T15:33:26Z"
+    },
+    {
+      "id": "2611.34561",
+      "title": "Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34561v1",
+      "publishedAt": "2026-11-25T15:32:39Z"
+    },
+    {
+      "id": "2611.34560",
+      "title": "M$^{2}$AdaptVLA: Multimodal Memory-Augmented Vision-Language-Action Model with Predictive Test-Time Adaptation",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34560v1",
+      "publishedAt": "2026-11-25T15:32:21Z"
+    },
+    {
+      "id": "2611.34550",
+      "title": "An Information-Theoretic Analysis of Information Hiding in Semantic Communication",
+      "category": "cs.IT",
+      "url": "https://arxiv.org/abs/2611.34550v1",
+      "publishedAt": "2026-11-25T15:26:33Z"
+    },
+    {
+      "id": "2611.34549",
+      "title": "CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34549v1",
+      "publishedAt": "2026-11-25T15:26:02Z"
+    },
+    {
+      "id": "2611.34547",
+      "title": "SCO-Hyper-Meta-Double-GroupNN: A Double-Group SU(2) Hyper-/Meta-Graph Neural Network for Cooperative Spin-Crossover Potential Energy Surfaces",
+      "category": "cs.CE",
+      "url": "https://arxiv.org/abs/2611.34547v1",
+      "publishedAt": "2026-11-25T15:25:39Z"
+    },
+    {
+      "id": "2611.34545",
+      "title": "Recalling the Past to Answer the Present: Context-Aware Multi-Evidence Reasoning for Streaming Video Question Answering",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34545v1",
+      "publishedAt": "2026-11-25T15:24:02Z"
+    },
+    {
+      "id": "2611.34544",
+      "title": "HAS: Hierarchical Adaptive Frame Sampling for Video Understanding",
+      "category": "cs.CV",
+      "url": "https://arxiv.org/abs/2611.34544v1",
+      "publishedAt": "2026-11-25T15:23:58Z"
+    },
+    {
+      "id": "2611.34540",
+      "title": "Reference-Model-Guided Distributed MPC for UAV Swarm Formation Flying Under Switching Directed Graphs",
+      "category": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.34540v1",
+      "publishedAt": "2026-11-25T15:21:09Z"
+    }
+  ],
+  "paperCategories": [
+    {
+      "category": "cs.CV",
+      "count": 56
+    },
+    {
+      "category": "cs.LG",
+      "count": 42
+    },
+    {
+      "category": "cs.RO",
+      "count": 24
+    },
+    {
+      "category": "cs.CL",
+      "count": 14
+    },
+    {
+      "category": "cs.AI",
+      "count": 11
+    },
+    {
+      "category": "cs.CR",
+      "count": 8
+    },
+    {
+      "category": "cs.DS",
+      "count": 5
+    },
+    {
+      "category": "cs.CC",
+      "count": 4
+    },
+    {
+      "category": "quant-ph",
+      "count": 4
+    },
+    {
+      "category": "cs.NI",
+      "count": 3
+    },
+    {
+      "category": "cs.SE",
+      "count": 3
+    },
+    {
+      "category": "cs.AR",
+      "count": 2
+    },
+    {
+      "category": "cs.GT",
+      "count": 2
+    },
+    {
+      "category": "cs.HC",
+      "count": 2
+    },
+    {
+      "category": "cs.IT",
+      "count": 2
+    },
+    {
+      "category": "cs.SD",
+      "count": 2
+    },
+    {
+      "category": "cs.SI",
+      "count": 2
+    },
+    {
+      "category": "math.CO",
+      "count": 2
+    },
+    {
+      "category": "cs.CE",
+      "count": 1
+    },
+    {
+      "category": "cs.CY",
+      "count": 1
+    },
+    {
+      "category": "cs.DB",
+      "count": 1
+    },
+    {
+      "category": "cs.DC",
+      "count": 1
+    },
+    {
+      "category": "cs.FL",
+      "count": 1
+    },
+    {
+      "category": "cs.LO",
+      "count": 1
+    },
+    {
+      "category": "cs.NE",
+      "count": 1
+    },
+    {
+      "category": "hep-ph",
+      "count": 1
+    },
+    {
+      "category": "math.CT",
+      "count": 1
+    },
+    {
+      "category": "math.PR",
+      "count": 1
+    },
+    {
+      "category": "physics.optics",
+      "count": 1
+    },
+    {
+      "category": "stat.ML",
+      "count": 1
+    }
+  ],
+  "hfModels": [
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "likes": 6635,
+      "downloads": 177012,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Inkling-2-Mini-GGUF",
+      "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+      "likes": 1698,
+      "downloads": 3621301,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+      "likes": 749,
+      "downloads": 473980,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "SulphurAI/Sulphur-3",
+      "url": "https://huggingface.co/SulphurAI/Sulphur-3",
+      "likes": 1461,
+      "downloads": 759937,
+      "pipeline": null
+    },
+    {
+      "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+      "likes": 1111,
+      "downloads": 1297386,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "inworld/voice-isolator",
+      "url": "https://huggingface.co/inworld/voice-isolator",
+      "likes": 1056,
+      "downloads": 22810,
+      "pipeline": "audio-to-audio"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "likes": 13869,
+      "downloads": 3088512,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "llamaindex/OCRia-nano-1",
+      "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+      "likes": 415,
+      "downloads": 9982,
+      "pipeline": "image-to-text"
+    },
+    {
+      "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "likes": 371,
+      "downloads": 97896,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+      "likes": 396,
+      "downloads": 2042,
+      "pipeline": "text-to-image"
+    },
+    {
+      "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+      "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "likes": 302,
+      "downloads": 974,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "apple/DepthPro2",
+      "url": "https://huggingface.co/apple/DepthPro2",
+      "likes": 1396,
+      "downloads": 0,
+      "pipeline": "depth-estimation"
+    },
+    {
+      "id": "strata-engine/Inkling-2-Mini-Strata",
+      "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+      "likes": 356,
+      "downloads": 5018,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "baidu/ERNIE-5.5-Flash-Preview",
+      "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+      "likes": 433,
+      "downloads": 3585,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen3.8-27B",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "likes": 22007,
+      "downloads": 5595700,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Inkling-2-Mini-abliterated-GGUF",
+      "likes": 380,
+      "downloads": 22971,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ai-sage/GigaChat4-708B-A41B",
+      "url": "https://huggingface.co/ai-sage/GigaChat4-708B-A41B",
+      "likes": 146,
+      "downloads": 644,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "inclusionAI/Ling-3.2-air",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+      "likes": 331,
+      "downloads": 2797,
+      "pipeline": null
+    },
+    {
+      "id": "sand-ai/MAGI-2-preview",
+      "url": "https://huggingface.co/sand-ai/MAGI-2-preview",
+      "likes": 421,
+      "downloads": 0,
+      "pipeline": "image-text-to-video"
+    },
+    {
+      "id": "facebook/sam-3d-body-dinov3",
+      "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+      "likes": 2234,
+      "downloads": 22313,
+      "pipeline": null
+    }
+  ],
+  "feeds": {
+    "hn": [
+      {
+        "id": 50676723,
+        "title": "Audible removes download option for purchased audiobooks",
+        "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+        "domain": "consumerrights.wiki",
+        "points": 1271,
+        "comments": 475,
+        "hnUrl": "https://news.ycombinator.com/item?id=50676723"
+      },
+      {
+        "id": 50676672,
+        "title": "Farewell",
+        "url": "https://github.com/p-e-w/heretic/issues/601",
+        "domain": "github.com",
+        "points": 1100,
+        "comments": 425,
+        "hnUrl": "https://news.ycombinator.com/item?id=50676672"
+      },
+      {
+        "id": 50676390,
+        "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+        "domain": "xinyadu.github.io",
+        "points": 956,
+        "comments": 374,
+        "hnUrl": "https://news.ycombinator.com/item?id=50676390"
+      },
+      {
+        "id": 50678901,
+        "title": "Silently degrading the model's capabilities is sabotage",
+        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+        "domain": "twitter.com",
+        "points": 769,
+        "comments": 313,
+        "hnUrl": "https://news.ycombinator.com/item?id=50678901"
+      },
+      {
+        "id": 50681616,
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "url": "https://tinysfo.com/",
+        "domain": "tinysfo.com",
+        "points": 406,
+        "comments": 121,
+        "hnUrl": "https://news.ycombinator.com/item?id=50681616"
+      },
+      {
+        "id": 50681509,
+        "title": "Gmail \"Send as\" ends January 2027",
+        "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "domain": "emailfa.st",
+        "points": 370,
+        "comments": 212,
+        "hnUrl": "https://news.ycombinator.com/item?id=50681509"
+      },
+      {
+        "id": 50682381,
+        "title": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "domain": "blog.jsbarretto.com",
+        "points": 279,
+        "comments": 170,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682381"
+      },
+      {
+        "id": 50682659,
+        "title": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "domain": "github.com",
+        "points": 278,
+        "comments": 119,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682659"
+      },
+      {
+        "id": 50679708,
+        "title": "Computer Disease (2020)",
+        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+        "domain": "blog.adafruit.com",
+        "points": 231,
+        "comments": 88,
+        "hnUrl": "https://news.ycombinator.com/item?id=50679708"
+      },
+      {
+        "id": 50680175,
+        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+        "domain": "earthquake.usgs.gov",
+        "points": 185,
+        "comments": 114,
+        "hnUrl": "https://news.ycombinator.com/item?id=50680175"
+      },
+      {
+        "id": 50684400,
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "domain": "attentionshoppers.net",
+        "points": 176,
+        "comments": 48,
+        "hnUrl": "https://news.ycombinator.com/item?id=50684400"
+      },
+      {
+        "id": 50637487,
+        "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+        "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+        "domain": "sega-dreamcast-info.com",
+        "points": 101,
+        "comments": 37,
+        "hnUrl": "https://news.ycombinator.com/item?id=50637487"
+      },
+      {
+        "id": 50682132,
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "url": "https://archive95.net/",
+        "domain": "archive95.net",
+        "points": 94,
+        "comments": 13,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682132"
+      },
+      {
+        "id": 50658063,
+        "title": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+        "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
+        "domain": "rishigoomar.com",
+        "points": 85,
+        "comments": 23,
+        "hnUrl": "https://news.ycombinator.com/item?id=50658063"
+      },
+      {
+        "id": 50641990,
+        "title": "Optimizing Rustc's next trait solver",
+        "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+        "domain": "donsz.nl",
+        "points": 77,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=50641990"
+      },
+      {
+        "id": 50681878,
+        "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+        "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+        "domain": "allthingsdistributed.com",
+        "points": 77,
+        "comments": 29,
+        "hnUrl": "https://news.ycombinator.com/item?id=50681878"
+      },
+      {
+        "id": 50642567,
+        "title": "Tilapia are multi-jawed monsters",
+        "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+        "domain": "signoregalilei.com",
+        "points": 76,
+        "comments": 19,
+        "hnUrl": "https://news.ycombinator.com/item?id=50642567"
+      },
+      {
+        "id": 50682897,
+        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+        "url": "https://github.com/Zabaca/peat",
+        "domain": "github.com",
+        "points": 66,
+        "comments": 12,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682897"
+      },
+      {
+        "id": 50683565,
+        "title": "Lua as a Query Language",
+        "url": "https://remy.wang/blog/lua-ql.html",
+        "domain": "remy.wang",
+        "points": 55,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=50683565"
+      },
+      {
+        "id": 50683972,
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "domain": "adamgreenough.net",
+        "points": 54,
+        "comments": 13,
+        "hnUrl": "https://news.ycombinator.com/item?id=50683972"
+      },
+      {
+        "id": 50683945,
+        "title": "Cryptography Incident Review Group",
+        "url": "https://cirg.org/",
+        "domain": "cirg.org",
+        "points": 50,
+        "comments": 15,
+        "hnUrl": "https://news.ycombinator.com/item?id=50683945"
+      },
+      {
+        "id": 50659844,
+        "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+        "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+        "domain": "spectrum.ieee.org",
+        "points": 42,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50659844"
+      },
+      {
+        "id": 50651289,
+        "title": "Doug Lea's Malloc",
+        "url": "https://gee.cs.oswego.edu/dl/html/malloc.html",
+        "domain": "gee.cs.oswego.edu",
+        "points": 21,
+        "comments": 7,
+        "hnUrl": "https://news.ycombinator.com/item?id=50651289"
+      },
+      {
+        "id": 50636799,
+        "title": "The Rise of Low Precision Floating Point",
+        "url": "https://arxiv.org/abs/2611.00301",
+        "domain": "arxiv.org",
+        "points": 17,
+        "comments": 1,
+        "hnUrl": "https://news.ycombinator.com/item?id=50636799"
+      },
+      {
+        "id": 50685105,
+        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "url": "https://github.com/petabyt/clanker-rkqemu",
+        "domain": "github.com",
+        "points": 16,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=50685105"
+      },
+      {
+        "id": 50685334,
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+        "domain": "johngustafson.net",
+        "points": 15,
+        "comments": 1,
+        "hnUrl": "https://news.ycombinator.com/item?id=50685334"
+      },
+      {
+        "id": 50684792,
+        "title": "Hacker Laws",
+        "url": "https://github.com/dwmkerr/hacker-laws",
+        "domain": "github.com",
+        "points": 14,
+        "comments": 2,
+        "hnUrl": "https://news.ycombinator.com/item?id=50684792"
+      },
+      {
+        "id": 50685172,
+        "title": "An Update from Lapham's Quarterly",
+        "url": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+        "domain": "laphamsquarterly.substack.com",
+        "points": 14,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50685172"
+      },
+      {
+        "id": 50646798,
+        "title": "Guitar Hero, but for Hand Bells",
+        "url": "https://dingdonghero.com",
+        "domain": "dingdonghero.com",
+        "points": 10,
+        "comments": 1,
+        "hnUrl": "https://news.ycombinator.com/item?id=50646798"
+      },
+      {
+        "id": 50684905,
+        "title": "Show HN: Interactive model benchmarks from routing real development work",
+        "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+        "domain": "oreshkin-model-atlas.cybertest.workers.dev",
+        "points": 5,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50684905"
+      }
+    ],
+    "geeknews": [
+      {
+        "id": "https://news.hada.io/topic?id=38048",
+        "source": "geeknews",
+        "title": "Kmart 쇼핑객 여러분, 매장 방송으로 흘러나오던 음악",
+        "url": "https://news.hada.io/topic?id=38048&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T14:32:26+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38046",
+        "source": "geeknews",
+        "title": "유출된 Rosstat 데이터에서 러시아군 전쟁 사망자 50만 명 드러나",
+        "url": "https://news.hada.io/topic?id=38046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T13:35:26+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38044",
+        "source": "geeknews",
+        "title": "도대체 무슨 일이 벌어지는지 이해하는 것의 중요성",
+        "url": "https://news.hada.io/topic?id=38044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T12:33:26+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38039",
+        "source": "geeknews",
+        "title": "PocketBase가 GitHub를 떠남",
+        "url": "https://news.hada.io/topic?id=38039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T10:31:37+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38035",
+        "source": "geeknews",
+        "title": "모든 코드가 엉망이다, 내 코드만 빼고 [영상]",
+        "url": "https://news.hada.io/topic?id=38035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T09:40:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38033",
+        "source": "geeknews",
+        "title": "npkill - node_modules와 빌드 캐시를 찾아 지우는 터미널 도구",
+        "url": "https://news.hada.io/topic?id=38033&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T09:30:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38031",
+        "source": "geeknews",
+        "title": "내 게임을 C3로 다시 작성했다",
+        "url": "https://news.hada.io/topic?id=38031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T09:08:40+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38030",
+        "source": "geeknews",
+        "title": "Minecraft, Bukkit, GPL에 관한 이야기 (2020)",
+        "url": "https://news.hada.io/topic?id=38030&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T09:05:39+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38029",
+        "source": "geeknews",
+        "title": "슬롯바운드 - AI로 만들고 약 20억 매출을 낸 1인 개발 게임",
+        "url": "https://news.hada.io/topic?id=38029&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T09:04:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38027",
+        "source": "geeknews",
+        "title": "캘리포니아 Manhattan Beach 남서쪽 5km에서 규모 5.0 지진 발생",
+        "url": "https://news.hada.io/topic?id=38027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T08:36:41+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38026",
+        "source": "geeknews",
+        "title": "Show HN: SFO 공항의 작은 실시간 복제 모형을 만들었습니다",
+        "url": "https://news.hada.io/topic?id=38026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T08:33:40+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38025",
+        "source": "geeknews",
+        "title": "Tiny Hat: 레트로 게임 개발을 위한 새로운 Linux 배포판",
+        "url": "https://news.hada.io/topic?id=38025&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T08:01:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38024",
+        "source": "geeknews",
+        "title": "Patrick Collison, 거리 시설물에 대해서는 틀렸습니다!",
+        "url": "https://news.hada.io/topic?id=38024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T07:40:57+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38023",
+        "source": "geeknews",
+        "title": "Gmail의 외부 주소 ‘다른 주소로 메일 보내기’, 2027년 1월 종료",
+        "url": "https://news.hada.io/topic?id=38023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T07:37:57+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38022",
+        "source": "geeknews",
+        "title": "AI 개발 경쟁은 불가피하지 않다",
+        "url": "https://news.hada.io/topic?id=38022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T06:33:04+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38021",
+        "source": "geeknews",
+        "title": "AI가 공개키 암호를 위협할 수 있다고 수학자들이 경고",
+        "url": "https://news.hada.io/topic?id=38021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T05:50:22+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38020",
+        "source": "geeknews",
+        "title": "Google, 곧 Android 개발자 주소를 전 세계에 공개",
+        "url": "https://news.hada.io/topic?id=38020&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T05:47:22+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38019",
+        "source": "geeknews",
+        "title": "Physics Breakthrough Simulator - AI에 “계속해”를 반복해 물리학을 뒤집는 풍자 클릭 게임",
+        "url": "https://news.hada.io/topic?id=38019&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T05:44:21+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38018",
+        "source": "geeknews",
+        "title": "Show HN: Luciole Mono - 가독성을 고려해 설계한 터미널 글꼴",
+        "url": "https://news.hada.io/topic?id=38018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T05:41:21+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=38017",
+        "source": "geeknews",
+        "title": "컴퓨터병",
+        "url": "https://news.hada.io/topic?id=38017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-11-29T05:38:21+09:00"
+      }
+    ],
+    "reddit": []
+  }
+}
