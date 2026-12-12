@@ -1,0 +1,2655 @@
+{
+  "date": "2026-12-12",
+  "collectedAt": "2026-12-12T14:14:18.416Z",
+  "mode": "full",
+  "sources": [
+    {
+      "id": "hn",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "reddit",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+      "reduced": false
+    },
+    {
+      "id": "arxiv",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.*%20OR%20cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=200",
+      "reduced": false
+    },
+    {
+      "id": "huggingface",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "trending",
+      "ok": true,
+      "count": 29,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "tools",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "advisories",
+      "ok": true,
+      "count": 60,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "kit",
+      "ok": true,
+      "count": 34,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "stars",
+      "ok": true,
+      "count": 114,
+      "error": null,
+      "reduced": false
+    }
+  ],
+  "hn": [
+    {
+      "id": 50863065,
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "domain": "danshapiro.com",
+      "points": 333,
+      "comments": 97,
+      "hnUrl": "https://news.ycombinator.com/item?id=50863065"
+    },
+    {
+      "id": 50864336,
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "domain": "consumerrights.wiki",
+      "points": 89,
+      "comments": 59,
+      "hnUrl": "https://news.ycombinator.com/item?id=50864336"
+    },
+    {
+      "id": 50853798,
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "domain": "engineersneedart.com",
+      "points": 25,
+      "comments": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50853798"
+    },
+    {
+      "id": 50857431,
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "domain": "openai.com",
+      "points": 1558,
+      "comments": 858,
+      "hnUrl": "https://news.ycombinator.com/item?id=50857431"
+    },
+    {
+      "id": 50864434,
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "url": "https://github.com/plainprince/pwb",
+      "domain": "github.com",
+      "points": 53,
+      "comments": 22,
+      "hnUrl": "https://news.ycombinator.com/item?id=50864434"
+    },
+    {
+      "id": 50862859,
+      "title": "Notes on the TRACE Act",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "domain": "neilmacintyre.com",
+      "points": 192,
+      "comments": 66,
+      "hnUrl": "https://news.ycombinator.com/item?id=50862859"
+    },
+    {
+      "id": 50864711,
+      "title": "What the Old Internet Was and Why It Was Better",
+      "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+      "domain": "plainmeaning.com",
+      "points": 24,
+      "comments": 15,
+      "hnUrl": "https://news.ycombinator.com/item?id=50864711"
+    },
+    {
+      "id": 50829712,
+      "title": "Theorems That Scale",
+      "url": "https://theorem.dev/blog/theorems-that-scale/",
+      "domain": "theorem.dev",
+      "points": 19,
+      "comments": 0,
+      "hnUrl": "https://news.ycombinator.com/item?id=50829712"
+    },
+    {
+      "id": 50865159,
+      "title": "Which UK city leaves you with the most money after rent?",
+      "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+      "domain": "priceplanet.org",
+      "points": 10,
+      "comments": 5,
+      "hnUrl": "https://news.ycombinator.com/item?id=50865159"
+    },
+    {
+      "id": 50861500,
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "domain": "asteriskmag.com",
+      "points": 386,
+      "comments": 85,
+      "hnUrl": "https://news.ycombinator.com/item?id=50861500"
+    },
+    {
+      "id": 50838363,
+      "title": "Show HN: I built a retro game console for my kids",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "domain": "simedw.com",
+      "points": 312,
+      "comments": 73,
+      "hnUrl": "https://news.ycombinator.com/item?id=50838363"
+    },
+    {
+      "id": 50860580,
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "domain": "github.com",
+      "points": 340,
+      "comments": 83,
+      "hnUrl": "https://news.ycombinator.com/item?id=50860580"
+    },
+    {
+      "id": 50859578,
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "domain": "portablemarkdown.com",
+      "points": 470,
+      "comments": 208,
+      "hnUrl": "https://news.ycombinator.com/item?id=50859578"
+    },
+    {
+      "id": 50859662,
+      "title": "Detecting unreported random number generation in scientific papers",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "domain": "moreisdifferent.blog",
+      "points": 385,
+      "comments": 106,
+      "hnUrl": "https://news.ycombinator.com/item?id=50859662"
+    },
+    {
+      "id": 50838312,
+      "title": "The Swamp of Brilliant Ideas",
+      "url": "https://ssg.dev/the-swamp-of-brilliant-ideas/",
+      "domain": "ssg.dev",
+      "points": 27,
+      "comments": 3,
+      "hnUrl": "https://news.ycombinator.com/item?id=50838312"
+    },
+    {
+      "id": 50864368,
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "domain": "lakefs.io",
+      "points": 32,
+      "comments": 11,
+      "hnUrl": "https://news.ycombinator.com/item?id=50864368"
+    },
+    {
+      "id": 50825488,
+      "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+      "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+      "domain": "louwrentius.com",
+      "points": 161,
+      "comments": 150,
+      "hnUrl": "https://news.ycombinator.com/item?id=50825488"
+    },
+    {
+      "id": 50857365,
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "domain": "jank-lang.org",
+      "points": 406,
+      "comments": 77,
+      "hnUrl": "https://news.ycombinator.com/item?id=50857365"
+    },
+    {
+      "id": 50864702,
+      "title": "Majority of proposed data centres in Texas do not have customers",
+      "url": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+      "domain": "ft.com",
+      "points": 38,
+      "comments": 15,
+      "hnUrl": "https://news.ycombinator.com/item?id=50864702"
+    },
+    {
+      "id": 50811287,
+      "title": "A brief story about file formats and shipping containers",
+      "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
+      "domain": "amplifypartners.com",
+      "points": 31,
+      "comments": 1,
+      "hnUrl": "https://news.ycombinator.com/item?id=50811287"
+    },
+    {
+      "id": 50860741,
+      "title": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "domain": "developers.googleblog.com",
+      "points": 152,
+      "comments": 39,
+      "hnUrl": "https://news.ycombinator.com/item?id=50860741"
+    },
+    {
+      "id": 50854831,
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "domain": "news.ycombinator.com",
+      "points": 266,
+      "comments": 116,
+      "hnUrl": "https://news.ycombinator.com/item?id=50854831"
+    },
+    {
+      "id": 50788801,
+      "title": "My bike was stolen. I tracked it down and got it back",
+      "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+      "domain": "duggan.ie",
+      "points": 253,
+      "comments": 296,
+      "hnUrl": "https://news.ycombinator.com/item?id=50788801"
+    },
+    {
+      "id": 50852427,
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "domain": "cryptography-letter.ai",
+      "points": 478,
+      "comments": 143,
+      "hnUrl": "https://news.ycombinator.com/item?id=50852427"
+    },
+    {
+      "id": 50854813,
+      "title": "Off-CPU latency profiling on Linux is an unsolved problem (by choice)",
+      "url": "https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/",
+      "domain": "nyanpasu64.gitlab.io",
+      "points": 8,
+      "comments": 0,
+      "hnUrl": "https://news.ycombinator.com/item?id=50854813"
+    },
+    {
+      "id": 50829379,
+      "title": "Managing Ubuntu Desktops \"As Code\"",
+      "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
+      "domain": "dataswamp.org",
+      "points": 56,
+      "comments": 33,
+      "hnUrl": "https://news.ycombinator.com/item?id=50829379"
+    },
+    {
+      "id": 50859459,
+      "title": "A kind thing more people should do",
+      "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+      "domain": "unturnedhovel.bearblog.dev",
+      "points": 218,
+      "comments": 55,
+      "hnUrl": "https://news.ycombinator.com/item?id=50859459"
+    },
+    {
+      "id": 50853931,
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "domain": "earendil.com",
+      "points": 301,
+      "comments": 208,
+      "hnUrl": "https://news.ycombinator.com/item?id=50853931"
+    },
+    {
+      "id": 50861666,
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "domain": "eraofai.org",
+      "points": 83,
+      "comments": 25,
+      "hnUrl": "https://news.ycombinator.com/item?id=50861666"
+    },
+    {
+      "id": 50850750,
+      "title": "Don McLean has died",
+      "url": "https://apnews.com/article/don-mclean-dead-american-pie-095dd9178ebf867f1994e44b65100dfa",
+      "domain": "apnews.com",
+      "points": 284,
+      "comments": 184,
+      "hnUrl": "https://news.ycombinator.com/item?id=50850750"
+    }
+  ],
+  "trending": [
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37477,
+      "starsInPeriod": 1273,
+      "period": "daily"
+    },
+    {
+      "fullName": "zed-industries/gpui",
+      "url": "https://github.com/zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "stars": 5746,
+      "starsInPeriod": 648,
+      "period": "daily"
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23596,
+      "starsInPeriod": 926,
+      "period": "daily"
+    },
+    {
+      "fullName": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "language": "Go",
+      "stars": 38648,
+      "starsInPeriod": 1501,
+      "period": "daily"
+    },
+    {
+      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "description": null,
+      "language": "Lua",
+      "stars": 2149,
+      "starsInPeriod": 108,
+      "period": "daily"
+    },
+    {
+      "fullName": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "language": "JavaScript",
+      "stars": 85900,
+      "starsInPeriod": 1418,
+      "period": "daily"
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93263,
+      "starsInPeriod": 608,
+      "period": "daily"
+    },
+    {
+      "fullName": "CopilotKit/OpenBot",
+      "url": "https://github.com/CopilotKit/OpenBot",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "language": "TypeScript",
+      "stars": 15352,
+      "starsInPeriod": 223,
+      "period": "daily"
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars": 270893,
+      "starsInPeriod": 336,
+      "period": "daily"
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 210062,
+      "starsInPeriod": 1110,
+      "period": "daily"
+    },
+    {
+      "fullName": "weave-os/router",
+      "url": "https://github.com/weave-os/router",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "language": "Go",
+      "stars": 6164,
+      "starsInPeriod": 293,
+      "period": "daily"
+    },
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars": 9220,
+      "starsInPeriod": 1638,
+      "period": "daily"
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars": 18063,
+      "starsInPeriod": 7587,
+      "period": "weekly"
+    },
+    {
+      "fullName": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars": 6312,
+      "starsInPeriod": 3232,
+      "period": "weekly"
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 11179,
+      "starsInPeriod": 3748,
+      "period": "weekly"
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "language": "Python",
+      "stars": 23596,
+      "starsInPeriod": 3346,
+      "period": "weekly"
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 22978,
+      "starsInPeriod": 5928,
+      "period": "weekly"
+    },
+    {
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars": 61160,
+      "starsInPeriod": 9831,
+      "period": "weekly"
+    },
+    {
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "stars": 23284,
+      "starsInPeriod": 2919,
+      "period": "weekly"
+    },
+    {
+      "fullName": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars": 33835,
+      "starsInPeriod": 2684,
+      "period": "weekly"
+    },
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 177063,
+      "starsInPeriod": 19578,
+      "period": "weekly"
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars": 37477,
+      "starsInPeriod": 1630,
+      "period": "weekly"
+    },
+    {
+      "fullName": "jundot/omlx",
+      "url": "https://github.com/jundot/omlx",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars": 25545,
+      "starsInPeriod": 1236,
+      "period": "weekly"
+    },
+    {
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": null,
+      "stars": 139455,
+      "starsInPeriod": 6685,
+      "period": "weekly"
+    },
+    {
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 8085,
+      "starsInPeriod": 3083,
+      "period": "weekly"
+    },
+    {
+      "fullName": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars": 83574,
+      "starsInPeriod": 2539,
+      "period": "weekly"
+    },
+    {
+      "fullName": "bitcoin/bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars": 92377,
+      "starsInPeriod": 1547,
+      "period": "weekly"
+    },
+    {
+      "fullName": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "stars": 93263,
+      "starsInPeriod": 1372,
+      "period": "weekly"
+    },
+    {
+      "fullName": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 4462,
+      "starsInPeriod": 1497,
+      "period": "weekly"
+    }
+  ],
+  "arxiv": [],
+  "geeknews": [
+    {
+      "id": "https://news.hada.io/topic?id=38850",
+      "source": "geeknews",
+      "title": "Lean도 멋지지만, Dafny는 들어보셨나요?",
+      "url": "https://news.hada.io/topic?id=38850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T20:40:22+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38849",
+      "source": "geeknews",
+      "title": "Ask HN: AI를 배우기 위한 기술 서적으로 무엇이 좋을까요?",
+      "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T20:37:21+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38848",
+      "source": "geeknews",
+      "title": "외교관은 세계를 어떻게 바라보는가",
+      "url": "https://news.hada.io/topic?id=38848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T18:34:24+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38846",
+      "source": "geeknews",
+      "title": "Skiva - 아이들을 위해 직접 만든 레트로 게임 콘솔",
+      "url": "https://news.hada.io/topic?id=38846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T16:33:03+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38845",
+      "source": "geeknews",
+      "title": "터미널용 코딩 에이전트 Crush 1.0 출시",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T15:38:17+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38844",
+      "source": "geeknews",
+      "title": "Cosmopolitan Libc 5.0 출시 - C/C++ 표준 호환성과 Windows 지원 개선",
+      "url": "https://news.hada.io/topic?id=38844&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T15:35:17+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38843",
+      "source": "geeknews",
+      "title": "과학 논문에서 보고되지 않은 난수 생성 탐지하기",
+      "url": "https://news.hada.io/topic?id=38843&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T14:34:26+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38842",
+      "source": "geeknews",
+      "title": "Portable Markdown - PDF의 대안",
+      "url": "https://news.hada.io/topic?id=38842&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T11:31:54+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38840",
+      "source": "geeknews",
+      "title": "GPT-6.3 Astra, AA 평가에서 Claude Fable 5.2보다 1점 낮고 과제당 비용은 약 4분의 1",
+      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T10:32:27+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38839",
+      "source": "geeknews",
+      "title": "AI 네이티브 기업에 ‘괴짜 발명가’가 필요한 이유",
+      "url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T10:20:02+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38837",
+      "source": "geeknews",
+      "title": "unslop-anything - AI 티가 나는 UI를 찾아 고치는 에이전트 스킬",
+      "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T09:30:02+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38836",
+      "source": "geeknews",
+      "title": "1.111B Class .xyz 도메인, 연간 약 1달러의 숫자 전용 도메인",
+      "url": "https://news.hada.io/topic?id=38836&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T09:05:48+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38835",
+      "source": "geeknews",
+      "title": "보여주기식 정형 검증",
+      "url": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T09:02:48+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38834",
+      "source": "geeknews",
+      "title": "jank가 ClojureNative로 이름을 변경함",
+      "url": "https://news.hada.io/topic?id=38834&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T08:35:16+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38833",
+      "source": "geeknews",
+      "title": "IBM, HashiCorp 사고 관련 소통 금지",
+      "url": "https://news.hada.io/topic?id=38833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T08:32:16+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38831",
+      "source": "geeknews",
+      "title": "HN 다크 모드 지원 요청",
+      "url": "https://news.hada.io/topic?id=38831&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T07:31:46+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38830",
+      "source": "geeknews",
+      "title": "Pi용 유료 모델 게이트웨이 Radius 정식 출시",
+      "url": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T06:42:46+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38829",
+      "source": "geeknews",
+      "title": "France24, 이란이 Starlink로 미군을 겨냥하고 있음을 입증",
+      "url": "https://news.hada.io/topic?id=38829&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T06:39:46+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38828",
+      "source": "geeknews",
+      "title": "Windows 제로데이 14건을 공개한 연구자 MSNightmare, 사망한 것으로 전해짐",
+      "url": "https://news.hada.io/topic?id=38828&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T06:36:46+09:00"
+    },
+    {
+      "id": "https://news.hada.io/topic?id=38826",
+      "source": "geeknews",
+      "title": "암호학 연구자들, Anthropic과 OpenAI에 최신 AI 모델 접근권 요구",
+      "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "domain": "news.hada.io",
+      "sub": null,
+      "publishedAt": "2026-12-12T05:31:42+09:00"
+    }
+  ],
+  "reddit": [],
+  "hfModels": [
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "likes": 8761,
+      "downloads": 269386,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 1860,
+      "downloads": 3618347,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 3521,
+      "downloads": 26277564,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 3182,
+      "downloads": 8804525,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "likes": 875,
+      "downloads": 5285,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "likes": 895,
+      "downloads": 23495,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "likes": 3183,
+      "downloads": 38963,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "likes": 1175,
+      "downloads": 8899,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "likes": 670,
+      "downloads": 226219,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "likes": 3070,
+      "downloads": 48112,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "GensPI/Vidu-S3",
+      "url": "https://huggingface.co/GensPI/Vidu-S3",
+      "likes": 603,
+      "downloads": 0,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "strata-engine/Qwen4-35B-A3B-Strata",
+      "url": "https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata",
+      "likes": 922,
+      "downloads": 1617272,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "likes": 15302,
+      "downloads": 3191351,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "likes": 336,
+      "downloads": 1251,
+      "pipeline": "text-to-audio"
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": 947,
+      "downloads": 4930537,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "likes": 428,
+      "downloads": 681873,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "likes": 391,
+      "downloads": 12992,
+      "pipeline": "audio-to-audio"
+    },
+    {
+      "id": "orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "url": "https://huggingface.co/orcarouter/Qwen4-35B-A3B-abliterated-GGUF",
+      "likes": 1537,
+      "downloads": 410785,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0-nano",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano",
+      "likes": 474,
+      "downloads": 18006,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "likes": 4290,
+      "downloads": 451582,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "tools": [
+    {
+      "tool": "claude-code",
+      "name": "Claude Code",
+      "version": "v2.1.346",
+      "publishedAt": "2026-12-11T19:54:56Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "note": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside"
+    },
+    {
+      "tool": "codex",
+      "name": "Codex CLI",
+      "version": "rust-v0.177.3",
+      "publishedAt": "2026-12-11T23:26:08Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "note": "GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. ("
+    },
+    {
+      "tool": "gemini-cli",
+      "name": "Gemini CLI",
+      "version": "v0.73.0",
+      "publishedAt": "2026-12-08T22:45:44Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "note": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426"
+    },
+    {
+      "tool": "copilot",
+      "name": "GitHub Copilot",
+      "version": null,
+      "publishedAt": "2026-12-12T00:36:06.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "note": "GPT-6.3 Astra in GitHub Copilot"
+    },
+    {
+      "tool": "cursor",
+      "name": "Cursor",
+      "version": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "note": "Multiplayer Agents Everywhere you Work"
+    }
+  ],
+  "advisories": [
+    {
+      "id": "GHSA-qw8j-4xj7-6f28",
+      "summary": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "convex"
+      ],
+      "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
+      "publishedAt": "2026-12-12T00:40:34Z"
+    },
+    {
+      "id": "GHSA-p8mc-r577-q897",
+      "summary": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "convex"
+      ],
+      "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
+      "publishedAt": "2026-12-12T00:38:49Z"
+    },
+    {
+      "id": "GHSA-wpxp-gqx6-4p5w",
+      "summary": "convex-helpers: Default-deny RLS bypass via ID-only database calls",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "convex-helpers"
+      ],
+      "url": "https://github.com/advisories/GHSA-wpxp-gqx6-4p5w",
+      "publishedAt": "2026-12-12T00:21:24Z"
+    },
+    {
+      "id": "GHSA-hmvv-g278-4x95",
+      "summary": "Convex-dev/auth: Account takeover via verification-code brute force",
+      "severity": "critical",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@convex-dev/auth"
+      ],
+      "url": "https://github.com/advisories/GHSA-hmvv-g278-4x95",
+      "publishedAt": "2026-12-12T00:16:36Z"
+    },
+    {
+      "id": "GHSA-mf59-3w52-vvfv",
+      "summary": "d9: Mail Service template name is not confined to the templates directory (path traversal / out-of-root template render)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-mf59-3w52-vvfv",
+      "publishedAt": "2026-12-12T00:00:13Z"
+    },
+    {
+      "id": "GHSA-j4r8-p2w5-vqg7",
+      "summary": "d9: Update/delete-by-query evaluates filters without read permissions (hidden-field/row oracle)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-j4r8-p2w5-vqg7",
+      "publishedAt": "2026-12-11T23:57:45Z"
+    },
+    {
+      "id": "GHSA-xgcf-vwwf-555c",
+      "summary": "d9: Directus GraphQL Field Duplication Denial of Service",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-xgcf-vwwf-555c",
+      "publishedAt": "2026-12-11T23:55:22Z"
+    },
+    {
+      "id": "GHSA-3422-566c-6jgv",
+      "summary": "d9: Unauthenticated persistent Denial of Service via prototype pollution in the `deep` query parameter",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-3422-566c-6jgv",
+      "publishedAt": "2026-12-11T23:39:20Z"
+    },
+    {
+      "id": "GHSA-vj8w-6ggc-jp53",
+      "summary": "d9: Directus is vulnerable to denial of service through unauthenticated Argon2 hash utility endpoints",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-vj8w-6ggc-jp53",
+      "publishedAt": "2026-12-11T23:35:14Z"
+    },
+    {
+      "id": "GHSA-x6rf-prwv-q8pp",
+      "summary": "d9: Denial of service via image-transform endpoint accepting unvalidated target dimensions",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-x6rf-prwv-q8pp",
+      "publishedAt": "2026-12-11T23:34:40Z"
+    },
+    {
+      "id": "GHSA-8fq9-3c25-x53p",
+      "summary": "d9: Quadratic permission-rule growth in batch writes exhausts the database connection pool (denial of service)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-8fq9-3c25-x53p",
+      "publishedAt": "2026-12-11T23:00:55Z"
+    },
+    {
+      "id": "GHSA-8882-8vh7-g5jc",
+      "summary": "d9: Public registration sends the verification email to the submitted address instead of the matched account",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-8882-8vh7-g5jc",
+      "publishedAt": "2026-12-11T23:00:24Z"
+    },
+    {
+      "id": "GHSA-x9gr-mm2r-m58r",
+      "summary": "d9: Unauthenticated invite re-send ignores permissions and `invite_url` allow list, enabling takeover of pending accounts",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@wbce-d9/api",
+        "@wbce-d9/directus9"
+      ],
+      "url": "https://github.com/advisories/GHSA-x9gr-mm2r-m58r",
+      "publishedAt": "2026-12-11T22:36:47Z"
+    },
+    {
+      "id": "GHSA-g5c8-w9fp-h5vm",
+      "summary": "convex-helpers stream and paginator cursors can bypass index range constraints",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "convex-helpers"
+      ],
+      "url": "https://github.com/advisories/GHSA-g5c8-w9fp-h5vm",
+      "publishedAt": "2026-12-11T22:28:20Z"
+    },
+    {
+      "id": "GHSA-xv5j-cwgj-22r4",
+      "summary": "CircleCI MCP Server: Remote transport serves to unauthenticated non-browser clients when request auth is disabled (Host/Origin bypass)",
+      "severity": "critical",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "url": "https://github.com/advisories/GHSA-xv5j-cwgj-22r4",
+      "publishedAt": "2026-12-11T22:26:20Z"
+    },
+    {
+      "id": "GHSA-4pxc-9x5p-39fc",
+      "summary": "CircleCI MCP Server: Path Traversal / Arbitrary File Write",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@circleci/mcp-server-circleci"
+      ],
+      "url": "https://github.com/advisories/GHSA-4pxc-9x5p-39fc",
+      "publishedAt": "2026-12-11T22:23:03Z"
+    },
+    {
+      "id": "GHSA-5j8x-q7q6-58j5",
+      "summary": "OpenLore: Path Traversal in OpenLore Spec-Generation Writer via Unsanitized LLM-Derived domain Field",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "openlore"
+      ],
+      "url": "https://github.com/advisories/GHSA-5j8x-q7q6-58j5",
+      "publishedAt": "2026-12-11T22:19:34Z"
+    },
+    {
+      "id": "GHSA-qh3v-q696-68m4",
+      "summary": "middleware-if-unless: Route Cache Collision Enables Authentication Middleware Bypass",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "middleware-if-unless"
+      ],
+      "url": "https://github.com/advisories/GHSA-qh3v-q696-68m4",
+      "publishedAt": "2026-12-11T17:59:31Z"
+    },
+    {
+      "id": "GHSA-hvvp-67p3-j379",
+      "summary": "FrontMCP: Transparent JWT Issuer and Audience Validation Bypass in `@frontmcp/auth` and `@frontmcp/sdk`",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@frontmcp/auth",
+        "@frontmcp/sdk"
+      ],
+      "url": "https://github.com/advisories/GHSA-hvvp-67p3-j379",
+      "publishedAt": "2026-12-11T17:53:21Z"
+    },
+    {
+      "id": "GHSA-8q4p-mhxr-fq83",
+      "summary": "tinyhttp: Open Redirect via Backslash Preservation in @tinyhttp/res",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@tinyhttp/res"
+      ],
+      "url": "https://github.com/advisories/GHSA-8q4p-mhxr-fq83",
+      "publishedAt": "2026-12-11T00:38:47Z"
+    },
+    {
+      "id": "GHSA-6j45-w2wp-gg6g",
+      "summary": "tinyhttp: Path Traversal in `res.sendFile()` and `res.download()` when `root` option is not specified.",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@tinyhttp/send"
+      ],
+      "url": "https://github.com/advisories/GHSA-6j45-w2wp-gg6g",
+      "publishedAt": "2026-12-11T00:37:22Z"
+    },
+    {
+      "id": "GHSA-h8xp-g5cq-35xw",
+      "summary": "Braintrust: Claude Agent SDK instrumentation may record API keys in Braintrust trace metadata",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "braintrust"
+      ],
+      "url": "https://github.com/advisories/GHSA-h8xp-g5cq-35xw",
+      "publishedAt": "2026-12-11T00:35:49Z"
+    },
+    {
+      "id": "GHSA-m735-6r63-9h7q",
+      "summary": "OpenA2A AIM: Delegation verification does not enforce the signed expiry window (expired delegations verify as valid)",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "@opena2a/aim-sdk"
+      ],
+      "url": "https://github.com/advisories/GHSA-m735-6r63-9h7q",
+      "publishedAt": "2026-12-11T00:32:17Z"
+    },
+    {
+      "id": "GHSA-33x2-jv8j-4cxv",
+      "summary": "Kanban: Command Execution via `runCommand` API is possible through DNS Rebinding",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "kanban"
+      ],
+      "url": "https://github.com/advisories/GHSA-33x2-jv8j-4cxv",
+      "publishedAt": "2026-12-11T00:24:15Z"
+    },
+    {
+      "id": "GHSA-c5cf-gf4q-92vj",
+      "summary": "MongoDB Node.js Driver: OIDC ENVIRONMENT confusion bypasses ALLOWED_HOSTS and leaks human-callback bearer tokens",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "mongodb"
+      ],
+      "url": "https://github.com/advisories/GHSA-c5cf-gf4q-92vj",
+      "publishedAt": "2026-12-10T23:11:32Z"
+    },
+    {
+      "id": "GHSA-4x64-245j-54h4",
+      "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "css-what"
+      ],
+      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4",
+      "publishedAt": "2026-12-10T00:04:39Z"
+    },
+    {
+      "id": "GHSA-2xp8-p559-r942",
+      "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "css-what"
+      ],
+      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942",
+      "publishedAt": "2026-12-10T00:04:17Z"
+    },
+    {
+      "id": "GHSA-9j36-46c5-8qff",
+      "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "css-what"
+      ],
+      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff",
+      "publishedAt": "2026-12-10T00:04:02Z"
+    },
+    {
+      "id": "GHSA-vr58-973w-rrxh",
+      "summary": "protobufjs: Unbounded recursion in Any.fromObject conversion",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "protobufjs"
+      ],
+      "url": "https://github.com/advisories/GHSA-vr58-973w-rrxh",
+      "publishedAt": "2026-12-09T23:59:50Z"
+    },
+    {
+      "id": "GHSA-85hq-9rm8-3w8q",
+      "summary": "protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
+      "severity": "low",
+      "type": "reviewed",
+      "ecosystem": "npm",
+      "packages": [
+        "protobufjs"
+      ],
+      "url": "https://github.com/advisories/GHSA-85hq-9rm8-3w8q",
+      "publishedAt": "2026-12-09T23:59:17Z"
+    },
+    {
+      "id": "GHSA-fph3-ppxq-vg3g",
+      "summary": "AbstractIntegratedModule: Exposed authentication Security Vulnerability in the P2P Layer",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "AbstractIntegratedModule"
+      ],
+      "url": "https://github.com/advisories/GHSA-fph3-ppxq-vg3g",
+      "publishedAt": "2026-12-11T22:19:03Z"
+    },
+    {
+      "id": "GHSA-94v4-2fvf-ff8p",
+      "summary": "async-upnp-client: SSRF via unvalidated service URLs and weak discovery-location validation",
+      "severity": "low",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "async-upnp-client"
+      ],
+      "url": "https://github.com/advisories/GHSA-94v4-2fvf-ff8p",
+      "publishedAt": "2026-12-11T22:17:09Z"
+    },
+    {
+      "id": "GHSA-vr25-6vrh-869j",
+      "summary": "btrfs-backup-ng: Raw-target encryption silently ignored — backups written in plaintext",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "btrfs-backup-ng"
+      ],
+      "url": "https://github.com/advisories/GHSA-vr25-6vrh-869j",
+      "publishedAt": "2026-12-11T22:15:09Z"
+    },
+    {
+      "id": "GHSA-xwg7-7579-vg67",
+      "summary": "Braintrust: LiteLLM instrumentation may record provider credentials in Braintrust trace metadata",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "braintrust"
+      ],
+      "url": "https://github.com/advisories/GHSA-xwg7-7579-vg67",
+      "publishedAt": "2026-12-11T00:36:09Z"
+    },
+    {
+      "id": "GHSA-f5rx-pv38-28f9",
+      "summary": "Bracex: Denial of Service via Exponential-Time Backtracking on Unbalanced Braces",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "bracex"
+      ],
+      "url": "https://github.com/advisories/GHSA-f5rx-pv38-28f9",
+      "publishedAt": "2026-12-11T00:33:22Z"
+    },
+    {
+      "id": "GHSA-82ww-mx23-fmq6",
+      "summary": "Holocron: Remote code execution via git ext:: transport in a crafted webhook clone URL (holocron-sync --webhook)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "holocron-sync"
+      ],
+      "url": "https://github.com/advisories/GHSA-82ww-mx23-fmq6",
+      "publishedAt": "2026-12-11T00:31:35Z"
+    },
+    {
+      "id": "GHSA-fcw5-h6vw-hqqh",
+      "summary": "Holocron: GitHub token exfiltration via a crafted webhook clone URL host (holocron-sync --webhook)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "holocron-sync"
+      ],
+      "url": "https://github.com/advisories/GHSA-fcw5-h6vw-hqqh",
+      "publishedAt": "2026-12-11T00:31:16Z"
+    },
+    {
+      "id": "GHSA-wwxm-35r5-c6vw",
+      "summary": "Holocron: Path traversal / arbitrary file write via a crafted webhook repository name (holocron-sync --webhook)",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "holocron-sync"
+      ],
+      "url": "https://github.com/advisories/GHSA-wwxm-35r5-c6vw",
+      "publishedAt": "2026-12-11T00:30:57Z"
+    },
+    {
+      "id": "GHSA-q3p5-v4g2-85hm",
+      "summary": "Bracex: Denial of Service via Omission of Empty Comma-Slot Counting",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "bracex"
+      ],
+      "url": "https://github.com/advisories/GHSA-q3p5-v4g2-85hm",
+      "publishedAt": "2026-12-11T00:29:07Z"
+    },
+    {
+      "id": "GHSA-88pj-cgpg-492r",
+      "summary": "Bracex: Denial of Service via Uncontrolled Recursion When Gathering Literals",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "bracex"
+      ],
+      "url": "https://github.com/advisories/GHSA-88pj-cgpg-492r",
+      "publishedAt": "2026-12-11T00:28:31Z"
+    },
+    {
+      "id": "GHSA-8hwc-9vw4-p6q9",
+      "summary": "Hermes Agent Messaging gateway: any allowed chat user could run host shell commands through /goal gate add",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "hermes-agent"
+      ],
+      "url": "https://github.com/advisories/GHSA-8hwc-9vw4-p6q9",
+      "publishedAt": "2026-12-10T00:06:48Z"
+    },
+    {
+      "id": "GHSA-vmv4-587g-282m",
+      "summary": "Open WebUI: Attacker-chosen notes and prompts created in a signed-in user's account via a crafted link",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "open-webui"
+      ],
+      "url": "https://github.com/advisories/GHSA-vmv4-587g-282m",
+      "publishedAt": "2026-12-10T00:00:48Z"
+    },
+    {
+      "id": "GHSA-3pfc-79r8-p8r7",
+      "summary": "Ray Data read_numpy deserialization of untrusted data via hardcoded allow_pickle=True",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "ray"
+      ],
+      "url": "https://github.com/advisories/GHSA-3pfc-79r8-p8r7",
+      "publishedAt": "2026-12-09T22:53:03Z"
+    },
+    {
+      "id": "GHSA-mgv8-5r6j-2gjq",
+      "summary": "django CMS stored XSS in page deletion confirmation allows editor-to-administrator privilege escalation",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-mgv8-5r6j-2gjq",
+      "publishedAt": "2026-12-09T22:00:02Z"
+    },
+    {
+      "id": "GHSA-ccv3-xq4j-5gw7",
+      "summary": "FitTrackee: Map/route privacy bypass: precise GPS coordinates of a private route exposed via the chart_data API",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "fittrackee"
+      ],
+      "url": "https://github.com/advisories/GHSA-ccv3-xq4j-5gw7",
+      "publishedAt": "2026-12-09T19:25:49Z"
+    },
+    {
+      "id": "GHSA-6w35-hmhh-pv63",
+      "summary": "django-email-learning: IDOR in CourseView allows any authenticated org member to view another organization's course",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-email-learning"
+      ],
+      "url": "https://github.com/advisories/GHSA-6w35-hmhh-pv63",
+      "publishedAt": "2026-12-09T19:25:19Z"
+    },
+    {
+      "id": "GHSA-vwcw-r26r-22cc",
+      "summary": "Delegated django CMS administrators can take over superuser accounts",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+      "publishedAt": "2026-12-09T00:46:30Z"
+    },
+    {
+      "id": "GHSA-8rrx-5c4m-whxc",
+      "summary": "django-cms missing authorization exposes non-PageContent plugin content",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-8rrx-5c4m-whxc",
+      "publishedAt": "2026-12-09T00:43:27Z"
+    },
+    {
+      "id": "GHSA-cx9c-3cc5-gg94",
+      "summary": "django-cms privilege escalation via global page permissions",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-cx9c-3cc5-gg94",
+      "publishedAt": "2026-12-09T00:41:22Z"
+    },
+    {
+      "id": "GHSA-g52p-phr3-hvx9",
+      "summary": "Django-cms page-add authorization bypass",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-g52p-phr3-hvx9",
+      "publishedAt": "2026-12-09T00:36:50Z"
+    },
+    {
+      "id": "GHSA-79vf-xh44-8cpm",
+      "summary": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+      "publishedAt": "2026-12-09T00:34:22Z"
+    },
+    {
+      "id": "GHSA-ppqv-h89f-6q9p",
+      "summary": "Django CMS wizard permits cross-site page creation through an unvalidated parent",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-ppqv-h89f-6q9p",
+      "publishedAt": "2026-12-08T23:48:56Z"
+    },
+    {
+      "id": "GHSA-976q-w6ch-6w82",
+      "summary": "Django-cms Page-tree copy, duplicate and move can disclose view-restricted pages and discard their view restrictions",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-976q-w6ch-6w82",
+      "publishedAt": "2026-12-08T23:45:22Z"
+    },
+    {
+      "id": "GHSA-7fqg-chmv-c89g",
+      "summary": "django CMS page creation can disclose cross-site or restricted page-type content",
+      "severity": "low",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-7fqg-chmv-c89g",
+      "publishedAt": "2026-12-08T23:39:59Z"
+    },
+    {
+      "id": "GHSA-m7hp-ffpv-6jhv",
+      "summary": "django-cms permission cache exposes other sites' page-tree metadata",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-m7hp-ffpv-6jhv",
+      "publishedAt": "2026-12-08T23:33:23Z"
+    },
+    {
+      "id": "GHSA-f5mx-f697-fcp9",
+      "summary": "ESPHome: XSS via malformed SSID in the captive portal",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "esphome"
+      ],
+      "url": "https://github.com/advisories/GHSA-f5mx-f697-fcp9",
+      "publishedAt": "2026-12-08T20:34:22Z"
+    },
+    {
+      "id": "GHSA-x6qc-fv74-f8r2",
+      "summary": "django CMS: Paste-a-copy IDOR discloses unauthorized plugin content",
+      "severity": "medium",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "django-cms"
+      ],
+      "url": "https://github.com/advisories/GHSA-x6qc-fv74-f8r2",
+      "publishedAt": "2026-12-08T20:24:29Z"
+    },
+    {
+      "id": "GHSA-6x95-wq6m-qwpf",
+      "summary": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "pygeoapi"
+      ],
+      "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+      "publishedAt": "2026-12-08T18:34:59Z"
+    },
+    {
+      "id": "GHSA-c57w-9q2x-54pc",
+      "summary": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "morgan"
+      ],
+      "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
+      "publishedAt": "2026-12-07T22:55:38Z"
+    },
+    {
+      "id": "GHSA-x88r-fhx7-52h6",
+      "summary": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+      "severity": "high",
+      "type": "reviewed",
+      "ecosystem": "pip",
+      "packages": [
+        "nextcloud-mcp-server"
+      ],
+      "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+      "publishedAt": "2026-12-07T22:54:18Z"
+    }
+  ],
+  "kit": [
+    {
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 18911,
+      "createdAt": "2026-12-02T18:09:07Z",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ]
+    },
+    {
+      "fullName": "erkamyaman/rust-anything",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "description": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
+      "stars": 16281,
+      "createdAt": "2026-11-16T12:10:36Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "cli",
+        "code-migration",
+        "codex",
+        "ffi",
+        "golang",
+        "java",
+        "javascript",
+        "mcp",
+        "migration",
+        "napi",
+        "performance",
+        "porting",
+        "pyo3",
+        "python",
+        "rea",
+        "rewrite",
+        "rust",
+        "typescript"
+      ]
+    },
+    {
+      "fullName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same.",
+      "stars": 7327,
+      "createdAt": "2026-11-21T14:40:27Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "developer-tools",
+        "ffi",
+        "mcp",
+        "mcp-server",
+        "napi-rs",
+        "nodejs",
+        "optimization",
+        "performance",
+        "profiler",
+        "pyo3",
+        "python",
+        "rewrite-it-in-rust",
+        "ruby",
+        "rust",
+        "typescript"
+      ]
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "stars": 6756,
+      "createdAt": "2026-11-25T10:35:45Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ]
+    },
+    {
+      "fullName": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "stars": 5489,
+      "createdAt": "2026-11-19T04:58:46Z",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "antigravity",
+        "antigravity-cli",
+        "antigravity-ide",
+        "antigravity-plugins",
+        "coding-agent",
+        "context-optimization",
+        "developer-productivity",
+        "developer-tools",
+        "gemini",
+        "google-antigravity",
+        "latency-optimization",
+        "mcp",
+        "mcp-plugin",
+        "mcp-server",
+        "model-context-protocol",
+        "performance",
+        "plugin",
+        "token-optimization"
+      ]
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 5451,
+      "createdAt": "2026-11-26T17:53:07Z",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ]
+    },
+    {
+      "fullName": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "stars": 3312,
+      "createdAt": "2026-11-21T15:49:31Z",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "desktop-pet",
+        "keyboard-visualizer",
+        "kurocat",
+        "linux",
+        "macos",
+        "mcp",
+        "obs-studio",
+        "open-source",
+        "rust",
+        "tauri",
+        "typing-cat",
+        "windows"
+      ]
+    },
+    {
+      "fullName": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": 2399,
+      "createdAt": "2026-11-26T17:28:47Z",
+      "topics": [
+        "browser-extension",
+        "downloader",
+        "mcp",
+        "media-library",
+        "rust",
+        "tauri",
+        "video-downloader",
+        "yt-dlp"
+      ]
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 2296,
+      "createdAt": "2026-12-02T12:46:30Z",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ]
+    },
+    {
+      "fullName": "openartifactsai/open-artifacts",
+      "url": "https://github.com/openartifactsai/open-artifacts",
+      "description": "Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.",
+      "stars": 1518,
+      "createdAt": "2026-11-17T02:25:25Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artifacts",
+        "claude-artifacts",
+        "claude-code",
+        "claude-design",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "design-tools",
+        "dsh-plugin",
+        "dsh-plugins",
+        "github-copilot",
+        "local-first",
+        "mcp",
+        "mcp-apps"
+      ]
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "stars": 2602,
+      "createdAt": "2026-11-22T16:08:49Z",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "claude-code",
+        "claude-code-plugin",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "mcp-server",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "video-to-markdown",
+        "windows"
+      ]
+    },
+    {
+      "fullName": "liebridunin1973/meshmuse",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": 1435,
+      "createdAt": "2026-12-07T01:16:07Z",
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ]
+    },
+    {
+      "fullName": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "stars": 1358,
+      "createdAt": "2026-12-03T19:33:16Z",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ]
+    },
+    {
+      "fullName": "chanke17/KuroCat",
+      "url": "https://github.com/chanke17/KuroCat",
+      "description": "KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++, 802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）",
+      "stars": 1141,
+      "createdAt": "2026-11-23T01:06:18Z",
+      "topics": [
+        "bongo-cat",
+        "bongo-cat-alternative",
+        "cpp",
+        "desktop-companion",
+        "desktop-pet",
+        "drawing-tablet",
+        "kurocat",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "native-app",
+        "obs",
+        "obs-overlay",
+        "open-source",
+        "streamer-tools",
+        "swift",
+        "uos",
+        "vtuber",
+        "windows"
+      ]
+    },
+    {
+      "fullName": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.",
+      "stars": 728,
+      "createdAt": "2026-11-29T15:09:21Z",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ]
+    },
+    {
+      "fullName": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "description": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors",
+      "stars": 559,
+      "createdAt": "2026-11-25T12:20:21Z",
+      "topics": [
+        "ai-agents",
+        "apify",
+        "cli",
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "google-trends",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "npm",
+        "pytrends",
+        "pytrends-alternative",
+        "search-volume",
+        "seo",
+        "typescript"
+      ]
+    },
+    {
+      "fullName": "sresarehumantoo/ARTEX-CC",
+      "url": "https://github.com/sresarehumantoo/ARTEX-CC",
+      "description": "Autonomous penetration testing platform for Claude Code. 71 MCP tools, dual-graph architecture, multi-instance coordination, web UI, recording proxy, and evidence capture.",
+      "stars": 544,
+      "createdAt": "2026-11-21T15:59:34Z",
+      "topics": [
+        "ai-security",
+        "autonomous-pentesting",
+        "claude-code",
+        "cybersecurity",
+        "golang",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "offensive-security",
+        "penetration-testing",
+        "react",
+        "red-team",
+        "security",
+        "vulnerability-scanner",
+        "web-ui"
+      ]
+    },
+    {
+      "fullName": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "description": "AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.",
+      "stars": 4380,
+      "createdAt": "2026-11-16T19:11:44Z",
+      "topics": [
+        "accessibility-testing",
+        "ai-agents",
+        "ai-testing",
+        "android",
+        "android-emulator",
+        "claude",
+        "claude-code",
+        "e2e-testing",
+        "exploratory-testing",
+        "expo",
+        "flutter",
+        "github-actions",
+        "ios",
+        "ios-simulator",
+        "llm",
+        "mobile-testing",
+        "qa",
+        "react-native",
+        "test-automation",
+        "ui-testing"
+      ]
+    },
+    {
+      "fullName": "sybil-solutions/inference-optimisation-skill",
+      "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
+      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "stars": 3364,
+      "createdAt": "2026-11-16T18:40:04Z",
+      "topics": [
+        "agent-skill",
+        "benchmarking",
+        "claude-code",
+        "inference",
+        "llm",
+        "speculative-decoding"
+      ]
+    },
+    {
+      "fullName": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "stars": 2306,
+      "createdAt": "2026-11-20T14:32:43Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "cursor",
+        "fake-3d",
+        "gamedev",
+        "pixel-art",
+        "sprite-stacking",
+        "voxel"
+      ]
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 2821,
+      "createdAt": "2026-12-09T12:17:22Z",
+      "topics": [
+        "2d-animation",
+        "agent-skills",
+        "ai-agent",
+        "anime",
+        "arkit",
+        "avatar",
+        "cloudflare-workers",
+        "face-tracking",
+        "gemini",
+        "live2d",
+        "mediapipe",
+        "nano-banana-3",
+        "physics",
+        "react",
+        "typescript",
+        "vtuber",
+        "webgl2",
+        "zero-sdk"
+      ]
+    },
+    {
+      "fullName": "mankidev/antialgorithm",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "stars": 1357,
+      "createdAt": "2026-11-14T09:48:23Z",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "codex",
+        "creative-writing",
+        "creativity",
+        "design",
+        "llm",
+        "naming",
+        "svg",
+        "ui-design"
+      ]
+    },
+    {
+      "fullName": "scrolltide/ai-studio-skill",
+      "url": "https://github.com/scrolltide/ai-studio-skill",
+      "description": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
+      "stars": 1281,
+      "createdAt": "2026-11-23T15:23:25Z",
+      "topics": [
+        "agent-skills",
+        "ai-website-builder",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "frame-sequence",
+        "frontend",
+        "landing-page",
+        "lenis",
+        "parallax",
+        "react",
+        "scroll-animation",
+        "scrollytelling",
+        "tailwindcss",
+        "vibe-coding",
+        "vite",
+        "web-design"
+      ]
+    },
+    {
+      "fullName": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "description": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.",
+      "stars": 1041,
+      "createdAt": "2026-11-16T15:09:46Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "copywriting",
+        "local-seo",
+        "marketing",
+        "seo"
+      ]
+    },
+    {
+      "fullName": "Moh4696/inkworks-skill",
+      "url": "https://github.com/Moh4696/inkworks-skill",
+      "description": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+      "stars": 998,
+      "createdAt": "2026-11-25T09:26:33Z",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "claude-code",
+        "education",
+        "explainer",
+        "threejs"
+      ]
+    },
+    {
+      "fullName": "GitUser-Ov/web-craft-pro",
+      "url": "https://github.com/GitUser-Ov/web-craft-pro",
+      "description": "让任意 AI（DeepSeek / 豆包 / GPT / Claude）写出 99 分苹果液态玻璃 × 滚轮电影感网页的工程 Skill（含 iPhone DUO 模糊卷帘、真滚轮推镜视差、0 CLS 与 14 项自动体检）",
+      "stars": 30,
+      "createdAt": "2026-12-09T03:38:30Z",
+      "topics": [
+        "ai-skill",
+        "claude-code",
+        "cursor-rules",
+        "deepseek",
+        "frontend",
+        "liquid-glass",
+        "ui-ux",
+        "web-design"
+      ]
+    },
+    {
+      "fullName": "bubu-brain-com/skills",
+      "url": "https://github.com/bubu-brain-com/skills",
+      "description": "Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA skill development. Each package includes a SKILL.md, task-specific references and a versioned integrity file. Browse the public catalog and request the next skill.",
+      "stars": 26,
+      "createdAt": "2026-12-11T19:35:46Z",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "ai-memory",
+        "bubu-brain",
+        "claude-skills",
+        "codex",
+        "cursor-rules",
+        "integrity-verification",
+        "mcp",
+        "model-context-protocol",
+        "openclaw",
+        "pia-mrna",
+        "rest-api",
+        "sha256",
+        "skill-development",
+        "skill-md"
+      ]
+    },
+    {
+      "fullName": "Ultra-Smashed/reflexion-skill",
+      "url": "https://github.com/Ultra-Smashed/reflexion-skill",
+      "description": "Claude-Skill für die Nachbesprechung nach jeder Aufgabe: /reflexion stellt die vier Fragen des After Action Review, zieht prüfbare Lektionen, verbessert CLAUDE.md, AGENTS.md und Skills nach Freigabe und führt ein LESSONS.md-Logbuch mit Dublettenprüfung.",
+      "stars": 10,
+      "createdAt": "2026-11-16T11:00:41Z",
+      "topics": [
+        "after-action-review",
+        "agent-memory",
+        "agents-md",
+        "ai-agents",
+        "claude-code",
+        "claude-md",
+        "claude-plugin",
+        "claude-skills",
+        "cursor-rules",
+        "deutsch",
+        "german",
+        "lessons-learned",
+        "llm",
+        "nachbesprechung",
+        "productivity",
+        "prompt-engineering",
+        "python",
+        "reflexion",
+        "retrospective",
+        "self-improvement"
+      ]
+    },
+    {
+      "fullName": "Kosmoray/opc-ai-os",
+      "url": "https://github.com/Kosmoray/opc-ai-os",
+      "description": "OPC-AI-OS: Playwright zero-slop HTML layout verifier, 80K context-rot guard, print-grade DESIGN.md systems, 16 stdlib calculators & 180 ad-free agent skills.",
+      "stars": 8,
+      "createdAt": "2026-11-21T15:46:14Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "b2b",
+        "chengdu",
+        "claude-code",
+        "codex",
+        "cursor-rules",
+        "design-system",
+        "dify",
+        "enterprise-ai",
+        "gemini-cli",
+        "geo",
+        "mcp",
+        "one-person-company",
+        "playwright",
+        "rag",
+        "skillhub",
+        "workbuddy"
+      ]
+    },
+    {
+      "fullName": "FuzailFr/antigravity-essentials",
+      "url": "https://github.com/FuzailFr/antigravity-essentials",
+      "description": "Token-efficient AI skills for Antigravity, Claude, Cursor & ChatGPT — anti-slop, YAGNI & security.",
+      "stars": 5,
+      "createdAt": "2026-11-20T15:17:47Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "cursor-rules",
+        "security-audit",
+        "token-optimization"
+      ]
+    },
+    {
+      "fullName": "songyz-623/24-billys",
+      "url": "https://github.com/songyz-623/24-billys",
+      "description": "Turn any AI coding agent into a self-evolving, context-isolated team of specialists — 228KB, zero deps, SQLite memory, works across Antigravity, Claude Code, Codex, Cursor, Trae, OpenCode, Kimi & Hermes.",
+      "stars": 5,
+      "createdAt": "2026-12-07T08:59:28Z",
+      "topics": [
+        "agent-memory",
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "codex",
+        "coding-agent",
+        "context-engineering",
+        "cursor",
+        "cursor-rules",
+        "multi-agent",
+        "opencode",
+        "python",
+        "sqlite",
+        "subagents",
+        "trae",
+        "zero-dependencies"
+      ]
+    },
+    {
+      "fullName": "musicalbee/design-ontology",
+      "url": "https://github.com/musicalbee/design-ontology",
+      "description": "Design styles as data. 500 styles across art, design, fashion, film and more compile into SKILL.md + tokens.css that Claude Code, Cursor and any agent can load.",
+      "stars": 4,
+      "createdAt": "2026-11-13T13:08:34Z",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "claude-skills",
+        "cursor",
+        "cursor-rules",
+        "design-history",
+        "design-system",
+        "design-systems",
+        "design-tokens",
+        "llm",
+        "prompt-engineering",
+        "skill-md",
+        "ui-design",
+        "windsurf"
+      ]
+    },
+    {
+      "fullName": "Ganesh-Dark/ai-coding-agent-skills",
+      "url": "https://github.com/Ganesh-Dark/ai-coding-agent-skills",
+      "description": "Practical skills for coding agents (Claude Code, Cursor, Antigravity, Codex, OpenCode) to stop token waste, ghost APIs, scope creep, duplicate code, silent errors, and fake tests. Includes a simplified Karpathy + Ponytail blend.",
+      "stars": 4,
+      "createdAt": "2026-11-29T15:38:13Z",
+      "topics": [
+        "agent-skills",
+        "ai-coding",
+        "antigravity",
+        "antigravity-skill",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skill",
+        "claude-skills",
+        "cursor",
+        "cursor-rules",
+        "cursor-skills",
+        "developer-tools",
+        "opencode",
+        "opencode-skills",
+        "prompt-engineering",
+        "skills"
+      ]
+    },
+    {
+      "fullName": "PromptScale/saas-agent-blueprints",
+      "url": "https://github.com/PromptScale/saas-agent-blueprints",
+      "description": "Production-vetted .plan.md blueprints, PostgreSQL DDL schemas, CLAUDE.md, and .cursorrules to build self-hosted replacements for Harvest, Calendly, Typeform, Mermaid & Gumroad with Claude Code and Cursor.",
+      "stars": 4,
+      "createdAt": "2026-11-13T19:02:50Z",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cursor",
+        "cursor-rules",
+        "nextjs",
+        "postgresql",
+        "prompt-engineering",
+        "saas",
+        "self-hosted",
+        "windsurf"
+      ]
+    }
+  ],
+  "stars": {
+    "cursor/plugins": 23531,
+    "ruvnet/ruflo": 84151,
+    "TauricResearch/TradingAgents": 126147,
+    "HKUDS/CLI-Anything": 72876,
+    "nodejs/node": 123649,
+    "affaan-m/ECC": 321600,
+    "Donchitos/Claude-Code-Game-Studios": 42996,
+    "obra/superpowers": 336705,
+    "milind-soni/OpenMausBot": 32032,
+    "mattpocock/skills": 345401,
+    "p-e-w/heretic": 46872,
+    "D4Vinci/Scrapling": 109138,
+    "anthropics/skills": 207292,
+    "vercel-labs/agent-desktop": 28855,
+    "NVIDIA/auto-ontology": 19981,
+    "google/skills": 25991,
+    "zed-industries/zed": 96668,
+    "vercel-labs/agent-browser": 56156,
+    "meta/astryx": 36056,
+    "prometheus/prometheus": 68409,
+    "sherlock-project/sherlock": 122516,
+    "anthropics/claude-quickstarts": 22428,
+    "ZhuLinsen/daily_stock_analysis": 77218,
+    "google-deepmind/mujoco": 18933,
+    "homeassistant-ai/ha-mcp": 8405,
+    "addyosmani/agent-skills": 124303,
+    "shadcn/improve": 12300,
+    "we-promise/sure": 19460,
+    "GoogleChrome/modern-web-guidance-src": 12882,
+    "openai/codex-security": 14692,
+    "TheAlgorithms/Java": 67481,
+    "herdrdev/herdr": 55255,
+    "pookjw/HermesEnabler": 2839,
+    "nvm-sh/nvm": 96319,
+    "QwenLM/qwen-code": 31323,
+    "ashhart/TensorFold": 2726,
+    "Alishahryar1/free-claude-code": 78938,
+    "ggml-org/llama.cpp": 138916,
+    "alibaba/open-code-review": 59294,
+    "backnotprop/plannotator": 17244,
+    "louislam/uptime-kuma": 95458,
+    "tradermonty/claude-trading-skills": 10710,
+    "block/buzz": 38064,
+    "tailscale/tailcat": 12450,
+    "Likely7/Veyra-NRVideo": 7135,
+    "ChromeDevTools/chrome-devtools-mcp": 63460,
+    "dream-num/univer": 32633,
+    "google/elephant-goldfish-model": 26890,
+    "ag-ui-protocol/ag-ui": 22858,
+    "lobehub/lobehub": 86614,
+    "JuliusBrussee/caveman": 126311,
+    "Tencent/LoopForge": 6653,
+    "martin-olivier/airgorah": 7653,
+    "google-labs-code/stitch-skills": 17884,
+    "ggml-org/ggml": 16436,
+    "elementalsouls/Claude-BugHunter": 37743,
+    "mvanhorn/last30days-skill": 83710,
+    "getarcaneapp/arcane": 10999,
+    "NVIDIA/SkillEvaluator": 4945,
+    "DeanChensj/jiangshan-map": 10441,
+    "google-research/paper-orchestra": 7623,
+    "jingyaogong/minimind": 76674,
+    "sveltejs/svelte": 90196,
+    "kajisho5/ffmpeg-skill": 16132,
+    "astral-sh/uv": 93212,
+    "jquery/jquery": 60056,
+    "appwrite/appwrite": 58873,
+    "n8n-io/n8n": 213925,
+    "solidjs/solid": 37068,
+    "openvinotoolkit/openvino": 13848,
+    "punkpeye/awesome-mcp-servers": 99088,
+    "cathrynlavery/diagram-design": 81657,
+    "nginx/nginx": 34476,
+    "firecrawl/firecrawl": 219648,
+    "mjmirza/app-store-compliance": 11803,
+    "zhouxiaoka/autoclip": 23914,
+    "XiaoYouChR/Ghost-Downloader-3": 25532,
+    "Tracer-Cloud/opensre": 18364,
+    "toeverything/AFFiNE": 82832,
+    "n8n-io/nod": 7454,
+    "obsidianmd/obsidian-skills": 58292,
+    "ravindu644/Droidspaces-OSS": 3664,
+    "jiwoochris/artex-global": 6326,
+    "Universidade-Livre/ciencia-da-computacao": 21519,
+    "anthropics/formal-math": 2427,
+    "kunkundi/crossdesk": 13584,
+    "figma/mcp-server-guide": 2623,
+    "yc-software/qm": 16601,
+    "RinDig/icm-architect": 11495,
+    "lukasz-madon/awesome-remote-job": 55763,
+    "jackwener/OpenCLI": 33223,
+    "avelino/awesome-go": 199141,
+    "tt-a1i/archify": 108473,
+    "flectar/mail": 4037,
+    "helm/helm": 30825,
+    "prettier/prettier": 52806,
+    "rohitg00/ai-engineering-from-scratch": 83082,
+    "fluxcd/flux2": 8793,
+    "elastic/elasticsearch": 79485,
+    "rancher/rancher": 26438,
+    "grafana/loki": 29635,
+    "goharbor/harbor": 30166,
+    "zeux/meshoptimizer": 9464,
+    "forcedotcom/sf-skills": 1577,
+    "hindsightai/hindsight": 71446,
+    "XiaomingX/ai-money-maker-handbook": 12473,
+    "MiniMax-AI/minimax-code": 3458,
+    "laravel/rust": 3273,
+    "KKKKhazix/khazix-skills": 23637,
+    "laravel/rust-framework": 1298,
+    "ethanplusai/sellbird": 10741,
+    "MervinPraison/PraisonAI": 10124,
+    "xtool-org/xtool": 17702,
+    "dmtrKovalenko/fframes": 6879
+  }
+}
