@@ -1,0 +1,2450 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-16",
+  "collectedAt": "2026-12-15T19:02:00.453Z",
+  "mode": "full",
+  "scanNo": 53,
+  "sources": [
+    {
+      "id": "hn",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "reddit",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+      "reduced": false
+    },
+    {
+      "id": "arxiv",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.*%20OR%20cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=200",
+      "reduced": false
+    },
+    {
+      "id": "huggingface",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "trending",
+      "ok": true,
+      "count": 28,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "tools",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "advisories",
+      "ok": true,
+      "count": 60,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "kit",
+      "ok": true,
+      "count": 33,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "stars",
+      "ok": true,
+      "count": 109,
+      "error": null,
+      "reduced": false
+    }
+  ],
+  "gauge": {
+    "value": 52,
+    "avg7": 51.86,
+    "label": "normal",
+    "daysOfHistory": 7
+  },
+  "issues": [
+    {
+      "id": "65e7b41be4",
+      "title": "Skydive",
+      "title_ko": "Skydive",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 55,
+      "heatReason": "HN 1640점 · 댓글 1417",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://openai.com/index/meet-skydive/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Skydive",
+          "url": "https://openai.com/index/meet-skydive/",
+          "points": 1640,
+          "comments": 1417
+        }
+      ]
+    },
+    {
+      "id": "2ee25d97a6",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "title_ko": "연구원이 애플의 무응답에 이어 iOS 제로데이 취약점을 공개함",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 54,
+      "heatReason": "HN 875점 · 댓글 416",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/lostfnm/hotd0g",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Researcher releases iOS zero-day after no response from Apple",
+          "url": "https://github.com/lostfnm/hotd0g",
+          "points": 875,
+          "comments": 416
+        }
+      ]
+    },
+    {
+      "id": "b74696659a",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "title_ko": "비디오 생성 및 3D 모델링 성능이 뛰어난 GPT-6.3 Astra",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 54,
+      "heatReason": "HN 872점 · 댓글 406",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "points": 872,
+          "comments": 406
+        }
+      ]
+    },
+    {
+      "id": "51056dcfcf",
+      "title": "Principles of Loop Engineering",
+      "title_ko": "루프 엔지니어링의 원칙들",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 49,
+      "heatReason": "HN 429점 · 댓글 280",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Principles of Loop Engineering",
+          "url": "https://jonathannen.com/principles-of-loop-engineering/",
+          "points": 429,
+          "comments": 280
+        }
+      ]
+    },
+    {
+      "id": "a96f6d1f75",
+      "title": "Technical Review at Oxide",
+      "title_ko": "Oxide의 기술 검토 방식",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 48,
+      "heatReason": "HN 485점 · 댓글 164",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Technical Review at Oxide",
+          "url": "https://rfd.shared.oxide.computer/rfd/0801",
+          "points": 485,
+          "comments": 164
+        }
+      ]
+    },
+    {
+      "id": "a2dd406d70",
+      "title": "Ask HN: How do I stop getting dumber",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 46,
+      "heatReason": "HN 295점 · 댓글 248",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Ask HN: How do I stop getting dumber",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "points": 295,
+          "comments": 248
+        }
+      ]
+    },
+    {
+      "id": "8f1445652c",
+      "title": "How to get P-384 certificates from Let's Encrypt",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 43,
+      "heatReason": "HN 249점 · 댓글 95",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "How to get P-384 certificates from Let's Encrypt",
+          "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+          "points": 249,
+          "comments": 95
+        }
+      ]
+    },
+    {
+      "id": "31a41d5d46",
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 136점 · 댓글 47",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+          "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+          "points": 136,
+          "comments": 47
+        }
+      ]
+    },
+    {
+      "id": "47df3d5cf3",
+      "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 112점 · 댓글 72",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+          "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+          "points": 112,
+          "comments": 72
+        }
+      ]
+    },
+    {
+      "id": "470d23a5d9",
+      "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 130점 · 댓글 64",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+          "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+          "points": 130,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "557afe15af",
+      "title": "Polish Diacritics: How To?",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 37,
+      "heatReason": "HN 110점 · 댓글 66",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.twardoch.com/download/polishhowto/index.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Polish Diacritics: How To?",
+          "url": "https://www.twardoch.com/download/polishhowto/index.html",
+          "points": 110,
+          "comments": 66
+        }
+      ]
+    },
+    {
+      "id": "071efacee7",
+      "title": "Go Contributions in the LLM Era",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 135점 · 댓글 21",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://go.dev/blog/llm-era",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Go Contributions in the LLM Era",
+          "url": "https://go.dev/blog/llm-era",
+          "points": 135,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "0b91a1550e",
+      "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 86점 · 댓글 64",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+          "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+          "points": 86,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "243febb104",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 35,
+      "heatReason": "HN 84점 · 댓글 56",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "items": [
+        {
+          "source": "hn",
+          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "points": 84,
+          "comments": 56
+        }
+      ]
+    },
+    {
+      "id": "2613f53991",
+      "title": "Perplexity: The Browser in the Agent API",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 33,
+      "heatReason": "HN 65점 · 댓글 35",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Perplexity: The Browser in the Agent API",
+          "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+          "points": 65,
+          "comments": 35
+        }
+      ]
+    },
+    {
+      "id": "b454b095e3",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 32,
+      "heatReason": "HN 76점 · 댓글 20",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "url": "https://jo3-l.dev/posts/chonky-sdk/",
+          "points": 76,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "4111c3e7ed",
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 32,
+      "heatReason": "HN 92점 · 댓글 12",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/tenderlove/zruby",
+      "items": [
+        {
+          "source": "hn",
+          "title": "ZRuby: A Ruby Implementation in Zig",
+          "url": "https://github.com/tenderlove/zruby",
+          "points": 92,
+          "comments": 12
+        }
+      ]
+    },
+    {
+      "id": "8ea8f79d2f",
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 31,
+      "heatReason": "HN 62점 · 댓글 17",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+          "url": "https://github.com/rfgplk/fibmalloc",
+          "points": 62,
+          "comments": 17
+        }
+      ]
+    },
+    {
+      "id": "a83219dd60",
+      "title": "Sprites 2",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 29,
+      "heatReason": "HN 43점 · 댓글 20",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Sprites 2",
+          "url": "https://docs.fly.io/sprites/sprites-2/overview",
+          "points": 43,
+          "comments": 20
+        }
+      ]
+    },
+    {
+      "id": "a20b4d86ee",
+      "title": "This Weight Does Not Spark Joy",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 29,
+      "heatReason": "HN 69점 · 댓글 6",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "This Weight Does Not Spark Joy",
+          "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+          "points": 69,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "id": "e97016cb42",
+      "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 28,
+      "heatReason": "HN 59점 · 댓글 6",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+      "items": [
+        {
+          "source": "hn",
+          "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+          "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+          "points": 59,
+          "comments": 6
+        }
+      ]
+    },
+    {
+      "id": "a8387b8c75",
+      "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 27,
+      "heatReason": "HN 37점 · 댓글 11",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+          "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+          "points": 37,
+          "comments": 11
+        }
+      ]
+    },
+    {
+      "id": "7db1633807",
+      "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 24,
+      "heatReason": "HN 31점 · 댓글 4",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://threedollarqrcode.com/qr-print-lab/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+          "url": "https://threedollarqrcode.com/qr-print-lab/",
+          "points": 31,
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "id": "814bf9b8c0",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 24,
+      "heatReason": "HN 19점 · 댓글 14",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+          "url": "https://news.ycombinator.com/item?id=50908326",
+          "points": 19,
+          "comments": 14
+        }
+      ]
+    },
+    {
+      "id": "016730d2db",
+      "title": "A Programmable Firewall for Linux",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 24,
+      "heatReason": "HN 34점 · 댓글 4",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://pfw.sh/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "A Programmable Firewall for Linux",
+          "url": "https://pfw.sh/",
+          "points": 34,
+          "comments": 4
+        }
+      ]
+    },
+    {
+      "id": "b64bbf8d64",
+      "title": "heygen-com/hyperframes",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 24,
+      "heatReason": "스타 +3188",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/heygen-com/hyperframes",
+      "items": [
+        {
+          "source": "trending",
+          "title": "heygen-com/hyperframes",
+          "url": "https://github.com/heygen-com/hyperframes",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "084b8e7ed9",
+      "title": "SoundSource 6.3 and New macOS Permissions",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 23,
+      "heatReason": "HN 22점 · 댓글 8",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "SoundSource 6.3 and New macOS Permissions",
+          "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+          "points": 22,
+          "comments": 8
+        }
+      ]
+    },
+    {
+      "id": "073bc782f2",
+      "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 23,
+      "heatReason": "HN 17점 · 댓글 10",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+          "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+          "points": 17,
+          "comments": 10
+        }
+      ]
+    },
+    {
+      "id": "8a12f19220",
+      "title": "twobirdsfly/Hentai-Park",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 23,
+      "heatReason": "스타 +2655",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "items": [
+        {
+          "source": "trending",
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "81e311c79d",
+      "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 22,
+      "heatReason": "HN 22점 · 댓글 4",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://kybersql.com/whitepaper",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+          "url": "https://kybersql.com/whitepaper",
+          "points": 22,
+          "comments": 4
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "geeknews-https://news.hada.io/topic?id=39062",
+      "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+      "title_ko": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+      "url": "https://news.hada.io/topic?id=39062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    }
+  ],
+  "tools": [
+    {
+      "tool": "copilot",
+      "name": "GitHub Copilot",
+      "version": null,
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "note": "GitHub Copilot now supports computer use in cloud sessions",
+      "note_ko": "GitHub Copilot이 이제 클라우드 세션에서 컴퓨터 사용 기능을 지원합니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "claude-code",
+      "name": "Claude Code",
+      "version": "v2.1.347",
+      "publishedAt": "2026-12-14T19:55:28Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "note": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md c",
+      "note_ko": "과거 풀 리퀘스트에서 /code-review를 테스트하고 REVIEW.md를 확인할 수 있는 /eval-builder가 (유료 Claude 플랜 베타로) 추가되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "codex",
+      "name": "Codex CLI",
+      "version": "rust-v0.177.4",
+      "publishedAt": "2026-12-12T21:59:07Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "note": null,
+      "note_ko": null,
+      "isRecent": true
+    },
+    {
+      "tool": "gemini-cli",
+      "name": "Gemini CLI",
+      "version": "v0.73.0",
+      "publishedAt": "2026-12-08T22:45:44Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+      "note": "Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426",
+      "note_ko": "@gemini-cli-robot이 작성한 v0.71.0 변경 로그입니다 (https://github.s/google-gemini/gemini-cli/pull/30426)",
+      "isRecent": true
+    },
+    {
+      "tool": "cursor",
+      "name": "Cursor",
+      "version": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "note": "Multiplayer Agents Everywhere you Work",
+      "note_ko": "당신이 일하는 모든 곳에 멀티플레이어 에이전트가 함께합니다",
+      "isRecent": false
+    }
+  ],
+  "rising": [
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca는 Grok Bot, Claude Code 등 다양한 에이전트 군단을 활용해 작업할 수 있는 공간입니다. 데스크톱, 모바일, 원격 런타임에서 자신만의 구독으로 모든 코딩 에이전트를 실행하세요.",
+      "stars": 185632,
+      "delta7": 17497,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 127044
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 128146
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 129068
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 130149
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 131240
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 132170
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 133422
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 135035
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 136753
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 138913
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 141191
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 156952
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 158740
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 161321
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 165101
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 168135
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 171732
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 175015
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 177063
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 178769
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 181955
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 185632
+        }
+      ]
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "description_ko": "AI 에이전트가 방 안에서 가장 게으른 시니어 개발자처럼 생각하도록 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다.",
+      "stars": 213790,
+      "delta7": 17307,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 192380
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 193389
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 194271
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 195039
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 195765
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 196483
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 208964
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 210062
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 211241
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 212873
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 213790
+        }
+      ]
+    },
+    {
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description_ko": "HTML을 작성하고 비디오를 렌더링하세요. 에이전트를 위해 만들어졌습니다.",
+      "stars": 106376,
+      "delta7": 11670,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 85412
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 86132
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 86659
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 87140
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 87552
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 87925
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 88448
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 89189
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 89753
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 90361
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 91073
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 91660
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 92224
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 92904
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 93879
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 94706
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 102801
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 106376
+        }
+      ]
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_ko": "Hindsight: 학습하는 에이전트 메모리",
+      "stars": 73647,
+      "delta7": 8313,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-10",
+          "stars": 69163
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 70398
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 71446
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 72282
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 72921
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 73647
+        }
+      ]
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "코딩 에이전트의 컨텍스트 윈도우에서 도구 출력을 제외하여 바이트를 99%까지 줄여주는 무료 로컬 플러그인입니다.",
+      "stars": 41039,
+      "delta7": 6669,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 34198
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 34251
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 34287
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 34318
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 34345
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 34370
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 35686
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 36253
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 37477
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 38424
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 39927
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 41039
+        }
+      ]
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산시켜 일반 Mac과 PC에서도 실행할 수 있게 해주는 오픈 소스 추론 엔진입니다.",
+      "stars": 20346,
+      "delta7": 6459,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-08",
+          "stars": 12311
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 13887
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 15827
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 17254
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 18063
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 18697
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 19369
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 20346
+        }
+      ]
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드 팀을 위한 자율형 해킹 에이전트",
+      "stars": 15522,
+      "delta7": 6066,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-05",
+          "stars": 7314
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 7493
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 8028
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 8852
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 9456
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 10426
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 10895
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 11179
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 11404
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 13044
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 15522
+        }
+      ]
+    },
+    {
+      "fullName": "Niko1221/Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_ko": "모든 소비자용 하드웨어에서 대형 AI 모델 실행: Windows, Linux, Mac 원클릭 설치 지원",
+      "stars": 64124,
+      "delta7": 5794,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-06",
+          "stars": 52294
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 54821
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 57113
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 58330
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 59486
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 60364
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 61160
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 62092
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 63145
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 64124
+        }
+      ]
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 — 워크플로우, 에이전트, 지식 베이스 오케스트레이션, 플러그인 시스템을 제공하며 다양한 메신저 플랫폼을 지원합니다.",
+      "stars": 25017,
+      "delta7": 5089,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-10",
+          "stars": 21239
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 22678
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 23596
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 24291
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 24655
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 25017
+        }
+      ]
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "실제 엔지니어들을 위한 스킬이며 .agents 디렉토리에서 바로 가져왔습니다.",
+      "stars": 348065,
+      "delta7": 4776,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-17",
+          "stars": 326138
+        },
+        {
+          "date": "2026-11-18",
+          "stars": 326940
+        },
+        {
+          "date": "2026-11-19",
+          "stars": 327618
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 328319
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 329132
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 329884
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 330742
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 331704
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 332428
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 333089
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 333812
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 334396
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 334972
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 335799
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 336909
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 337828
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 338615
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 339779
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 340681
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 341482
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 342434
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 343289
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 344114
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 344832
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 345401
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 346030
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 346836
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 348065
+        }
+      ]
+    }
+  ],
+  "newRepos": [
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 338379
+    },
+    {
+      "fullName": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "language": "Python",
+      "stars": 49396
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 348065
+    },
+    {
+      "fullName": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "language": "Rust",
+      "stars": 1695
+    },
+    {
+      "fullName": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars": 9060
+    },
+    {
+      "fullName": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "stars": 4745
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "stars": 213790
+    }
+  ],
+  "droppedRepos": [
+    {
+      "fullName": "abhinavxd/libredesk",
+      "url": "https://github.com/abhinavxd/libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars": 4644
+    },
+    {
+      "fullName": "openai/skills",
+      "url": "https://github.com/openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars": 29662
+    },
+    {
+      "fullName": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars": 79662
+    },
+    {
+      "fullName": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "language": "Rust",
+      "stars": 40561
+    },
+    {
+      "fullName": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars": 53803
+    },
+    {
+      "fullName": "qbittorrent/qBittorrent",
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars": 42491
+    },
+    {
+      "fullName": "openai/openai-cookbook",
+      "url": "https://github.com/openai/openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars": 77956
+    },
+    {
+      "fullName": "Genymobile/scrcpy",
+      "url": "https://github.com/Genymobile/scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars": 157498
+    },
+    {
+      "fullName": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars": 23586
+    },
+    {
+      "fullName": "andrewyng/openworker",
+      "url": "https://github.com/andrewyng/openworker",
+      "description": null,
+      "language": "Python",
+      "stars": 23531
+    },
+    {
+      "fullName": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars": 11099
+    },
+    {
+      "fullName": "xtool-org/xtool",
+      "url": "https://github.com/xtool-org/xtool",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "language": "Swift",
+      "stars": 18139
+    }
+  ],
+  "kit": [
+    {
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_ko": "AI 에이전트를 위해 헤드리스 블렌더를 순수 러스트로 1.2MB 크기에 맞게 재작성한 3D B-rep 모델링 엔진, CLI, MCP 서버입니다.",
+      "stars": 28018,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_ko": "f*ck_data_brokers.py는 데이터 브로커에게 수신 거부 및 삭제 요청을 대신 보내주는 무료 오픈소스 Python 스크립트입니다.",
+      "stars": 8972,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "description_ko": "Rust로 전부 다시 작성하지 말고 느린 5%만 다시 작성하세요. 파이썬, 노드, 루비 앱을 프로파일링하고 코딩 에이전트로 핵심 함수를 포팅한 뒤 동일하게 동작하는지 검증합니다.",
+      "stars": 7630,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_ko": "The Super Game Agent는 100개 이상의 바이럴 게임을 리믹스할 수 있는 AI 에이전트용 유니티 및 언리얼이며, Claude Code, Codex, DeepSeek 등 20개 이상의 코딩 에이전트를 풀스택 AI 게임 스튜디오로 전환하여 WeChat, Douyin, TikTok, Telegram, itch.io 등에 3D 및 미니 게임을 빌드하",
+      "stars": 6978,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "description_ko": "Google Antigravity(CLI/Desktop/IDE)용 비침습적 MCP 가속기 플러그인으로, 네이티브 UI나 diff에 영향을 주지 않으면서 LLM 턴(-34%), 토큰 할당량(-31%), 업로드 트래픽(-40%)을 줄여줍니다.",
+      "stars": 5736,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_ko": "OpenAI Skydive의 최고의 오픈소스 대안으로, 말하면 클릭되는 macOS용 음성 및 화면 에이전트입니다.",
+      "stars": 4897,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "description_ko": "오픈소스 AI 네이티브 화면 녹화기로, 녹화와 동시에 AI 에이전트가 텍스트와 주요 순간을 파악합니다",
+      "stars": 3959,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "description_ko": null,
+      "stars": 3426,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "description_ko": "무료 오픈소스 3D/2D 데스크톱 타이핑 고양이이자 AI 컴패니언",
+      "stars": 3413,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "description_ko": "Notion, Miro, Microsoft Office를 넘어서는 MRNote는 글쓰기, 드로잉, 기획 및 실제 Word, Excel, PowerPoint, PDF 편집을 모두 결합한 차세대 AI 워크스페이스입니다.",
+      "stars": 3136,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "danielwh2/sprite-stacking",
+      "url": "https://github.com/danielwh2/sprite-stacking",
+      "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+      "description_ko": null,
+      "stars": 2468,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "description_ko": "브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 갖춘 로컬 미디어 다운로더 및 라이브러리",
+      "stars": 2466,
+      "kind": "MCP",
+      "isNew": true
+    }
+  ],
+  "keywords": [
+    {
+      "term": "agent",
+      "today": 16,
+      "avg7": 11.14,
+      "delta": 4.86,
+      "isNew": false
+    },
+    {
+      "term": "window",
+      "today": 6,
+      "avg7": 3,
+      "delta": 3,
+      "isNew": false
+    },
+    {
+      "term": "work",
+      "today": 6,
+      "avg7": 3,
+      "delta": 3,
+      "isNew": false
+    },
+    {
+      "term": "video",
+      "today": 5,
+      "avg7": 2.14,
+      "delta": 2.86,
+      "isNew": false
+    },
+    {
+      "term": "memory",
+      "today": 4,
+      "avg7": 1.14,
+      "delta": 2.86,
+      "isNew": false
+    },
+    {
+      "term": "chat",
+      "today": 4,
+      "avg7": 1.29,
+      "delta": 2.71,
+      "isNew": false
+    },
+    {
+      "term": "team",
+      "today": 4,
+      "avg7": 1.29,
+      "delta": 2.71,
+      "isNew": false
+    },
+    {
+      "term": "plugin",
+      "today": 4,
+      "avg7": 1.71,
+      "delta": 2.29,
+      "isNew": false
+    },
+    {
+      "term": "openai",
+      "today": 3,
+      "avg7": 0.71,
+      "delta": 2.29,
+      "isNew": false
+    },
+    {
+      "term": "codex",
+      "today": 6,
+      "avg7": 3.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "native",
+      "today": 3,
+      "avg7": 0.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "mac",
+      "today": 4,
+      "avg7": 2,
+      "delta": 2,
+      "isNew": false
+    },
+    {
+      "term": "tool",
+      "today": 4,
+      "avg7": 2,
+      "delta": 2,
+      "isNew": false
+    },
+    {
+      "term": "bird",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "fast",
+      "today": 2,
+      "avg7": 0.14,
+      "delta": 1.86,
+      "isNew": false
+    },
+    {
+      "term": "apple",
+      "today": 5,
+      "avg7": 3.29,
+      "delta": 1.71,
+      "isNew": false
+    },
+    {
+      "term": "skill",
+      "today": 5,
+      "avg7": 3.29,
+      "delta": 1.71,
+      "isNew": false
+    },
+    {
+      "term": "llm",
+      "today": 4,
+      "avg7": 2.29,
+      "delta": 1.71,
+      "isNew": false
+    },
+    {
+      "term": "context",
+      "today": 3,
+      "avg7": 1.29,
+      "delta": 1.71,
+      "isNew": false
+    },
+    {
+      "term": "engineering",
+      "today": 2,
+      "avg7": 0.29,
+      "delta": 1.71,
+      "isNew": false
+    }
+  ],
+  "papers": [],
+  "paperCategories": [],
+  "hfModels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 2727,
+      "downloads": 22018,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "likes": 9859,
+      "downloads": 331870,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 3783,
+      "downloads": 12116254,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "likes": 1176,
+      "downloads": 7989,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 2238,
+      "downloads": 4766974,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 3977,
+      "downloads": 31858394,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "likes": 826,
+      "downloads": 6745,
+      "pipeline": "text-to-audio"
+    },
+    {
+      "id": "Nanbeige/Nanbeige4.3-3B",
+      "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "likes": 1555,
+      "downloads": 14787,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "likes": 998,
+      "downloads": 384341,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "likes": 535,
+      "downloads": 4050,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "likes": 1072,
+      "downloads": 33259,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "likes": 411,
+      "downloads": 5783,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "likes": 454,
+      "downloads": 1572,
+      "pipeline": "robotics"
+    },
+    {
+      "id": "google/magenta-realtime-3",
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "likes": 558,
+      "downloads": 19452,
+      "pipeline": "audio-to-audio"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "likes": 15743,
+      "downloads": 3297334,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "likes": 372,
+      "downloads": 2170,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "url": "https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF",
+      "likes": 559,
+      "downloads": 1241772,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+      "likes": 1273,
+      "downloads": 6740275,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "likes": 523,
+      "downloads": 5710,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "likes": 3337,
+      "downloads": 44080,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "feeds": {
+    "hn": [
+      {
+        "id": 50895017,
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "domain": "openai.com",
+        "points": 1640,
+        "comments": 1417,
+        "hnUrl": "https://news.ycombinator.com/item?id=50895017"
+      },
+      {
+        "id": 50906571,
+        "title": "Researcher releases iOS zero-day after no response from Apple",
+        "url": "https://github.com/lostfnm/hotd0g",
+        "domain": "github.com",
+        "points": 875,
+        "comments": 416,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906571"
+      },
+      {
+        "id": 50899404,
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+        "domain": "simonwillison.net",
+        "points": 872,
+        "comments": 406,
+        "hnUrl": "https://news.ycombinator.com/item?id=50899404"
+      },
+      {
+        "id": 50895419,
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "domain": "rfd.shared.oxide.computer",
+        "points": 485,
+        "comments": 164,
+        "hnUrl": "https://news.ycombinator.com/item?id=50895419"
+      },
+      {
+        "id": 50903585,
+        "title": "Principles of Loop Engineering",
+        "url": "https://jonathannen.com/principles-of-loop-engineering/",
+        "domain": "jonathannen.com",
+        "points": 429,
+        "comments": 280,
+        "hnUrl": "https://news.ycombinator.com/item?id=50903585"
+      },
+      {
+        "id": 50906074,
+        "title": "Ask HN: How do I stop getting dumber",
+        "url": "https://news.ycombinator.com/item?id=50906074",
+        "domain": "news.ycombinator.com",
+        "points": 295,
+        "comments": 248,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906074"
+      },
+      {
+        "id": 50854178,
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "domain": "sslboard.com",
+        "points": 249,
+        "comments": 95,
+        "hnUrl": "https://news.ycombinator.com/item?id=50854178"
+      },
+      {
+        "id": 50870037,
+        "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+        "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
+        "domain": "apnews.com",
+        "points": 136,
+        "comments": 47,
+        "hnUrl": "https://news.ycombinator.com/item?id=50870037"
+      },
+      {
+        "id": 50905666,
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
+        "domain": "go.dev",
+        "points": 135,
+        "comments": 21,
+        "hnUrl": "https://news.ycombinator.com/item?id=50905666"
+      },
+      {
+        "id": 50906896,
+        "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+        "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+        "domain": "ericdidierbolton.com",
+        "points": 130,
+        "comments": 64,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906896"
+      },
+      {
+        "id": 50906352,
+        "title": "Spanish court has ordered Proton to comply with LaLiga's request and block sites",
+        "url": "https://twitter.com/ProtonVPN/status/2132843995231666445",
+        "domain": "twitter.com",
+        "points": 112,
+        "comments": 72,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906352"
+      },
+      {
+        "id": 50887502,
+        "title": "Polish Diacritics: How To?",
+        "url": "https://www.twardoch.com/download/polishhowto/index.html",
+        "domain": "twardoch.com",
+        "points": 110,
+        "comments": 66,
+        "hnUrl": "https://news.ycombinator.com/item?id=50887502"
+      },
+      {
+        "id": 50906148,
+        "title": "ZRuby: A Ruby Implementation in Zig",
+        "url": "https://github.com/tenderlove/zruby",
+        "domain": "github.com",
+        "points": 92,
+        "comments": 12,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906148"
+      },
+      {
+        "id": 50872035,
+        "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+        "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+        "domain": "nytimes.com",
+        "points": 86,
+        "comments": 64,
+        "hnUrl": "https://news.ycombinator.com/item?id=50872035"
+      },
+      {
+        "id": 50906936,
+        "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+        "domain": "help.openai.com",
+        "points": 84,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906936"
+      },
+      {
+        "id": 50906767,
+        "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/",
+        "domain": "jo3-l.dev",
+        "points": 76,
+        "comments": 20,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906767"
+      },
+      {
+        "id": 50905672,
+        "title": "This Weight Does Not Spark Joy",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+        "domain": "ianbarber.blog",
+        "points": 69,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50905672"
+      },
+      {
+        "id": 50905922,
+        "title": "Perplexity: The Browser in the Agent API",
+        "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+        "domain": "perplexity.ai",
+        "points": 65,
+        "comments": 35,
+        "hnUrl": "https://news.ycombinator.com/item?id=50905922"
+      },
+      {
+        "id": 50907779,
+        "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+        "url": "https://github.com/rfgplk/fibmalloc",
+        "domain": "github.com",
+        "points": 62,
+        "comments": 17,
+        "hnUrl": "https://news.ycombinator.com/item?id=50907779"
+      },
+      {
+        "id": 50866753,
+        "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
+        "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+        "domain": "admin.ch",
+        "points": 59,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50866753"
+      },
+      {
+        "id": 50906969,
+        "title": "Sprites 2",
+        "url": "https://docs.fly.io/sprites/sprites-2/overview",
+        "domain": "docs.fly.io",
+        "points": 43,
+        "comments": 20,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906969"
+      },
+      {
+        "id": 50905945,
+        "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+        "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+        "domain": "raw.githubusercontent.com",
+        "points": 37,
+        "comments": 11,
+        "hnUrl": "https://news.ycombinator.com/item?id=50905945"
+      },
+      {
+        "id": 50905670,
+        "title": "A Programmable Firewall for Linux",
+        "url": "https://pfw.sh/",
+        "domain": "pfw.sh",
+        "points": 34,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=50905670"
+      },
+      {
+        "id": 50867706,
+        "title": "Show HN: QR Torture Lab – 112 simulated QR code stress tests",
+        "url": "https://threedollarqrcode.com/qr-print-lab/",
+        "domain": "threedollarqrcode.com",
+        "points": 31,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=50867706"
+      },
+      {
+        "id": 50906326,
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "url": "https://arxiv.org/abs/2612.19018",
+        "domain": "arxiv.org",
+        "points": 24,
+        "comments": 2,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906326"
+      },
+      {
+        "id": 50870561,
+        "title": "SoundSource 6.3 and New macOS Permissions",
+        "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+        "domain": "weblog.rogueamoeba.com",
+        "points": 22,
+        "comments": 8,
+        "hnUrl": "https://news.ycombinator.com/item?id=50870561"
+      },
+      {
+        "id": 50907117,
+        "title": "Kyber – An OSS in-database reactivity engine for live queries in Postgres",
+        "url": "https://kybersql.com/whitepaper",
+        "domain": "kybersql.com",
+        "points": 22,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=50907117"
+      },
+      {
+        "id": 50908326,
+        "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+        "url": "https://news.ycombinator.com/item?id=50908326",
+        "domain": "news.ycombinator.com",
+        "points": 19,
+        "comments": 14,
+        "hnUrl": "https://news.ycombinator.com/item?id=50908326"
+      },
+      {
+        "id": 50907564,
+        "title": "Windows testing 2 new sub system NtBasic and TrustedApp",
+        "url": "https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/",
+        "domain": "blog.himanshuanand.com",
+        "points": 17,
+        "comments": 10,
+        "hnUrl": "https://news.ycombinator.com/item?id=50907564"
+      },
+      {
+        "id": 50877143,
+        "title": "I found a bird in Gaussian primes, 16,658,629,816,256,936,467 from the origin",
+        "url": "https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/",
+        "domain": "garyrobinson.net",
+        "points": 5,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50877143"
+      }
+    ],
+    "geeknews": [
+      {
+        "id": "https://news.hada.io/topic?id=39063",
+        "source": "geeknews",
+        "title": "Ask HN: 점점 멍청해지는 걸 어떻게 막을 수 있을까요?",
+        "url": "https://news.hada.io/topic?id=39063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T02:35:50+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39062",
+        "source": "geeknews",
+        "title": "보안 연구자, Apple이 응답하지 않자 iOS 제로데이 취약점 공개",
+        "url": "https://news.hada.io/topic?id=39062&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T01:31:24+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39061",
+        "source": "geeknews",
+        "title": "“NDA 시대는 끝났다” 압박에 한발 물러선 기술 기업들",
+        "url": "https://news.hada.io/topic?id=39061&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T00:44:12+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39060",
+        "source": "geeknews",
+        "title": "WebAssembly 활용 방식 다시 따져보기",
+        "url": "https://news.hada.io/topic?id=39060&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T00:41:12+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39059",
+        "source": "geeknews",
+        "title": "고엽제 Agent Orange 노출, 베트남전 참전 군인의 골수형성이상증후군 발병 가능성 증가와 연관",
+        "url": "https://news.hada.io/topic?id=39059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T00:38:12+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39057",
+        "source": "geeknews",
+        "title": "NIST P-256 키를 겨냥한 세제곱근 공격",
+        "url": "https://news.hada.io/topic?id=39057&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-16T00:01:43+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39055",
+        "source": "geeknews",
+        "title": "x2c - C와 Lisp 사이에서 슈퍼 베이비가 태어난다면?",
+        "url": "https://news.hada.io/topic?id=39055&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T23:50:13+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39054",
+        "source": "geeknews",
+        "title": "Alpöge–Anonymous–Claude의 Lean 증명 검증",
+        "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T23:47:13+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39053",
+        "source": "geeknews",
+        "title": "AI 에이전트를 위한 루프 엔지니어링의 9가지 원칙",
+        "url": "https://news.hada.io/topic?id=39053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T23:44:14+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39052",
+        "source": "geeknews",
+        "title": "Show GN: QALT – 24GB 노트북 GPU 한 대로 223GB DeepSeek-V4.1-Flash-1214를 돌리는 로컬 CUDA/Rust 추론 엔진",
+        "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T22:30:34+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39051",
+        "source": "geeknews",
+        "title": "LLM 메모리 계산기",
+        "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T21:32:24+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39050",
+        "source": "geeknews",
+        "title": "아끼는 것부터 버려라: 기존 네트워크 경계는 없애야 한다",
+        "url": "https://news.hada.io/topic?id=39050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T20:33:17+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39049",
+        "source": "geeknews",
+        "title": "Show GN: 모두다AI (모두다아이) - &#039;모두의 AI&#039;의 이음큐브·에이닷올·톡톡박사를 한 번에 질문하는 Chrome 확장도구",
+        "url": "https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T19:32:47+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39048",
+        "source": "geeknews",
+        "title": "Show GN: Native Screen - Mac과 Windows용 무료 오픈소스 화면 녹화 및 데모 영상 편집기",
+        "url": "https://news.hada.io/topic?id=39048&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T19:10:54+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39046",
+        "source": "geeknews",
+        "title": "AI 에이전트에게 &#039;망상적(Delusional)&#039; 프롬프트를 던져야 하는 이유 (feat. 코드 26만 줄 삭제, 속도 8...",
+        "url": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T18:16:14+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39043",
+        "source": "geeknews",
+        "title": "Ask GN: 한국어 윈도우에서 글자가 깨지는 곳 세 개를 찾았는데, 더 있나요?",
+        "url": "https://news.hada.io/topic?id=39043&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T16:07:46+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39040",
+        "source": "geeknews",
+        "title": "1994년, 90MHz Pentium에서 초당 30프레임으로 구현한 사진 기반 VR",
+        "url": "https://news.hada.io/topic?id=39040&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T15:44:55+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39039",
+        "source": "geeknews",
+        "title": "Apple 앱으로 WinUI를 홍보한 Microsoft, 정작 Outlook과 Teams는 웹 기반",
+        "url": "https://news.hada.io/topic?id=39039&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T15:41:54+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39038",
+        "source": "geeknews",
+        "title": "기술 업계가 50년간 쌓아 온 소프트웨어 공학의 지혜를 버리고 있다",
+        "url": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T15:38:54+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39037",
+        "source": "geeknews",
+        "title": "Show GN: Sunshine Mac Virtual Display - 안드로이드/폴더블 원격 접속 시 Mac 가상 모니터 자동 전환·화면 끄기",
+        "url": "https://news.hada.io/topic?id=39037&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-15T15:35:56+09:00"
+      }
+    ],
+    "reddit": []
+  }
+}
