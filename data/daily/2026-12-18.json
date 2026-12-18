@@ -1,0 +1,2403 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "collectedAt": "2026-12-18T04:41:54.098Z",
+  "mode": "full",
+  "scanNo": 55,
+  "sources": [
+    {
+      "id": "hn",
+      "ok": true,
+      "count": 29,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "reddit",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+      "reduced": false
+    },
+    {
+      "id": "arxiv",
+      "ok": false,
+      "count": 0,
+      "error": "The operation was aborted due to timeout",
+      "reduced": false
+    },
+    {
+      "id": "huggingface",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "trending",
+      "ok": true,
+      "count": 26,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "tools",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "advisories",
+      "ok": true,
+      "count": 60,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "kit",
+      "ok": true,
+      "count": 34,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "stars",
+      "ok": true,
+      "count": 113,
+      "error": null,
+      "reduced": false
+    }
+  ],
+  "gauge": {
+    "value": 54,
+    "avg7": 52.14,
+    "label": "normal",
+    "daysOfHistory": 7
+  },
+  "issues": [
+    {
+      "id": "b9fa06c630",
+      "title": "Internet Friends",
+      "title_ko": "인터넷 프렌즈",
+      "summary_ko": "이 저작물은 크리에이티브 커먼즈 저작자표시-비영리 2.5 라이선스에 따라 복사 및 공유가 가능합니다.",
+      "check_ko": "공유된 만화 콘텐츠의 라이선스 범위를 직접 확인해 보세요.",
+      "heat": 55,
+      "heatReason": "HN 2233점 · 댓글 450",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://xkcd.com/3338/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Internet Friends",
+          "url": "https://xkcd.com/3338/",
+          "points": 2233,
+          "comments": 450
+        }
+      ]
+    },
+    {
+      "id": "ca97558fba",
+      "title": "Own Your Phone",
+      "title_ko": "당신의 폰을 소유하세요",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 55,
+      "heatReason": "HN 1770점 · 댓글 510",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.ownyourphone.org/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Own Your Phone",
+          "url": "https://www.ownyourphone.org/",
+          "points": 1770,
+          "comments": 510
+        }
+      ]
+    },
+    {
+      "id": "d1bdcede74",
+      "title": "Mistral 5 Nano and Flash",
+      "title_ko": "미스트랄 5 나노와 플래시",
+      "summary_ko": "미스트랄 AI가 미스트랄 5 나노와 플래시 모델을 공개했습니다. 엔비디아와 협력하여 개발된 이 오픈 모델들은 소형 크기와 비용으로 고성능을 제공합니다.",
+      "check_ko": "새로 공개된 미스트랄 5 모델들의 성능과 사양을 직접 살펴보세요.",
+      "heat": 54,
+      "heatReason": "HN 1113점 · 댓글 307",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://mistral.ai/news/mistral-5/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Mistral 5 Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "points": 1113,
+          "comments": 307
+        }
+      ]
+    },
+    {
+      "id": "0e0e805a83",
+      "title": "Bill C-22's passage is a generational mistake",
+      "title_ko": "법안 C-22의 통과는 세대적 실수입니다",
+      "summary_ko": "하원이 상원이 도입한 개인정보 보호 안전장치를 거부하며 법안 C-22를 통과시켰습니다. 이 법안은 정부와 전자 서비스 제공업체에 이용자 활동 기록 및 비밀 명령 권한을 부여합니다.",
+      "check_ko": "법안 C-22 통과에 따른 주요 변경 사항을 확인해 보세요.",
+      "heat": 54,
+      "heatReason": "HN 1362점 · 댓글 375",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Bill C-22's passage is a generational mistake",
+          "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+          "points": 1362,
+          "comments": 375
+        }
+      ]
+    },
+    {
+      "id": "9283c3f55a",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "title_ko": "일렉트론 안녕: Rune에서의 네이티브 데스크톱과 웹",
+      "summary_ko": "일렉트론을 버리고 Rust 기반으로 전환하여 속도와 리소스 사용량을 개선했습니다.",
+      "check_ko": "일렉트론 대신 Rust 기반 데스크톱 환경을 도입한 내용을 직접 확인해 보세요.",
+      "heat": 54,
+      "heatReason": "HN 864점 · 댓글 500",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Goodbye Electron: Native desktop and web on Rune",
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "points": 864,
+          "comments": 500
+        }
+      ]
+    },
+    {
+      "id": "7623d38f29",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 51,
+      "heatReason": "HN 659점 · 댓글 256",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+          "url": "https://news.ycombinator.com/item?id=50936177",
+          "points": 659,
+          "comments": 256
+        }
+      ]
+    },
+    {
+      "id": "5fb7f105db",
+      "title": "Claude Conjectures",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 50,
+      "heatReason": "HN 536점 · 댓글 316",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.anthropic.com/conjectures",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Claude Conjectures",
+          "url": "https://www.anthropic.com/conjectures",
+          "points": 536,
+          "comments": 316
+        }
+      ]
+    },
+    {
+      "id": "a23f0faded",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 50,
+      "heatReason": "HN 479점 · 댓글 335",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Reflections on xkcd's “Internet Friends”",
+          "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+          "points": 479,
+          "comments": 335
+        }
+      ]
+    },
+    {
+      "id": "b1277eb1dd",
+      "title": "Unshredding the Epstein Files",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 49,
+      "heatReason": "HN 515점 · 댓글 191",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Unshredding the Epstein Files",
+          "url": "https://thijs.net/posts/epstein-files-unshredded",
+          "points": 515,
+          "comments": 191
+        }
+      ]
+    },
+    {
+      "id": "402de2345f",
+      "title": "Google Search now forcing login after 30 results",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 48,
+      "heatReason": "HN 420점 · 댓글 239",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Google Search now forcing login after 30 results",
+          "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+          "points": 420,
+          "comments": 239
+        }
+      ]
+    },
+    {
+      "id": "7ce44eb238",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 47,
+      "heatReason": "HN 389점 · 댓글 190",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "items": [
+        {
+          "source": "hn",
+          "title": "1Password autofill leaked name, email and partial card numbers",
+          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "points": 389,
+          "comments": 190
+        }
+      ]
+    },
+    {
+      "id": "f581bd603b",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 47,
+      "heatReason": "HN 312점 · 댓글 322",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "items": [
+        {
+          "source": "hn",
+          "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+          "points": 312,
+          "comments": 322
+        }
+      ]
+    },
+    {
+      "id": "6f0d72906a",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 44,
+      "heatReason": "HN 313점 · 댓글 90",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Keycloak authentication bypass/account takeover vulnerability",
+          "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+          "points": 313,
+          "comments": 90
+        }
+      ]
+    },
+    {
+      "id": "1a4d5cc170",
+      "title": "Pixel art for an incompetent artist",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 44,
+      "heatReason": "HN 244점 · 댓글 125",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Pixel art for an incompetent artist",
+          "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+          "points": 244,
+          "comments": 125
+        }
+      ]
+    },
+    {
+      "id": "165547c83b",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 42,
+      "heatReason": "HN 230점 · 댓글 94",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "items": [
+        {
+          "source": "hn",
+          "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+          "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+          "points": 230,
+          "comments": 94
+        }
+      ]
+    },
+    {
+      "id": "9656e3582d",
+      "title": "Evolving a Coding Font for Astigmatism",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 41,
+      "heatReason": "HN 203점 · 댓글 56",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Evolving a Coding Font for Astigmatism",
+          "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+          "points": 203,
+          "comments": 56
+        }
+      ]
+    },
+    {
+      "id": "50f8d8ded2",
+      "title": "Go 1.28 Release Candidate is released",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 41,
+      "heatReason": "HN 182점 · 댓글 72",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://go.dev/doc/go1.28",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Go 1.28 Release Candidate is released",
+          "url": "https://go.dev/doc/go1.28",
+          "points": 182,
+          "comments": 72
+        }
+      ]
+    },
+    {
+      "id": "0f17597e4f",
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 39,
+      "heatReason": "HN 140점 · 댓글 64",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Gmail \"Send as\" for third-party accounts is staying",
+          "url": "https://support.google.com/mail/answer/17101213?hl=en",
+          "points": 140,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "9ace3cb56e",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 39,
+      "heatReason": "HN 213점 · 댓글 31",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Magnolia, a free post-quantum CA operated in Europe",
+          "url": "https://blog.magnolia-ca.eu/hello/",
+          "points": 213,
+          "comments": 31
+        }
+      ]
+    },
+    {
+      "id": "2567e25883",
+      "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 39,
+      "heatReason": "HN 115점 · 댓글 96",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+          "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+          "points": 115,
+          "comments": 96
+        }
+      ]
+    },
+    {
+      "id": "22a2c95799",
+      "title": "Mathocalypse Tracker",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 37,
+      "heatReason": "HN 94점 · 댓글 76",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Mathocalypse Tracker",
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+          "points": 94,
+          "comments": 76
+        }
+      ]
+    },
+    {
+      "id": "0c5520c10a",
+      "title": "Mojo v1.3.0",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 37,
+      "heatReason": "HN 122점 · 댓글 38",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://mojolang.org/releases/v1.3.0/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Mojo v1.3.0",
+          "url": "https://mojolang.org/releases/v1.3.0/",
+          "points": 122,
+          "comments": 38
+        }
+      ]
+    },
+    {
+      "id": "24439d5697",
+      "title": "BX3D Engine for NES",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 145점 · 댓글 19",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.bxfoundry.com/bx3d/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "BX3D Engine for NES",
+          "url": "https://www.bxfoundry.com/bx3d/",
+          "points": 145,
+          "comments": 19
+        }
+      ]
+    },
+    {
+      "id": "d8bb1c430e",
+      "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 117점 · 댓글 32",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://hexagonmath.org/2612.03048v1",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+          "url": "https://hexagonmath.org/2612.03048v1",
+          "points": 117,
+          "comments": 32
+        }
+      ]
+    },
+    {
+      "id": "a3899b0d85",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 31,
+      "heatReason": "HN 67점 · 댓글 16",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.pi.website/blog/pi1",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Π1: Expanding the Horizon of Physical Autonomy",
+          "url": "https://www.pi.website/blog/pi1",
+          "points": 67,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "781ffbd164",
+      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 31,
+      "heatReason": "HN 61점 · 댓글 16",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://github.com/FedNazar/KittenRed",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+          "url": "https://github.com/FedNazar/KittenRed",
+          "points": 61,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "c5e295ce66",
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 29,
+      "heatReason": "HN 45점 · 댓글 18",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://whiteboard.build/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+          "url": "https://whiteboard.build/",
+          "points": 45,
+          "comments": 18
+        }
+      ]
+    },
+    {
+      "id": "43cff17896",
+      "title": "openai/plugins",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 21,
+      "heatReason": "스타 +1248",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/openai/plugins",
+      "items": [
+        {
+          "source": "trending",
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "611cc6c637",
+      "title": "mattpocock/skills",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 21,
+      "heatReason": "스타 +1347",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/mattpocock/skills",
+      "items": [
+        {
+          "source": "trending",
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "points": null,
+          "comments": null
+        }
+      ]
+    },
+    {
+      "id": "4c1291122f",
+      "title": "shanraisshan/claude-code-best-practice",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 21,
+      "heatReason": "스타 +1265",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "items": [
+        {
+          "source": "trending",
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "points": null,
+          "comments": null
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "hn-50942394",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "title_ko": "Keycloak 인증 우회 및 계정 탈취 취약점",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    },
+    {
+      "id": "hn-50936130",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "title_ko": "CVE-2026-128988: PHP 레거시 문자셋 셸 이스케이프 우회 - 명령어 주입",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    },
+    {
+      "id": "geeknews-https://news.hada.io/topic?id=39203",
+      "title": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
+      "title_ko": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
+      "url": "https://news.hada.io/topic?id=39203&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    }
+  ],
+  "tools": [
+    {
+      "tool": "copilot",
+      "name": "GitHub Copilot",
+      "version": null,
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "note": "Corrected VS Code agent counts in Copilot usage metrics",
+      "note_ko": "Copilot 사용량 지표의 VS Code 에이전트 집계 오류가 수정되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "codex",
+      "name": "Codex CLI",
+      "version": "rust-v0.179.0",
+      "publishedAt": "2026-12-17T22:51:58Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+      "note": "Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006)",
+      "note_ko": "Ctrl+X를 누른 다음 o를 누르면 초안을 잃지 않고 양쪽 사이드바를 숨기며 대화에 집중할 수 있습니다. (#68006)",
+      "isRecent": true
+    },
+    {
+      "tool": "gemini-cli",
+      "name": "Gemini CLI",
+      "version": "v0.74.1",
+      "publishedAt": "2026-12-17T20:49:21Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "note": "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemin",
+      "note_ko": "@gemin에 의해 v0.74.0 패치를 위해 release/v0.74.0-pr-30864에서 34a994f를 체리픽하여 버전을 수정하고 v0.74.1이 생성되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "claude-code",
+      "name": "Claude Code",
+      "version": "v2.1.352",
+      "publishedAt": "2026-12-17T18:35:15Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "note": "Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. Wi",
+      "note_ko": "한 번의 실행으로 현재 브랜치와 스택된 상위 브랜치들을 함께 리뷰하고, 결과가 브랜치별로 그룹화되는 /code-review --stack 명령어가 추가되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "cursor",
+      "name": "Cursor",
+      "version": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "note": "Multiplayer Agents Everywhere you Work",
+      "note_ko": "당신이 일하는 모든 곳에 멀티플레이어 에이전트가 함께합니다",
+      "isRecent": false
+    }
+  ],
+  "rising": [
+    {
+      "fullName": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "description_ko": "이미지, 영상, ASMR, 소설, 게임 리소스를 지원하는 크로스 플랫폼 성인 콘텐츠 클라이언트입니다.",
+      "stars": 19412,
+      "delta7": 13305,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-12",
+          "stars": 9220
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 10683
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 14172
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 18252
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 18743
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 19412
+        }
+      ]
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "description_ko": "레드 팀을 위한 자율형 해킹 에이전트",
+      "stars": 19351,
+      "delta7": 8456,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-05",
+          "stars": 7314
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 7493
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 8028
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 8852
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 9456
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 10426
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 10895
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 11179
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 11404
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 13044
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 17146
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 18203
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 19351
+        }
+      ]
+    },
+    {
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "description_ko": "AI 에이전트가 방 안에서 가장 게으른 시니어 개발자처럼 생각하도록 만듭니다. 가장 좋은 코드는 작성하지 않은 코드입니다.",
+      "stars": 215538,
+      "delta7": 6574,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-19",
+          "stars": 194271
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 195039
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 195765
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 196483
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 208964
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 210062
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 211241
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 212873
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 214329
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 214869
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 215538
+        }
+      ]
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "description_ko": "실제 엔지니어들을 위한 스킬이며 .agents 디렉토리에서 바로 가져왔습니다.",
+      "stars": 351077,
+      "delta7": 6245,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-19",
+          "stars": 327618
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 328319
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 329132
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 329884
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 330742
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 331704
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 332428
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 333089
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 333812
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 334396
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 334972
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 335799
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 336909
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 337828
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 338615
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 339779
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 340681
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 341482
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 342434
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 343289
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 344114
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 344832
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 345401
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 346030
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 346836
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 348947
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 349882
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 351077
+        }
+      ]
+    },
+    {
+      "fullName": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description_ko": "코딩 에이전트의 컨텍스트 윈도우에서 도구 출력을 제외하여 바이트를 99%까지 줄여주는 무료 로컬 플러그인입니다.",
+      "stars": 42200,
+      "delta7": 5947,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-19",
+          "stars": 34287
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 34318
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 34345
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 34370
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 35686
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 36253
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 37477
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 38424
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 39927
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 41552
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 41843
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 42200
+        }
+      ]
+    },
+    {
+      "fullName": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "description_ko": "모델을 GPU, RAM, SSD에 분산시켜 일반 Mac과 PC에서도 실행할 수 있게 해주는 오픈 소스 추론 엔진입니다.",
+      "stars": 21852,
+      "delta7": 4598,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-08",
+          "stars": 12311
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 13887
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 15827
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 17254
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 18063
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 18697
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 19369
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 20860
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 21329
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 21852
+        }
+      ]
+    },
+    {
+      "fullName": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "description_ko": "Hindsight: 학습하는 에이전트 메모리",
+      "stars": 74591,
+      "delta7": 4193,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-10",
+          "stars": 69163
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 70398
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 71446
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 72282
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 72921
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 73872
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 74125
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 74591
+        }
+      ]
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "description_ko": "실제로 작동하는 에이전틱 스킬 프레임워크이자 소프트웨어 개발 방법론입니다.",
+      "stars": 339901,
+      "delta7": 3631,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-19",
+          "stars": 321479
+        },
+        {
+          "date": "2026-11-20",
+          "stars": 322285
+        },
+        {
+          "date": "2026-11-21",
+          "stars": 322982
+        },
+        {
+          "date": "2026-11-22",
+          "stars": 323855
+        },
+        {
+          "date": "2026-11-23",
+          "stars": 324381
+        },
+        {
+          "date": "2026-11-24",
+          "stars": 325440
+        },
+        {
+          "date": "2026-11-25",
+          "stars": 326058
+        },
+        {
+          "date": "2026-11-26",
+          "stars": 326871
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 327734
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 328509
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 329298
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 330126
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 331418
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 331335
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 332254
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 332947
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 333437
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 334077
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 334710
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 335219
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 335818
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 336270
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 336705
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 337067
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 337626
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 338922
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 339286
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 339901
+        }
+      ]
+    },
+    {
+      "fullName": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "description_ko": "함께 성장하는 에이전트",
+      "stars": 273987,
+      "delta7": 3398,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-10",
+          "stars": 269932
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 270589
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 270893
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 271379
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 272026
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 273363
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 273622
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 273987
+        }
+      ]
+    },
+    {
+      "fullName": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description_ko": "채팅에서 작동하는 AI 에이전트 — 워크플로우, 에이전트, 지식 베이스 오케스트레이션, 플러그인 시스템을 제공하며 다양한 메신저 플랫폼을 지원합니다.",
+      "stars": 25632,
+      "delta7": 2954,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-10",
+          "stars": 21239
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 22678
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 23596
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 24291
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 24655
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 25198
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 25372
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 25632
+        }
+      ]
+    }
+  ],
+  "newRepos": [
+    {
+      "fullName": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars": 6108
+    },
+    {
+      "fullName": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars": 65451
+    },
+    {
+      "fullName": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "language": "Shell",
+      "stars": 339901
+    }
+  ],
+  "droppedRepos": [
+    {
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars": 108897
+    },
+    {
+      "fullName": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars": 14927
+    },
+    {
+      "fullName": "jamwithai/production-agentic-rag-course",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "description": null,
+      "language": "Python",
+      "stars": 10996
+    },
+    {
+      "fullName": "vllm-project/vllm-ascend",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars": 3401
+    },
+    {
+      "fullName": "PurpleDoubleD/locally-uncensored",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars": 9670
+    },
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 189594
+    },
+    {
+      "fullName": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars": 13071
+    },
+    {
+      "fullName": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars": 4927
+    }
+  ],
+  "kit": [
+    {
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_ko": "AI 에이전트를 위해 헤드리스 블렌더를 순수 러스트로 1.2MB 크기에 맞게 재작성한 3D B-rep 모델링 엔진, CLI, MCP 서버입니다.",
+      "stars": 31496,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_ko": "OpenAI Skydive의 최고의 오픈소스 대안으로, 말하면 클릭되는 macOS용 음성 및 화면 에이전트입니다.",
+      "stars": 26779,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_ko": "f*ck_data_brokers.py는 데이터 브로커에게 수신 거부 및 삭제 요청을 대신 보내주는 무료 오픈소스 Python 스크립트입니다.",
+      "stars": 10510,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "EL4CTEO/fast-anything",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "description": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+      "description_ko": "Rust로 전부 다시 작성하지 말고 느린 5%만 다시 작성하세요. 파이썬, 노드, 루비 앱을 프로파일링하고 코딩 에이전트로 핵심 함수를 포팅한 뒤 동일하게 동작하는지 검증합니다.",
+      "stars": 7800,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_ko": "The Super Game Agent는 100개 이상의 바이럴 게임을 리믹스할 수 있는 AI 에이전트용 유니티 및 언리얼이며, Claude Code, Codex, DeepSeek 등 20개 이상의 코딩 에이전트를 풀스택 AI 게임 스튜디오로 전환하여 WeChat, Douyin, TikTok, Telegram, itch.io 등에 3D 및 미니 게임을 빌드하",
+      "stars": 7152,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "INK-Q/agy-fast",
+      "url": "https://github.com/INK-Q/agy-fast",
+      "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+      "description_ko": "Google Antigravity(CLI/Desktop/IDE)용 비침습적 MCP 가속기 플러그인으로, 네이티브 UI나 diff에 영향을 주지 않으면서 LLM 턴(-34%), 토큰 할당량(-31%), 업로드 트래픽(-40%)을 줄여줍니다.",
+      "stars": 5902,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "description_ko": "오픈소스 AI 네이티브 화면 녹화기로, 녹화와 동시에 AI 에이전트가 텍스트와 주요 순간을 파악합니다",
+      "stars": 4023,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "description_ko": "AI 에이전트로 바이럴 영상과 이미지 게시물을 다시 만듭니다.",
+      "stars": 3804,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "description_ko": null,
+      "stars": 3617,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "qianyiai/KuroCat",
+      "url": "https://github.com/qianyiai/KuroCat",
+      "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "description_ko": "무료 오픈소스 3D/2D 데스크톱 타이핑 고양이이자 AI 컴패니언",
+      "stars": 3494,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "description_ko": "Notion, Miro, Microsoft Office를 넘어서는 MRNote는 글쓰기, 드로잉, 기획 및 실제 Word, Excel, PowerPoint, PDF 편집을 모두 결합한 차세대 AI 워크스페이스입니다.",
+      "stars": 3451,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "description_ko": "순수 Three.js와 Canvas 코드로 100개 이상의 바이럴 유튜브 3D 및 애니메이션 채널의 시각적 스타일을 재현합니다.",
+      "stars": 3279,
+      "kind": "MCP",
+      "isNew": true
+    }
+  ],
+  "keywords": [
+    {
+      "term": "skills",
+      "today": 5,
+      "avg7": 0,
+      "delta": 5,
+      "isNew": true
+    },
+    {
+      "term": "google",
+      "today": 5,
+      "avg7": 0.43,
+      "delta": 4.57,
+      "isNew": false
+    },
+    {
+      "term": "internet",
+      "today": 3,
+      "avg7": 0.57,
+      "delta": 2.43,
+      "isNew": false
+    },
+    {
+      "term": "vibe",
+      "today": 3,
+      "avg7": 0.57,
+      "delta": 2.43,
+      "isNew": false
+    },
+    {
+      "term": "agentic",
+      "today": 3,
+      "avg7": 0.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "1password",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "account",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "claude conjectures",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "conjectures",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "cve-2026-128988",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "cve-2026-128988 php",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "download",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "electron",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "friends",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "internet friends",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "keycloak",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "mistral",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "rune",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "xkcd",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "계정",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    }
+  ],
+  "papers": [],
+  "paperCategories": [],
+  "hfModels": [
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 3648,
+      "downloads": 66827,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "likes": 10472,
+      "downloads": 378565,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 926,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+      "likes": 1100,
+      "downloads": 9008,
+      "pipeline": "text-to-audio"
+    },
+    {
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "likes": 2473,
+      "downloads": 5480647,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 4228,
+      "downloads": 13846172,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 4289,
+      "downloads": 34959868,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ukisai/Swift-Qwen4-35B-A3B",
+      "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
+      "likes": 697,
+      "downloads": 5602,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+      "likes": 1265,
+      "downloads": 431816,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "ideogram-ai/Ideogram-4.6-dev",
+      "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+      "likes": 1363,
+      "downloads": 9175,
+      "pipeline": "image-to-image"
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Mini-Base",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+      "likes": 544,
+      "downloads": 8236,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "likes": 16147,
+      "downloads": 3390345,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "likes": 432,
+      "downloads": 90204,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "SteelmanLabs/Dexter-1-0.8B",
+      "url": "https://huggingface.co/SteelmanLabs/Dexter-1-0.8B",
+      "likes": 638,
+      "downloads": 3645,
+      "pipeline": "robotics"
+    },
+    {
+      "id": "Cloudflare/clef-2",
+      "url": "https://huggingface.co/Cloudflare/clef-2",
+      "likes": 522,
+      "downloads": 3436,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "likes": 353,
+      "downloads": 0,
+      "pipeline": null
+    },
+    {
+      "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "url": "https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+      "likes": 405,
+      "downloads": 1021422,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "BILGEM-AI/Bilge-9B-base",
+      "url": "https://huggingface.co/BILGEM-AI/Bilge-9B-base",
+      "likes": 664,
+      "downloads": 7510,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "url": "https://huggingface.co/OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
+      "likes": 575,
+      "downloads": 5347,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "url": "https://huggingface.co/banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+      "likes": 446,
+      "downloads": 285698,
+      "pipeline": "text-generation"
+    }
+  ],
+  "feeds": {
+    "hn": [
+      {
+        "id": 50924121,
+        "title": "Internet Friends",
+        "url": "https://xkcd.com/3338/",
+        "domain": "xkcd.com",
+        "points": 2233,
+        "comments": 450,
+        "hnUrl": "https://news.ycombinator.com/item?id=50924121"
+      },
+      {
+        "id": 50925154,
+        "title": "Own Your Phone",
+        "url": "https://www.ownyourphone.org/",
+        "domain": "ownyourphone.org",
+        "points": 1770,
+        "comments": 510,
+        "hnUrl": "https://news.ycombinator.com/item?id=50925154"
+      },
+      {
+        "id": 50936183,
+        "title": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "domain": "openmedia.org",
+        "points": 1362,
+        "comments": 375,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936183"
+      },
+      {
+        "id": 50940325,
+        "title": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "domain": "mistral.ai",
+        "points": 1113,
+        "comments": 307,
+        "hnUrl": "https://news.ycombinator.com/item?id=50940325"
+      },
+      {
+        "id": 50936753,
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "domain": "opencode.ai",
+        "points": 864,
+        "comments": 500,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936753"
+      },
+      {
+        "id": 50936177,
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "url": "https://news.ycombinator.com/item?id=50936177",
+        "domain": "news.ycombinator.com",
+        "points": 659,
+        "comments": 256,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936177"
+      },
+      {
+        "id": 50938868,
+        "title": "Claude Conjectures",
+        "url": "https://www.anthropic.com/conjectures",
+        "domain": "anthropic.com",
+        "points": 536,
+        "comments": 316,
+        "hnUrl": "https://news.ycombinator.com/item?id=50938868"
+      },
+      {
+        "id": 50930817,
+        "title": "Unshredding the Epstein Files",
+        "url": "https://thijs.net/posts/epstein-files-unshredded",
+        "domain": "thijs.net",
+        "points": 515,
+        "comments": 191,
+        "hnUrl": "https://news.ycombinator.com/item?id=50930817"
+      },
+      {
+        "id": 50931374,
+        "title": "Reflections on xkcd's “Internet Friends”",
+        "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+        "domain": "standingpad.org",
+        "points": 479,
+        "comments": 335,
+        "hnUrl": "https://news.ycombinator.com/item?id=50931374"
+      },
+      {
+        "id": 50928360,
+        "title": "Google Search now forcing login after 30 results",
+        "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+        "domain": "seroundtable.com",
+        "points": 420,
+        "comments": 239,
+        "hnUrl": "https://news.ycombinator.com/item?id=50928360"
+      },
+      {
+        "id": 50939439,
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "domain": "terra.security",
+        "points": 389,
+        "comments": 190,
+        "hnUrl": "https://news.ycombinator.com/item?id=50939439"
+      },
+      {
+        "id": 50942394,
+        "title": "Keycloak authentication bypass/account takeover vulnerability",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "domain": "nvd.nist.gov",
+        "points": 313,
+        "comments": 90,
+        "hnUrl": "https://news.ycombinator.com/item?id=50942394"
+      },
+      {
+        "id": 50934614,
+        "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+        "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+        "domain": "bbc.co.uk",
+        "points": 312,
+        "comments": 322,
+        "hnUrl": "https://news.ycombinator.com/item?id=50934614"
+      },
+      {
+        "id": 50890124,
+        "title": "Pixel art for an incompetent artist",
+        "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+        "domain": "jonashietala.se",
+        "points": 244,
+        "comments": 125,
+        "hnUrl": "https://news.ycombinator.com/item?id=50890124"
+      },
+      {
+        "id": 50936130,
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "domain": "github.com",
+        "points": 230,
+        "comments": 94,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936130"
+      },
+      {
+        "id": 50942178,
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "url": "https://blog.magnolia-ca.eu/hello/",
+        "domain": "blog.magnolia-ca.eu",
+        "points": 213,
+        "comments": 31,
+        "hnUrl": "https://news.ycombinator.com/item?id=50942178"
+      },
+      {
+        "id": 50926093,
+        "title": "Evolving a Coding Font for Astigmatism",
+        "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+        "domain": "healeycodes.com",
+        "points": 203,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50926093"
+      },
+      {
+        "id": 50938897,
+        "title": "Go 1.28 Release Candidate is released",
+        "url": "https://go.dev/doc/go1.28",
+        "domain": "go.dev",
+        "points": 182,
+        "comments": 72,
+        "hnUrl": "https://news.ycombinator.com/item?id=50938897"
+      },
+      {
+        "id": 50935913,
+        "title": "BX3D Engine for NES",
+        "url": "https://www.bxfoundry.com/bx3d/",
+        "domain": "bxfoundry.com",
+        "points": 145,
+        "comments": 19,
+        "hnUrl": "https://news.ycombinator.com/item?id=50935913"
+      },
+      {
+        "id": 50931799,
+        "title": "Gmail \"Send as\" for third-party accounts is staying",
+        "url": "https://support.google.com/mail/answer/17101213?hl=en",
+        "domain": "support.google.com",
+        "points": 140,
+        "comments": 64,
+        "hnUrl": "https://news.ycombinator.com/item?id=50931799"
+      },
+      {
+        "id": 50940786,
+        "title": "Mojo v1.3.0",
+        "url": "https://mojolang.org/releases/v1.3.0/",
+        "domain": "mojolang.org",
+        "points": 122,
+        "comments": 38,
+        "hnUrl": "https://news.ycombinator.com/item?id=50940786"
+      },
+      {
+        "id": 50926759,
+        "title": "Elliptic Curve Discrete Logs in L[1/2, 3.4=>2]",
+        "url": "https://hexagonmath.org/2612.03048v1",
+        "domain": "hexagonmath.org",
+        "points": 117,
+        "comments": 32,
+        "hnUrl": "https://news.ycombinator.com/item?id=50926759"
+      },
+      {
+        "id": 50927911,
+        "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
+        "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
+        "domain": "mpic.de",
+        "points": 115,
+        "comments": 96,
+        "hnUrl": "https://news.ycombinator.com/item?id=50927911"
+      },
+      {
+        "id": 50945279,
+        "title": "Mathocalypse Tracker",
+        "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+        "domain": "defensesindepth.bio",
+        "points": 94,
+        "comments": 76,
+        "hnUrl": "https://news.ycombinator.com/item?id=50945279"
+      },
+      {
+        "id": 50945268,
+        "title": "Π1: Expanding the Horizon of Physical Autonomy",
+        "url": "https://www.pi.website/blog/pi1",
+        "domain": "pi.website",
+        "points": 67,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=50945268"
+      },
+      {
+        "id": 50944081,
+        "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+        "url": "https://github.com/FedNazar/KittenRed",
+        "domain": "github.com",
+        "points": 61,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=50944081"
+      },
+      {
+        "id": 50941287,
+        "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+        "url": "https://whiteboard.build/",
+        "domain": "whiteboard.build",
+        "points": 45,
+        "comments": 18,
+        "hnUrl": "https://news.ycombinator.com/item?id=50941287"
+      },
+      {
+        "id": 50946331,
+        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+        "url": "https://arxiv.org/abs/2612.26424",
+        "domain": "arxiv.org",
+        "points": 18,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50946331"
+      },
+      {
+        "id": 50946046,
+        "title": "GCC, Clang and Rust string sorting is quadratically slow",
+        "url": "https://github.com/tczajka/slow-sort",
+        "domain": "github.com",
+        "points": 7,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=50946046"
+      }
+    ],
+    "geeknews": [
+      {
+        "id": "https://news.hada.io/topic?id=39203",
+        "source": "geeknews",
+        "title": "CVE-2026-128988: PHP 레거시 문자셋에서 셸 이스케이프 우회로 명령어 주입 가능",
+        "url": "https://news.hada.io/topic?id=39203&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T10:33:47+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39201",
+        "source": "geeknews",
+        "title": "영국, 귀족원을 폐지하고 선출직 상원으로 대체 추진",
+        "url": "https://news.hada.io/topic?id=39201&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T10:13:34+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39200",
+        "source": "geeknews",
+        "title": "Keycloak 인증 우회 및 계정 탈취 취약점",
+        "url": "https://news.hada.io/topic?id=39200&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T10:10:35+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39199",
+        "source": "geeknews",
+        "title": "초기 스타트업은 언제부터 광고비를 써야 할까?",
+        "url": "https://news.hada.io/topic?id=39199&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T10:10:03+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39198",
+        "source": "geeknews",
+        "title": "회사를 좋은 조건에 팔려면, 팔지 않아도 되는 회사를 만들어라",
+        "url": "https://news.hada.io/topic?id=39198&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T10:00:05+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39197",
+        "source": "geeknews",
+        "title": "Amazon Chronos-3 - 앞으로 일어날 일을 자연어로 알려줄 수 있는 시계열 예측 AI 모델",
+        "url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T09:40:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39196",
+        "source": "geeknews",
+        "title": "Mister Download Manager - 오픈소스로 구현한 Internet Download Manager 대체재",
+        "url": "https://news.hada.io/topic?id=39196&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T09:30:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39195",
+        "source": "geeknews",
+        "title": "Fish Audio, 맞장구와 끼어들기를 구분하는 실시간 음성 모델 Realtime1-Mini 공개",
+        "url": "https://news.hada.io/topic?id=39195&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T09:20:03+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39194",
+        "source": "geeknews",
+        "title": "1Password 자동 완성 기능에서 이름, 이메일 주소, 카드 번호 일부 유출 가능",
+        "url": "https://news.hada.io/topic?id=39194&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T08:32:35+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39193",
+        "source": "geeknews",
+        "title": "Google 데스크톱 검색, 이제 결과 4페이지부터 로그인 요구",
+        "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T07:38:33+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39192",
+        "source": "geeknews",
+        "title": "엡스타인 파일 속 파쇄 문서 복원하기",
+        "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T07:35:33+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39191",
+        "source": "geeknews",
+        "title": "Mistral 5 Nano와 Flash 공개 - GPU 한 장으로 구동하는 오픈 웨이트 AI 모델 등장",
+        "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T05:32:36+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39190",
+        "source": "geeknews",
+        "title": "Claude Conjectures - AI와 과학자들이 함께 세운 생물학 가설 270건 공개, 검증에 최대 1억 달러 지원",
+        "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T04:41:25+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39189",
+        "source": "geeknews",
+        "title": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+        "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T04:38:25+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39188",
+        "source": "geeknews",
+        "title": "Spotify, 아티스트에게 돈을 주지 않고 음악을 유통하는 곳이 또 있다는 사실에 충격",
+        "url": "https://news.hada.io/topic?id=39188&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T03:39:34+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39186",
+        "source": "geeknews",
+        "title": "Xorg-Server 26.1.0 - 5년 만의 메이저 릴리스, XQuartz에 X11 창 접근성 지원 추가",
+        "url": "https://news.hada.io/topic?id=39186&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T02:38:55+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39185",
+        "source": "geeknews",
+        "title": "겪어보지 못한 옛 인터넷이 그리운 이유 - xkcd 「인터넷 친구들」을 읽고",
+        "url": "https://news.hada.io/topic?id=39185&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T02:35:55+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39184",
+        "source": "geeknews",
+        "title": "OpenCode 2.6.0, Electron 대신 Rune으로 네이티브 데스크톱과 웹 UI 구현",
+        "url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T01:40:13+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39183",
+        "source": "geeknews",
+        "title": "Ask HN: Google이 저희 회사의 청구서 수신용 이메일 계정을 갑자기 비활성화했습니다",
+        "url": "https://news.hada.io/topic?id=39183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T01:37:13+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39181",
+        "source": "geeknews",
+        "title": "캐나다 C-22 법안 통과는 한 세대에 걸쳐 대가를 치를 실수다",
+        "url": "https://news.hada.io/topic?id=39181&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-18T00:33:43+09:00"
+      }
+    ],
+    "reddit": []
+  }
+}
