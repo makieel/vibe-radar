@@ -1,0 +1,2384 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "collectedAt": "2026-12-25T05:16:12.726Z",
+  "mode": "full",
+  "scanNo": 62,
+  "sources": [
+    {
+      "id": "hn",
+      "ok": true,
+      "count": 30,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "geeknews",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "reddit",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 404 for https://www.reddit.com/r/ClaudeAI/top/.rss?t=day",
+      "reduced": false
+    },
+    {
+      "id": "arxiv",
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.*%20OR%20cat%3Astat.ML&sortBy=submittedDate&sortOrder=descending&max_results=200",
+      "reduced": false
+    },
+    {
+      "id": "huggingface",
+      "ok": true,
+      "count": 20,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "trending",
+      "ok": true,
+      "count": 33,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "tools",
+      "ok": true,
+      "count": 5,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "advisories",
+      "ok": true,
+      "count": 60,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "kit",
+      "ok": true,
+      "count": 38,
+      "error": null,
+      "reduced": false
+    },
+    {
+      "id": "stars",
+      "ok": true,
+      "count": 148,
+      "error": null,
+      "reduced": false
+    }
+  ],
+  "gauge": {
+    "value": 54,
+    "avg7": 52.14,
+    "label": "normal",
+    "daysOfHistory": 7
+  },
+  "issues": [
+    {
+      "id": "4d1113ab7d",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "title_ko": "오픈소스 AI 지지자들이 워싱턴 정치 대응을 위해 조직화에 나서다",
+      "summary_ko": "오픈소스 AI를 지지하는 연구자, 비영리단체, 테크 기업들이 워싱턴에서 열릴 정치적 대응을 앞두고 연대와 조직화에 나섰다. 이들은 새로 구성될 의회에 오픈소스 AI를 교육하고, 부당하다고 보는 법안에 반대하며 대안을 제안하는 방안을 논의하고 있다. 핀니 재단의 코너 브라운, 허깅페이스 CEO 클레멘 델랑구 등이 주요 참여자로 활동하고 있다.",
+      "check_ko": "오픈소스 AI 지지 세력이 워싱턴 입법 대응을 위해 어떤 단체들과 연합을 형성하고 있는지 확인해 보세요.",
+      "heat": 55,
+      "heatReason": "HN 1269점 · 댓글 440",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Open-source AI backers are organizing for a Washington fight",
+          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+          "points": 1269,
+          "comments": 440
+        }
+      ]
+    },
+    {
+      "id": "970477074c",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "title_ko": "젠슨 황 \"엔비디아는 이제 프론티어 AI 모델 기업이 될 것\"",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 55,
+      "heatReason": "HN 1139점 · 댓글 697",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "points": 1139,
+          "comments": 697
+        }
+      ]
+    },
+    {
+      "id": "945c913d34",
+      "title": "Tell HN: Merry Christmas",
+      "title_ko": "HN에 올라온 크리스마스 관련 칩 역설계 글",
+      "summary_ko": "1980년대 크리스마스 캐럴을 연주하는 소형 칩을 역설계한 내용과 관련된 데이터가 공유되었다.",
+      "check_ko": "1980년대 칩의 멜로디 ROM 덤프 및 음표 코드 구조를 확인해 보세요.",
+      "heat": 54,
+      "heatReason": "HN 1093점 · 댓글 347",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "points": 1093,
+          "comments": 347
+        }
+      ]
+    },
+    {
+      "id": "7b447d9f30",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "title_ko": "네덜란드 법원, 메타에 네덜란드 내 스마트 안경 판매 중단 명령",
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 53,
+      "heatReason": "HN 740점 · 댓글 1048",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+          "points": 740,
+          "comments": 1048
+        }
+      ]
+    },
+    {
+      "id": "5e65840bd2",
+      "title": "Shellvetica",
+      "title_ko": "폰트 내부에서 실행되는 휴대용 운영체제 'Shellvetica'",
+      "summary_ko": "Shellvetica는 TrueType 폰트 조형을 이용해 폰트 내부에서 실행되는 현대적이고 휴대가 가능한 유닉스 유사 운영체제다. 기본적인 데이터 처리와 텍스트 편집을 지원하며, 전체 파일이 폰트 파일 형태로 배포된다.",
+      "check_ko": "텍스트 편집기나 브라우저 환경에서 폰트 기반 운영체제가 어떻게 동작하는지 테스트해 보세요.",
+      "heat": 52,
+      "heatReason": "HN 1356점 · 댓글 165",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://eieio.games/shellvetica/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Shellvetica",
+          "url": "https://eieio.games/shellvetica/",
+          "points": 1356,
+          "comments": 165
+        }
+      ]
+    },
+    {
+      "id": "a3dc791eea",
+      "title": "Getting Started with Open Models",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 51,
+      "heatReason": "HN 867점 · 댓글 122",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Getting Started with Open Models",
+          "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+          "points": 867,
+          "comments": 122
+        }
+      ]
+    },
+    {
+      "id": "ab5b0007e2",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 48,
+      "heatReason": "HN 460점 · 댓글 213",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+          "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+          "points": 460,
+          "comments": 213
+        }
+      ]
+    },
+    {
+      "id": "3f756a89b4",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 46,
+      "heatReason": "HN 421점 · 댓글 113",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "points": 421,
+          "comments": 113
+        }
+      ]
+    },
+    {
+      "id": "bc9aa37c40",
+      "title": "The hard problem of consciousness doesn't correlate with anything",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 46,
+      "heatReason": "HN 222점 · 댓글 391",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The hard problem of consciousness doesn't correlate with anything",
+          "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+          "points": 222,
+          "comments": 391
+        }
+      ]
+    },
+    {
+      "id": "67d51280c0",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 43,
+      "heatReason": "HN 224점 · 댓글 102",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+          "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+          "points": 224,
+          "comments": 102
+        }
+      ]
+    },
+    {
+      "id": "9af9a7e3db",
+      "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 43,
+      "heatReason": "HN 234점 · 댓글 105",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+          "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+          "points": 234,
+          "comments": 105
+        }
+      ]
+    },
+    {
+      "id": "592831ebe6",
+      "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 43,
+      "heatReason": "HN 238점 · 댓글 89",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+          "url": "https://mackgrenfell.com/berlin-wall",
+          "points": 238,
+          "comments": 89
+        }
+      ]
+    },
+    {
+      "id": "147ded1e3e",
+      "title": "Show HN: Say Sans – see how English sounds",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 42,
+      "heatReason": "HN 197점 · 댓글 99",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://adam.am/saysans/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Say Sans – see how English sounds",
+          "url": "https://adam.am/saysans/",
+          "points": 197,
+          "comments": 99
+        }
+      ]
+    },
+    {
+      "id": "9b974f6f2e",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 42,
+      "heatReason": "HN 239점 · 댓글 70",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "points": 239,
+          "comments": 70
+        }
+      ]
+    },
+    {
+      "id": "c21b5848a1",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 41,
+      "heatReason": "HN 213점 · 댓글 69",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://calif.io/research/airdrop",
+      "items": [
+        {
+          "source": "hn",
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "points": 213,
+          "comments": 69
+        }
+      ]
+    },
+    {
+      "id": "b871ed28ef",
+      "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 40,
+      "heatReason": "HN 156점 · 댓글 80",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+          "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+          "points": 156,
+          "comments": 80
+        }
+      ]
+    },
+    {
+      "id": "5173e583f2",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 39,
+      "heatReason": "HN 143점 · 댓글 64",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The IBM mainframe: How it runs and why it survives (2023)",
+          "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+          "points": 143,
+          "comments": 64
+        }
+      ]
+    },
+    {
+      "id": "0aa5aa4712",
+      "title": "I spent three months investigating Pangram's false positives",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 125점 · 댓글 69",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "I spent three months investigating Pangram's false positives",
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+          "points": 125,
+          "comments": 69
+        }
+      ]
+    },
+    {
+      "id": "2c66889da4",
+      "title": "An Ode to Header Files (2025)",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 117점 · 댓글 89",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "An Ode to Header Files (2025)",
+          "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+          "points": 117,
+          "comments": 89
+        }
+      ]
+    },
+    {
+      "id": "805ca32058",
+      "title": "The App Store and the end of software scarcity",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 38,
+      "heatReason": "HN 102점 · 댓글 96",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+      "items": [
+        {
+          "source": "hn",
+          "title": "The App Store and the end of software scarcity",
+          "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+          "points": 102,
+          "comments": 96
+        }
+      ]
+    },
+    {
+      "id": "be24266ee8",
+      "title": "I built a live commentator for my kids' table hockey game",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 36,
+      "heatReason": "HN 129점 · 댓글 21",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "I built a live commentator for my kids' table hockey game",
+          "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+          "points": 129,
+          "comments": 21
+        }
+      ]
+    },
+    {
+      "id": "bf7cc670a9",
+      "title": "Roc is sans-io",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 34,
+      "heatReason": "HN 115점 · 댓글 16",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Roc is sans-io",
+          "url": "https://arjunbajaj.com/roc-is-sans-io/",
+          "points": 115,
+          "comments": 16
+        }
+      ]
+    },
+    {
+      "id": "2ef3dca1e2",
+      "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 33,
+      "heatReason": "HN 60점 · 댓글 41",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://news.ycombinator.com/item?id=51018893",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+          "url": "https://news.ycombinator.com/item?id=51018893",
+          "points": 60,
+          "comments": 41
+        }
+      ]
+    },
+    {
+      "id": "cd4658c080",
+      "title": "Cutting files is a broken abstraction",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 32,
+      "heatReason": "HN 63점 · 댓글 28",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Cutting files is a broken abstraction",
+          "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+          "points": 63,
+          "comments": 28
+        }
+      ]
+    },
+    {
+      "id": "9a935d1b41",
+      "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 32,
+      "heatReason": "HN 65점 · 댓글 22",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://wikimile.com/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+          "url": "https://wikimile.com/",
+          "points": 65,
+          "comments": 22
+        }
+      ]
+    },
+    {
+      "id": "0f1a6cbccb",
+      "title": "What's New in Ruby 4.1",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 30,
+      "heatReason": "HN 65점 · 댓글 9",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "items": [
+        {
+          "source": "hn",
+          "title": "What's New in Ruby 4.1",
+          "url": "https://nithinbekal.com/posts/ruby-4-1/",
+          "points": 65,
+          "comments": 9
+        }
+      ]
+    },
+    {
+      "id": "ab6f0e7e0e",
+      "title": "Zerotier Data Security Incident",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 30,
+      "heatReason": "HN 45점 · 댓글 25",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Zerotier Data Security Incident",
+          "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+          "points": 45,
+          "comments": 25
+        }
+      ]
+    },
+    {
+      "id": "97d599103d",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 26,
+      "heatReason": "HN 40점 · 댓글 5",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+          "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+          "points": 40,
+          "comments": 5
+        }
+      ]
+    },
+    {
+      "id": "7906f9c08d",
+      "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 25,
+      "heatReason": "HN 38점 · 댓글 3",
+      "sources": [
+        "hn"
+      ],
+      "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+      "items": [
+        {
+          "source": "hn",
+          "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+          "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+          "points": 38,
+          "comments": 3
+        }
+      ]
+    },
+    {
+      "id": "4c626f1641",
+      "title": "stablyai/orca",
+      "title_ko": null,
+      "summary_ko": null,
+      "check_ko": null,
+      "heat": 24,
+      "heatReason": "스타 +3035",
+      "sources": [
+        "trending"
+      ],
+      "url": "https://github.com/stablyai/orca",
+      "items": [
+        {
+          "source": "trending",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca",
+          "points": null,
+          "comments": null
+        }
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "id": "hn-51041924",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "title_ko": null,
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    },
+    {
+      "id": "hn-51045685",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "title_ko": "Askey RTF3505VW(Movistar)를 위한 Broadcom WPS RCE 익스플로잇",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "origin": "news",
+      "severity": null,
+      "packages": []
+    }
+  ],
+  "tools": [
+    {
+      "tool": "copilot",
+      "name": "GitHub Copilot",
+      "version": null,
+      "publishedAt": "2026-12-24T19:35:18.000Z",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "note": "Automations cron trigger and more in Copilot for JetBrains",
+      "note_ko": "JetBrains용 Copilot에 자동화 cron 트리거 등이 추가되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "claude-code",
+      "name": "Claude Code",
+      "version": "v2.1.358",
+      "publishedAt": "2026-12-24T03:55:01Z",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+      "note": "Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, inste",
+      "note_ko": "Windows: cd out && rm -rf *처럼 대상이 명시되지 않은 Git Bash의 rm 명령어를 확인하도록 자동 모드가 개선되었습니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "codex",
+      "name": "Codex CLI",
+      "version": "rust-v0.180.0",
+      "publishedAt": "2026-12-23T01:47:07Z",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "note": "Set reasoning effort with --effort in codex exec and codex review. Local runs also support --verbosity and --reasoning-s",
+      "note_ko": "codex exec 및 codex review에서 --effort로 추론 강도를 설정할 수 있으며, 로컬 실행 시 --verbosity와 --reasoning-s도 지원합니다.",
+      "isRecent": true
+    },
+    {
+      "tool": "gemini-cli",
+      "name": "Gemini CLI",
+      "version": "v0.74.1",
+      "publishedAt": "2026-12-17T20:49:21Z",
+      "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1",
+      "note": "fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemin",
+      "note_ko": "@gemin에 의해 v0.74.0 패치를 위해 release/v0.74.0-pr-30864에서 34a994f를 체리픽하여 버전을 수정하고 v0.74.1이 생성되었습니다.",
+      "isRecent": false
+    },
+    {
+      "tool": "cursor",
+      "name": "Cursor",
+      "version": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "note": "Multiplayer Agents Everywhere you Work",
+      "note_ko": "당신이 일하는 모든 곳에 멀티플레이어 에이전트가 함께합니다",
+      "isRecent": false
+    }
+  ],
+  "rising": [
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description_ko": "Orca는 Grok Bot, Claude Code 등 다양한 에이전트 군단을 활용해 작업할 수 있는 공간입니다. 데스크톱, 모바일, 원격 런타임에서 자신만의 구독으로 모든 코딩 에이전트를 실행하세요.",
+      "stars": 211486,
+      "delta7": 18992,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-26",
+          "stars": 138913
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 141191
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 156952
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 158740
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 161321
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 165101
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 168135
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 171732
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 175015
+        },
+        {
+          "date": "2026-12-12",
+          "stars": 177063
+        },
+        {
+          "date": "2026-12-13",
+          "stars": 178769
+        },
+        {
+          "date": "2026-12-14",
+          "stars": 181955
+        },
+        {
+          "date": "2026-12-16",
+          "stars": 187714
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 189594
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 192494
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 194824
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 197047
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 199713
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 202918
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 205668
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 208613
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 211486
+        }
+      ]
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "description_ko": "어떤 컴퓨터나 휴대폰에서든 Claude Code, Codex 등을 제어하는 가장 좋은 방법입니다.",
+      "stars": 111233,
+      "delta7": 14628,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-11-26",
+          "stars": 79938
+        },
+        {
+          "date": "2026-11-27",
+          "stars": 81342
+        },
+        {
+          "date": "2026-11-28",
+          "stars": 82408
+        },
+        {
+          "date": "2026-11-29",
+          "stars": 83167
+        },
+        {
+          "date": "2026-11-30",
+          "stars": 84276
+        },
+        {
+          "date": "2026-12-02",
+          "stars": 85830
+        },
+        {
+          "date": "2026-12-03",
+          "stars": 87258
+        },
+        {
+          "date": "2026-12-04",
+          "stars": 88517
+        },
+        {
+          "date": "2026-12-05",
+          "stars": 89692
+        },
+        {
+          "date": "2026-12-06",
+          "stars": 90498
+        },
+        {
+          "date": "2026-12-07",
+          "stars": 91530
+        },
+        {
+          "date": "2026-12-08",
+          "stars": 92932
+        },
+        {
+          "date": "2026-12-09",
+          "stars": 94038
+        },
+        {
+          "date": "2026-12-10",
+          "stars": 95398
+        },
+        {
+          "date": "2026-12-11",
+          "stars": 96605
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 111233
+        }
+      ]
+    },
+    {
+      "fullName": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description_ko": "Rust와 GPUI Kit으로 구축된 현대적인 Windows 작업 管理器입니다.",
+      "stars": 36386,
+      "delta7": 11887,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-19",
+          "stars": 26350
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 27834
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 29640
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 31583
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 33253
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 34986
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 36386
+        }
+      ]
+    },
+    {
+      "fullName": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description_ko": "코딩 에이전트가 디렉팅하는 코드 기반의 시네마틱 런칭 필름 및 모션 디자인입니다.",
+      "stars": 12449,
+      "delta7": 9476,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-19",
+          "stars": 4195
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 5508
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 7261
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 9323
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 10698
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 11795
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 12449
+        }
+      ]
+    },
+    {
+      "fullName": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "description_ko": "비공개 회의를 위한 오픈소스 로컬 우선 AI 메모장으로, Granola를 대체하는 봇 없는 로컬 SQLite, BYOK 및 네이티브 Rust/GPUI 대안입니다.",
+      "stars": 14263,
+      "delta7": 3757,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-19",
+          "stars": 10635
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 11164
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 11933
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 12741
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 13375
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 13847
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 14263
+        }
+      ]
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "description_ko": "Rune: 네이티브 UI 프레임워크",
+      "stars": 14513,
+      "delta7": 3444,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-22",
+          "stars": 13658
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 14086
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 14293
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 14513
+        }
+      ]
+    },
+    {
+      "fullName": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "description_ko": "모든 웹사이트를 타입이 지정된 API 클라이언트로 리버스 엔지니어링하세요. Claude Code, Codex, Cursor, OpenCode와 호환됩니다.",
+      "stars": 10327,
+      "delta7": 3416,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-24",
+          "stars": 8882
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 10327
+        }
+      ]
+    },
+    {
+      "fullName": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description_ko": null,
+      "stars": 54945,
+      "delta7": 3231,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-20",
+          "stars": 52237
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 52939
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 53660
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 54304
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 54745
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 54945
+        }
+      ]
+    },
+    {
+      "fullName": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description_ko": "\"Vibe-Trading: 나만의 개인 트레이딩 에이전트\"",
+      "stars": 43516,
+      "delta7": 3183,
+      "deltaSource": "trending-weekly",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-20",
+          "stars": 40797
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 41103
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 41890
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 42596
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 43201
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 43516
+        }
+      ]
+    },
+    {
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description_ko": "바이브 코딩에서 에이전틱 엔지니어링으로 - 연습이 claude를 완벽하게 만듭니다.",
+      "stars": 75727,
+      "delta7": 3008,
+      "deltaSource": "history",
+      "isNew": false,
+      "series": [
+        {
+          "date": "2026-12-16",
+          "stars": 70650
+        },
+        {
+          "date": "2026-12-17",
+          "stars": 71554
+        },
+        {
+          "date": "2026-12-18",
+          "stars": 72719
+        },
+        {
+          "date": "2026-12-19",
+          "stars": 73689
+        },
+        {
+          "date": "2026-12-20",
+          "stars": 74126
+        },
+        {
+          "date": "2026-12-21",
+          "stars": 74511
+        },
+        {
+          "date": "2026-12-22",
+          "stars": 74908
+        },
+        {
+          "date": "2026-12-23",
+          "stars": 75232
+        },
+        {
+          "date": "2026-12-24",
+          "stars": 75504
+        },
+        {
+          "date": "2026-12-25",
+          "stars": 75727
+        }
+      ]
+    }
+  ],
+  "newRepos": [
+    {
+      "fullName": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "language": "JavaScript",
+      "stars": 9561
+    },
+    {
+      "fullName": "google/skills",
+      "url": "https://github.com/google/skills",
+      "description": "Agent Skills for Google products and technologies",
+      "language": "Python",
+      "stars": 27526
+    },
+    {
+      "fullName": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "language": "TypeScript",
+      "stars": 211486
+    },
+    {
+      "fullName": "f/prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+      "language": "MDX",
+      "stars": 181276
+    },
+    {
+      "fullName": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "language": "Python",
+      "stars": 102067
+    },
+    {
+      "fullName": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+      "language": "Python",
+      "stars": 65829
+    },
+    {
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars": 211986
+    },
+    {
+      "fullName": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "language": "TypeScript",
+      "stars": 111233
+    },
+    {
+      "fullName": "anthropics/sandbox-runtime",
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "language": "TypeScript",
+      "stars": 8457
+    },
+    {
+      "fullName": "pydantic/monty",
+      "url": "https://github.com/pydantic/monty",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "language": "Rust",
+      "stars": 9921
+    },
+    {
+      "fullName": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars": 17174
+    },
+    {
+      "fullName": "x119/OpenIHU",
+      "url": "https://github.com/x119/OpenIHU",
+      "description": "Take control of your Volvo.",
+      "language": "Python",
+      "stars": 259
+    },
+    {
+      "fullName": "anomalyco/rune",
+      "url": "https://github.com/anomalyco/rune",
+      "description": "Rune: Native UI framework",
+      "language": "Rust",
+      "stars": 14513
+    },
+    {
+      "fullName": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars": 123932
+    },
+    {
+      "fullName": "NVIDIA/garak",
+      "url": "https://github.com/NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "stars": 13046
+    }
+  ],
+  "droppedRepos": [
+    {
+      "fullName": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars": 29690
+    },
+    {
+      "fullName": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "stars": 30264
+    },
+    {
+      "fullName": "apache/kafka",
+      "url": "https://github.com/apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "stars": 34486
+    },
+    {
+      "fullName": "sveltejs/svelte",
+      "url": "https://github.com/sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars": 90270
+    },
+    {
+      "fullName": "golang/go",
+      "url": "https://github.com/golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "stars": 138439
+    },
+    {
+      "fullName": "dmlc/xgboost",
+      "url": "https://github.com/dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "stars": 29199
+    },
+    {
+      "fullName": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars": 99455
+    },
+    {
+      "fullName": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars": 215225
+    },
+    {
+      "fullName": "electron/electron",
+      "url": "https://github.com/electron/electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "stars": 124558
+    },
+    {
+      "fullName": "eslint/eslint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "stars": 27792
+    },
+    {
+      "fullName": "ruvnet/RuView",
+      "url": "https://github.com/ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars": 110169
+    },
+    {
+      "fullName": "gohugoio/hugo",
+      "url": "https://github.com/gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars": 90945
+    },
+    {
+      "fullName": "mongodb/mongo",
+      "url": "https://github.com/mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "stars": 28811
+    },
+    {
+      "fullName": "keycloak/keycloak",
+      "url": "https://github.com/keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "stars": 38649
+    },
+    {
+      "fullName": "appwrite/appwrite",
+      "url": "https://github.com/appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "stars": 59271
+    },
+    {
+      "fullName": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars": 122378
+    },
+    {
+      "fullName": "evanw/esbuild",
+      "url": "https://github.com/evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "stars": 40350
+    },
+    {
+      "fullName": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars": 23262
+    },
+    {
+      "fullName": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars": 356386
+    }
+  ],
+  "kit": [
+    {
+      "fullName": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "description_ko": "OpenAI Skydive의 최고의 오픈소스 대안으로, 말하면 클릭되는 macOS용 음성 및 화면 에이전트입니다.",
+      "stars": 42910,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_ko": "AI 에이전트를 위해 헤드리스 블렌더를 순수 러스트로 1.2MB 크기에 맞게 재작성한 3D B-rep 모델링 엔진, CLI, MCP 서버입니다.",
+      "stars": 37704,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_ko": "f*ck_data_brokers.py는 데이터 브로커에게 수신 거부 및 삭제 요청을 대신 보내주는 무료 오픈소스 Python 스크립트입니다.",
+      "stars": 11739,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "description_ko": "순수 Three.js와 Canvas 코드로 100개 이상의 바이럴 유튜브 3D 및 애니메이션 채널의 시각적 스타일을 재현합니다.",
+      "stars": 6222,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+      "description_ko": "Linux, Windows 및 macOS를 위한 OpenAI Skydive의 오픈소스(~17MB) Rust 대체품입니다.",
+      "stars": 6173,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "description_ko": "장기 실행 및 자기 개선이 가능한 자율형 AI 에이전트와 에이전트 팀을 위한 차세대 오픈소스 프레임워크입니다.",
+      "stars": 4769,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "description_ko": "Notion, Miro, Microsoft Office를 넘어서는 MRNote는 글쓰기, 드로잉, 기획 및 실제 Word, Excel, PowerPoint, PDF 편집을 모두 결합한 차세대 AI 워크스페이스입니다.",
+      "stars": 4301,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "description_ko": null,
+      "stars": 4040,
+      "kind": "SKILL",
+      "isNew": true
+    },
+    {
+      "fullName": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "description_ko": "AI 에이전트를 위한 3D 모델링, 조명, 패스 트레이싱 도구입니다.",
+      "stars": 3893,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "description_ko": "잠든 사이 남은 AI 토큰을 사용하여 노트 속 아이디어를 프로젝트로 만들어 줍니다.",
+      "stars": 2695,
+      "kind": "CLI",
+      "isNew": true
+    },
+    {
+      "fullName": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "description_ko": "브라우저 확장 프로그램과 AI 어시스턴트용 MCP 서버를 갖춘 로컬 미디어 다운로더 및 라이브러리",
+      "stars": 2629,
+      "kind": "MCP",
+      "isNew": true
+    },
+    {
+      "fullName": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "description_ko": "nano로 시작하여 nano를 유지하세요.",
+      "stars": 2617,
+      "kind": "MCP",
+      "isNew": true
+    }
+  ],
+  "keywords": [
+    {
+      "term": "codex",
+      "today": 8,
+      "avg7": 2.71,
+      "delta": 5.29,
+      "isNew": false
+    },
+    {
+      "term": "openai",
+      "today": 6,
+      "avg7": 1.86,
+      "delta": 4.14,
+      "isNew": false
+    },
+    {
+      "term": "skill",
+      "today": 6,
+      "avg7": 2.29,
+      "delta": 3.71,
+      "isNew": false
+    },
+    {
+      "term": "api",
+      "today": 6,
+      "avg7": 2.57,
+      "delta": 3.43,
+      "isNew": false
+    },
+    {
+      "term": "sound",
+      "today": 3,
+      "avg7": 0,
+      "delta": 3,
+      "isNew": true
+    },
+    {
+      "term": "llm",
+      "today": 5,
+      "avg7": 2.29,
+      "delta": 2.71,
+      "isNew": false
+    },
+    {
+      "term": "meta",
+      "today": 3,
+      "avg7": 0.43,
+      "delta": 2.57,
+      "isNew": false
+    },
+    {
+      "term": "claude code",
+      "today": 5,
+      "avg7": 2.57,
+      "delta": 2.43,
+      "isNew": false
+    },
+    {
+      "term": "chatgpt",
+      "today": 3,
+      "avg7": 0.57,
+      "delta": 2.43,
+      "isNew": false
+    },
+    {
+      "term": "code",
+      "today": 8,
+      "avg7": 5.71,
+      "delta": 2.29,
+      "isNew": false
+    },
+    {
+      "term": "native",
+      "today": 4,
+      "avg7": 1.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "agent skill",
+      "today": 3,
+      "avg7": 0.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "file",
+      "today": 3,
+      "avg7": 0.86,
+      "delta": 2.14,
+      "isNew": false
+    },
+    {
+      "term": "code codex",
+      "today": 4,
+      "avg7": 2,
+      "delta": 2,
+      "isNew": false
+    },
+    {
+      "term": "run",
+      "today": 4,
+      "avg7": 2,
+      "delta": 2,
+      "isNew": false
+    },
+    {
+      "term": "anacron",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "cia",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "control",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "english",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    },
+    {
+      "term": "jfk",
+      "today": 2,
+      "avg7": 0,
+      "delta": 2,
+      "isNew": true
+    }
+  ],
+  "papers": [],
+  "paperCategories": [],
+  "hfModels": [
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "likes": 1821,
+      "downloads": 54301,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "likes": 2707,
+      "downloads": 38728,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "likes": 5032,
+      "downloads": 195267,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "likes": 1042,
+      "downloads": 16410,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "likes": 11635,
+      "downloads": 516189,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "likes": 800,
+      "downloads": 4275,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "likes": 921,
+      "downloads": 2784389,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "likes": 1004,
+      "downloads": 83371,
+      "pipeline": "image-to-3d"
+    },
+    {
+      "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "likes": 1047,
+      "downloads": 3311434,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "likes": 979,
+      "downloads": 9847,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "likes": 17173,
+      "downloads": 3709219,
+      "pipeline": "image-to-video"
+    },
+    {
+      "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "url": "https://huggingface.co/unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+      "likes": 584,
+      "downloads": 3033715,
+      "pipeline": null
+    },
+    {
+      "id": "LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "likes": 981,
+      "downloads": 432159,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "likes": 440,
+      "downloads": 538169,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "likes": 4942,
+      "downloads": 18367321,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "likes": 4785,
+      "downloads": 43338531,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "likes": 318,
+      "downloads": 802,
+      "pipeline": "text-generation"
+    },
+    {
+      "id": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "likes": 309,
+      "downloads": 167,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
+      "likes": 502,
+      "downloads": 1573580,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "likes": 526,
+      "downloads": 3951,
+      "pipeline": "text-generation"
+    }
+  ],
+  "feeds": {
+    "hn": [
+      {
+        "id": 51025885,
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
+        "domain": "eieio.games",
+        "points": 1356,
+        "comments": 165,
+        "hnUrl": "https://news.ycombinator.com/item?id=51025885"
+      },
+      {
+        "id": 51027595,
+        "title": "Open-source AI backers are organizing for a Washington fight",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+        "domain": "semafor.com",
+        "points": 1269,
+        "comments": 440,
+        "hnUrl": "https://news.ycombinator.com/item?id=51027595"
+      },
+      {
+        "id": 51036170,
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "domain": "vectorwire.ai",
+        "points": 1139,
+        "comments": 697,
+        "hnUrl": "https://news.ycombinator.com/item?id=51036170"
+      },
+      {
+        "id": 51039205,
+        "title": "Tell HN: Merry Christmas",
+        "url": "https://news.ycombinator.com/item?id=51039205",
+        "domain": "news.ycombinator.com",
+        "points": 1093,
+        "comments": 347,
+        "hnUrl": "https://news.ycombinator.com/item?id=51039205"
+      },
+      {
+        "id": 50991550,
+        "title": "Getting Started with Open Models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "domain": "gist.github.com",
+        "points": 867,
+        "comments": 122,
+        "hnUrl": "https://news.ycombinator.com/item?id=50991550"
+      },
+      {
+        "id": 51036098,
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "domain": "reuters.com",
+        "points": 740,
+        "comments": 1048,
+        "hnUrl": "https://news.ycombinator.com/item?id=51036098"
+      },
+      {
+        "id": 51039008,
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "domain": "jeffgeerling.com",
+        "points": 460,
+        "comments": 213,
+        "hnUrl": "https://news.ycombinator.com/item?id=51039008"
+      },
+      {
+        "id": 51041924,
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "domain": "openwall.com",
+        "points": 421,
+        "comments": 113,
+        "hnUrl": "https://news.ycombinator.com/item?id=51041924"
+      },
+      {
+        "id": 51043296,
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+        "domain": "rewirenewsgroup.com",
+        "points": 239,
+        "comments": 70,
+        "hnUrl": "https://news.ycombinator.com/item?id=51043296"
+      },
+      {
+        "id": 51035998,
+        "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+        "url": "https://mackgrenfell.com/berlin-wall",
+        "domain": "mackgrenfell.com",
+        "points": 238,
+        "comments": 89,
+        "hnUrl": "https://news.ycombinator.com/item?id=51035998"
+      },
+      {
+        "id": 51035653,
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+        "domain": "conductorshare.nd.edu",
+        "points": 234,
+        "comments": 105,
+        "hnUrl": "https://news.ycombinator.com/item?id=51035653"
+      },
+      {
+        "id": 51040075,
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "domain": "nsarchive.gwu.edu",
+        "points": 224,
+        "comments": 102,
+        "hnUrl": "https://news.ycombinator.com/item?id=51040075"
+      },
+      {
+        "id": 51030842,
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+        "domain": "astralcodexten.com",
+        "points": 222,
+        "comments": 391,
+        "hnUrl": "https://news.ycombinator.com/item?id=51030842"
+      },
+      {
+        "id": 51043148,
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "domain": "calif.io",
+        "points": 213,
+        "comments": 69,
+        "hnUrl": "https://news.ycombinator.com/item?id=51043148"
+      },
+      {
+        "id": 51028540,
+        "title": "Show HN: Say Sans – see how English sounds",
+        "url": "https://adam.am/saysans/",
+        "domain": "adam.am",
+        "points": 197,
+        "comments": 99,
+        "hnUrl": "https://news.ycombinator.com/item?id=51028540"
+      },
+      {
+        "id": 51028723,
+        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+        "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+        "domain": "nytimes.com",
+        "points": 156,
+        "comments": 80,
+        "hnUrl": "https://news.ycombinator.com/item?id=51028723"
+      },
+      {
+        "id": 51032936,
+        "title": "The IBM mainframe: How it runs and why it survives (2023)",
+        "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+        "domain": "arstechnica.com",
+        "points": 143,
+        "comments": 64,
+        "hnUrl": "https://news.ycombinator.com/item?id=51032936"
+      },
+      {
+        "id": 51035762,
+        "title": "I built a live commentator for my kids' table hockey game",
+        "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+        "domain": "simedw.com",
+        "points": 129,
+        "comments": 21,
+        "hnUrl": "https://news.ycombinator.com/item?id=51035762"
+      },
+      {
+        "id": 51023662,
+        "title": "I spent three months investigating Pangram's false positives",
+        "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+        "domain": "xda-developers.com",
+        "points": 125,
+        "comments": 69,
+        "hnUrl": "https://news.ycombinator.com/item?id=51023662"
+      },
+      {
+        "id": 51041097,
+        "title": "An Ode to Header Files (2025)",
+        "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+        "domain": "blog.reverberate.org",
+        "points": 117,
+        "comments": 89,
+        "hnUrl": "https://news.ycombinator.com/item?id=51041097"
+      },
+      {
+        "id": 51042528,
+        "title": "Roc is sans-io",
+        "url": "https://arjunbajaj.com/roc-is-sans-io/",
+        "domain": "arjunbajaj.com",
+        "points": 115,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=51042528"
+      },
+      {
+        "id": 51040683,
+        "title": "The App Store and the end of software scarcity",
+        "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+        "domain": "manton.org",
+        "points": 102,
+        "comments": 96,
+        "hnUrl": "https://news.ycombinator.com/item?id=51040683"
+      },
+      {
+        "id": 51045612,
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "domain": "nithinbekal.com",
+        "points": 65,
+        "comments": 9,
+        "hnUrl": "https://news.ycombinator.com/item?id=51045612"
+      },
+      {
+        "id": 51034656,
+        "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+        "url": "https://wikimile.com/",
+        "domain": "wikimile.com",
+        "points": 65,
+        "comments": 22,
+        "hnUrl": "https://news.ycombinator.com/item?id=51034656"
+      },
+      {
+        "id": 51021064,
+        "title": "Cutting files is a broken abstraction",
+        "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction/",
+        "domain": "whynothugo.nl",
+        "points": 63,
+        "comments": 28,
+        "hnUrl": "https://news.ycombinator.com/item?id=51021064"
+      },
+      {
+        "id": 51018893,
+        "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+        "url": "https://news.ycombinator.com/item?id=51018893",
+        "domain": "news.ycombinator.com",
+        "points": 60,
+        "comments": 41,
+        "hnUrl": "https://news.ycombinator.com/item?id=51018893"
+      },
+      {
+        "id": 51045551,
+        "title": "Zerotier Data Security Incident",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "domain": "status.zerotier.com",
+        "points": 45,
+        "comments": 25,
+        "hnUrl": "https://news.ycombinator.com/item?id=51045551"
+      },
+      {
+        "id": 51044928,
+        "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+        "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+        "domain": "blog.ericgoldman.org",
+        "points": 40,
+        "comments": 5,
+        "hnUrl": "https://news.ycombinator.com/item?id=51044928"
+      },
+      {
+        "id": 51024401,
+        "title": "Validating UTF-8 and UTF-16 at SIMD speed with rogue-unit",
+        "url": "https://www.yagiz.co/validating-utf8-and-utf16-with-rogue-unit",
+        "domain": "yagiz.co",
+        "points": 38,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=51024401"
+      },
+      {
+        "id": 51045685,
+        "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+        "url": "https://github.com/Ionavel/WPSplinter-askey",
+        "domain": "github.com",
+        "points": 4,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51045685"
+      }
+    ],
+    "geeknews": [
+      {
+        "id": "https://news.hada.io/topic?id=39663",
+        "source": "geeknews",
+        "title": "아마존 임신 차별 소송, 노동자들이 들려준 이야기",
+        "url": "https://news.hada.io/topic?id=39663&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T12:34:08+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39661",
+        "source": "geeknews",
+        "title": "‘의식의 어려운 문제’는 그 무엇과도 상관관계가 없다",
+        "url": "https://news.hada.io/topic?id=39661&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T11:34:13+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39660",
+        "source": "geeknews",
+        "title": "CIA 멕시코 지부: JFK 암살 기록에 마지막까지 남은 비밀",
+        "url": "https://news.hada.io/topic?id=39660&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T10:44:59+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39659",
+        "source": "geeknews",
+        "title": "랭글랜즈 랩 - AI 시대의 수학 박사 교육 실험",
+        "url": "https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T10:41:59+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39658",
+        "source": "geeknews",
+        "title": "Show HN: 3D로 재현한 베를린 장벽",
+        "url": "https://news.hada.io/topic?id=39658&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T10:38:59+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39657",
+        "source": "geeknews",
+        "title": "Show GN: Homefield: 내 저장소의 git 히스토리로 코딩 에이전트를 벤치마크하는 CLI",
+        "url": "https://news.hada.io/topic?id=39657&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T10:23:37+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39655",
+        "source": "geeknews",
+        "title": "시간이라는 선물 - 질병을 발견하는 새로운 접근법",
+        "url": "https://news.hada.io/topic?id=39655&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:54:47+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39654",
+        "source": "geeknews",
+        "title": "네덜란드에서 Meta 스마트 안경 판매 금지",
+        "url": "https://news.hada.io/topic?id=39654&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:51:52+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39653",
+        "source": "geeknews",
+        "title": "OpenAI가 이제 Codex에서 코드로 작곡하는 걸 금지했나?",
+        "url": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:50:41+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39652",
+        "source": "geeknews",
+        "title": "2025년 12월부터 anacron 업스트림에 숨어 있던 백도어 발견",
+        "url": "https://news.hada.io/topic?id=39652&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:33:10+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39651",
+        "source": "geeknews",
+        "title": "Kyber - PostgreSQL에 Firebase 스타일의 실시간 쿼리 구독 기능을 추가하는 확장",
+        "url": "https://news.hada.io/topic?id=39651&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:30:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39650",
+        "source": "geeknews",
+        "title": "Mirage - 이미지 속 글자와 사물, 사물 간 관계까지 추출하는 22MB 비전 모델",
+        "url": "https://news.hada.io/topic?id=39650&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:10:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39649",
+        "source": "geeknews",
+        "title": "Futhark 1.0 출시",
+        "url": "https://news.hada.io/topic?id=39649&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:05:49+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39648",
+        "source": "geeknews",
+        "title": "여러분과 소중한 분들 모두 즐거운 연휴 보내세요!",
+        "url": "https://news.hada.io/topic?id=39648&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:02:48+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39647",
+        "source": "geeknews",
+        "title": "Freefall - 원하는 AI 모델로 음성과 화면을 이용해 컴퓨터를 조작하는 오픈소스 Skydive 대안",
+        "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T09:00:03+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39646",
+        "source": "geeknews",
+        "title": "Show GN: jhu.icon - 한글로 검색되는 무료 SVG 아이콘 10,000종 (API·MCP 지원)",
+        "url": "https://news.hada.io/topic?id=39646&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T08:48:45+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39645",
+        "source": "geeknews",
+        "title": "OpenAI, ChatGPT와 Codex에 Sound 도입 - 게임과 영상에 맞춰 효과음·배경음악·대사 생성",
+        "url": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T08:30:02+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39644",
+        "source": "geeknews",
+        "title": "OpenAI Codex와 ChatGPT, Sound 도입 후 MIDI·악보·코드로 작곡해 달라는 요청 거부",
+        "url": "https://news.hada.io/topic?id=39644&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T07:33:12+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39643",
+        "source": "geeknews",
+        "title": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+        "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T05:35:04+09:00"
+      },
+      {
+        "id": "https://news.hada.io/topic?id=39642",
+        "source": "geeknews",
+        "title": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+        "url": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+        "domain": "news.hada.io",
+        "sub": null,
+        "publishedAt": "2026-12-25T04:32:42+09:00"
+      }
+    ],
+    "reddit": []
+  }
+}
